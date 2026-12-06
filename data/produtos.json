@@ -1,5 +1,5 @@
 {
- "atualizado_em": "06/12/2026 às 17:00",
+ "atualizado_em": "06/12/2026 às 17:36",
  "produtos": [
   {
    "id": "pampers-confort-sec-p-50",
@@ -70,12 +70,6 @@
      "link": "https://meli.la/1kteNmG",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/gSDGtnz8H",
-     "preco": 134.7,
-     "por_unidade": 1.347
     }
    ]
   },
@@ -150,12 +144,6 @@
      "por_unidade": null
     },
     {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/W8n1H1RB5",
-     "preco": 249.99,
-     "por_unidade": 1.6891
-    },
-    {
      "loja": "Amazon",
      "link": "https://www.amazon.com.br/dp/B0841NWWP9?tag=ellenrodrig08-20",
      "preco": null,
@@ -176,6 +164,12 @@
      "link": "https://meli.la/2T1eR5Z",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/4fyLyw36br",
+     "preco": 99.9,
+     "por_unidade": 1.665
     }
    ]
   },
@@ -192,6 +186,12 @@
      "link": "https://meli.la/1LTJxUG",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/30q85YY2Q8",
+     "preco": 139.99,
+     "por_unidade": 1.5216
     },
     {
      "loja": "Amazon",
@@ -214,12 +214,6 @@
      "link": "https://meli.la/116y7ed",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/qldTDmwlC",
-     "preco": 199.99,
-     "por_unidade": 1.5624
     },
     {
      "loja": "Amazon",
@@ -264,12 +258,6 @@
      "link": "https://meli.la/1sbGx7P",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/qldPtYsyz",
-     "preco": 139.99,
-     "por_unidade": 1.6278
     }
    ]
   },
@@ -314,6 +302,12 @@
      "link": "https://meli.la/2h6sDn1",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/W8n6yYlPS",
+     "preco": 99.9,
+     "por_unidade": 1.7839
     }
    ]
   },
@@ -330,12 +324,6 @@
      "link": "https://meli.la/2MtjAWT",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/20xarNi24J",
-     "preco": 165.9,
-     "por_unidade": 2.0232
     },
     {
      "loja": "Amazon",
@@ -358,6 +346,12 @@
      "link": "https://meli.la/27XKdm2",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/6q2qYvlaLb",
+     "preco": 199.99,
+     "por_unidade": 1.7856
     }
    ]
   },
@@ -374,12 +368,6 @@
      "link": "https://meli.la/19xassx",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/9fN1w8wrk2",
-     "preco": 63.99,
-     "por_unidade": 1.5998
     },
     {
      "loja": "Amazon",
@@ -432,6 +420,12 @@
      "por_unidade": null
     },
     {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/1gKkV8P6gQ",
+     "preco": 150.0,
+     "por_unidade": 1.875
+    },
+    {
      "loja": "Amazon",
      "link": "https://www.amazon.com.br/dp/B07GPXZR89?tag=ellenrodrig08-20",
      "preco": null,
@@ -470,6 +464,12 @@
      "por_unidade": null
     },
     {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/LpMugm7o1",
+     "preco": 111.0,
+     "por_unidade": 1.6324
+    },
+    {
      "loja": "Amazon",
      "link": "https://www.amazon.com.br/dp/B07GQYB3WP?tag=ellenrodrig08-20",
      "preco": null,
@@ -490,6 +490,12 @@
      "link": "https://meli.la/1z4412A",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/9fN21qUC0p",
+     "preco": 209.9,
+     "por_unidade": 2.233
     }
    ]
   },
@@ -522,6 +528,12 @@
      "link": "https://meli.la/2XdoZNV",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/1BOToXFYLN",
+     "preco": 111.0,
+     "por_unidade": 1.85
     }
    ]
   },
@@ -538,6 +550,12 @@
      "link": "https://meli.la/1RtP4iv",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/7Kz79s9oUw",
+     "preco": 339.0,
+     "por_unidade": 2.825
     }
    ]
   },
@@ -554,6 +572,12 @@
      "link": "https://meli.la/13rUJWe",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/AAJIX5GUKN",
+     "preco": 111.0,
+     "por_unidade": 1.9821
     },
     {
      "loja": "Amazon",
@@ -624,6 +648,12 @@
      "link": "https://meli.la/15iqMzY",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/9V3bpYhguZ",
+     "preco": 122.99,
+     "por_unidade": 1.4642
     }
    ]
   },
@@ -640,6 +670,12 @@
      "link": "https://meli.la/1Sq2xMy",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/3g5on8wpgc",
+     "preco": 159.9,
+     "por_unidade": 1.4277
     },
     {
      "loja": "Amazon",
@@ -684,6 +720,12 @@
      "link": "https://meli.la/2EmTfyF",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/qldPwPDXa",
+     "preco": 163.0,
+     "por_unidade": 1.734
     }
    ]
   },
@@ -776,6 +818,12 @@
      "link": "https://meli.la/1ufgqzE",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/1gKkPUHF0N",
+     "preco": 124.9,
+     "por_unidade": 2.0817
     }
    ]
   },
@@ -940,6 +988,12 @@
      "por_unidade": null
     },
     {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/1CWQS0qfh",
+     "preco": 87.0,
+     "por_unidade": 1.0875
+    },
+    {
      "loja": "Amazon",
      "link": "https://www.amazon.com.br/dp/B07X4GVF9H?tag=ellenrodrig08-20",
      "preco": null,
@@ -982,6 +1036,12 @@
      "link": "https://meli.la/22gT2Fg",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/3B9YCHNvDo",
+     "preco": 35.99,
+     "por_unidade": 1.1247
     }
    ]
   },
@@ -1036,6 +1096,12 @@
      "link": "https://meli.la/2Paiqa2",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/6L6a3nNKeT",
+     "preco": 35.99,
+     "por_unidade": 1.1997
     }
    ]
   },
@@ -1052,6 +1118,12 @@
      "link": "https://meli.la/1seeCE3",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/3qPF5CjdXO",
+     "preco": 123.52,
+     "por_unidade": 1.93
     }
    ]
   },
@@ -1066,6 +1138,180 @@
     {
      "loja": "Mercado Livre",
      "link": "https://meli.la/1hHXuwV",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-confort-sec-xxxg-24",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Confort Sec",
+   "tamanho": "XXXG",
+   "quantidade": 24,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/25wSmkK",
+     "preco": null,
+     "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/60TjfBxO0t",
+     "preco": 89.99,
+     "por_unidade": 3.7496
+    }
+   ]
+  },
+  {
+   "id": "pampers-confort-sec-xxxg-44",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Confort Sec",
+   "tamanho": "XXXG",
+   "quantidade": 44,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/24L3fwk",
+     "preco": null,
+     "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/6q2qejCE1Z",
+     "preco": 99.9,
+     "por_unidade": 2.2705
+    }
+   ]
+  },
+  {
+   "id": "pampers-confort-sec-xxxg-74",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Confort Sec",
+   "tamanho": "XXXG",
+   "quantidade": 74,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/17uzvuk",
+     "preco": null,
+     "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/AAJIcrH8OL",
+     "preco": 159.99,
+     "por_unidade": 2.162
+    }
+   ]
+  },
+  {
+   "id": "pampers-premium-care-xxxg-52",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Premium Care",
+   "tamanho": "XXXG",
+   "quantidade": 52,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/2bbif96",
+     "preco": null,
+     "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/qldVi8CCH",
+     "preco": 144.0,
+     "por_unidade": 2.7692
+    }
+   ]
+  },
+  {
+   "id": "pampers-premium-care-xxxg-72",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Premium Care",
+   "tamanho": "XXXG",
+   "quantidade": 72,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/2dFngbr",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-premium-care-xxxg-104",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Premium Care",
+   "tamanho": "XXXG",
+   "quantidade": 104,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/2bZ6MhE",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-pants-ajuste-total-xxxg-54",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Pants Ajuste Total",
+   "tamanho": "XXXG",
+   "quantidade": 54,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/2uijXPj",
+     "preco": null,
+     "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/3VmOgcSyof",
+     "preco": 162.9,
+     "por_unidade": 3.0167
+    }
+   ]
+  },
+  {
+   "id": "pampers-pants-ajuste-total-xxxg-66",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Pants Ajuste Total",
+   "tamanho": "XXXG",
+   "quantidade": 66,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/1D5q29M",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-pants-ajuste-total-xxxg-108",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Pants Ajuste Total",
+   "tamanho": "XXXG",
+   "quantidade": 108,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/27dCMjJ",
      "preco": null,
      "por_unidade": null
     }
