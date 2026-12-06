@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Maternidade Prática · Comparador de preços</title>
+<meta name="description" content="O que seu bebê precisa, pelo menor preço do dia. Comparamos Mercado Livre, Shopee e Amazon todos os dias.">
+<meta name="theme-color" content="#3B2A20">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icones/icone-192.png">
+<link rel="apple-touch-icon" href="icones/icone-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Maternidade Prática">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--escuro:#3B2A20;--texto:#5C463A;--suave:#6E5A4D;--fundo:#F5EDE3;--card:#FFFBF6;--borda:#E6D5C4;--terra:#8A4E2C;--verde:#556B3A;--verde-fundo:#E7ECDB;--bege:#EAD9C7}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fundo);color:var(--escuro);font-family:'Nunito Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--terra)}
+button{font-family:inherit;cursor:pointer}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+header{background:var(--escuro);color:var(--fundo)}
+header .wrap{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding-top:14px;padding-bottom:14px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;color:inherit}
+.marca b{font-family:Lora,serif;font-size:21px}
+.marca span{font-size:13px;color:#D9C3AE;border-left:1px solid #6B5345;padding-left:10px}
+.atualizado{font-size:13px;color:#E8D8C8}
+.hero{padding:36px 0 8px}
+h1{font-family:Lora,serif;font-size:clamp(30px,5vw,50px);line-height:1.1;margin:0 0 10px;max-width:760px}
+.hero p{font-size:17px;line-height:1.55;color:var(--texto);margin:0;max-width:640px}
+.publi{display:inline-block;margin-top:16px;padding:10px 14px;background:var(--card);border:1px solid #D9C3AE;border-radius:10px;font-size:14px}
+.filtros{display:flex;flex-direction:column;gap:12px;padding:22px 0 10px}
+.linha-filtro{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.rotulo{font-size:12px;font-weight:800;color:var(--suave);text-transform:uppercase;letter-spacing:.05em;width:84px}
+.chip{min-height:44px;padding:0 18px;border-radius:999px;border:2px solid #CDB8A5;background:var(--card);color:var(--escuro);font-size:15px;font-weight:700}
+.chip[aria-pressed=true]{background:var(--escuro);border-color:var(--escuro);color:var(--fundo)}
+.chip:disabled{border-style:dashed;background:transparent;color:#7A6558;cursor:default;font-weight:600}
+.tam{min-width:56px;border-radius:12px;padding:0 14px}
+.titulo-lista{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px;margin:14px 0}
+h2{font-family:Lora,serif;font-size:24px;margin:0}
+.dica{font-size:14px;color:var(--suave)}
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px;padding-bottom:40px}
+.card{background:var(--card);border:1px solid var(--borda);border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:14px}
+.card h3{font-family:Lora,serif;font-size:20px;margin:0}
+.sub{font-size:14px;color:var(--suave)}
+.melhor{background:#F3E7DA;border-radius:12px;padding:12px 14px}
+.melhor small{display:block;font-size:12px;font-weight:800;color:var(--verde);text-transform:uppercase;letter-spacing:.05em}
+.melhor .preco{font-size:28px;font-weight:800}
+.melhor .unit{font-size:14px;color:var(--texto)}
+.pacote{border-top:1px solid #EFE2D3;padding-top:10px}
+.pacote-titulo{font-size:14px;font-weight:800;margin-bottom:6px}
+.oferta{display:flex;align-items:center;gap:8px;padding:6px 8px 6px 12px;border-radius:10px;border:1px solid #EFE2D3;margin-bottom:6px;text-decoration:none;color:var(--escuro);min-height:44px}
+.oferta.top{background:var(--verde-fundo);border-color:#B9C6A0}
+.oferta .loja{flex:1;font-weight:700;font-size:15px}
+.oferta .valor{font-weight:800;font-size:15px;text-align:right}
+.oferta .valor small{display:block;font-weight:600;font-size:12px;color:var(--suave)}
+.selo{font-size:11px;font-weight:800;color:#FFFBF6;background:var(--verde);padding:3px 8px;border-radius:999px}
+.seta{width:28px;height:28px;display:flex;align-items:center;justify-content:center;color:var(--terra)}
+.comprar{display:flex;align-items:center;justify-content:center;min-height:50px;border-radius:12px;background:var(--terra);color:#FFF8F0;font-weight:800;font-size:16px;text-decoration:none}
+.vazio{padding:30px;text-align:center;color:var(--suave);background:var(--card);border-radius:18px;border:1px dashed #CDB8A5}
+.como{background:var(--bege)}
+.como .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px;padding-top:34px;padding-bottom:34px}
+.como b{display:block;font-family:Lora,serif;font-size:30px;color:var(--terra)}
+.como h3{margin:4px 0 6px;font-size:17px}
+.como p{margin:0;font-size:15px;line-height:1.5;color:var(--texto)}
+footer .wrap{padding-top:22px;padding-bottom:40px;font-size:13px;line-height:1.6;color:var(--suave)}
+#instalar{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);background:var(--escuro);color:var(--fundo);padding:12px 14px;border-radius:14px;display:none;gap:10px;align-items:center;max-width:92vw;font-size:14px;box-shadow:0 6px 24px rgba(0,0,0,.18)}
+#instalar button{min-height:40px;border-radius:10px;border:0;padding:0 14px;font-weight:800}
+#instalar .sim{background:#E2B48C;color:var(--escuro)}
+#instalar .nao{background:transparent;color:#E2B48C;border:1px solid #6B5345}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="marca" href="./"><b>Maternidade Prática</b><span>Comparador de preços</span></a>
+    <div class="atualizado" id="atualizado">Carregando preços…</div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>O que seu bebê precisa, pelo menor preço do dia.</h1>
+    <p>Todo dia eu comparo Shopee, Mercado Livre e Amazon e te mostro onde cada produto está mais barato. É só escolher a categoria e clicar.</p>
+    <div class="publi"><strong>Publicidade:</strong> esta página contém links de afiliado da Shopee, do Mercado Livre e da Amazon.</div>
+  </section>
+
+  <section class="filtros" aria-label="Filtros">
+    <div class="linha-filtro">
+      <span class="rotulo">Categoria</span>
+      <button class="chip" aria-pressed="true">Fraldas</button>
+      <button class="chip" disabled>Lenços umedecidos · em breve</button>
+      <button class="chip" disabled>Higiene · em breve</button>
+      <button class="chip" disabled>Enxoval · em breve</button>
+    </div>
+    <div class="linha-filtro" id="f-linha"><span class="rotulo">Linha</span></div>
+    <div class="linha-filtro" id="f-tamanho"><span class="rotulo">Tamanho</span></div>
+  </section>
+
+  <div class="titulo-lista">
+    <h2 id="titulo">Fraldas</h2>
+    <span class="dica">Comparando pelo preço de cada fralda</span>
+  </div>
+  <section class="grade" id="lista" aria-live="polite"></section>
+</main>
+
+<section class="como">
+  <div class="wrap">
+    <div><b>1</b><h3>Preços atualizados todo dia</h3><p>Bem cedinho, os preços são atualizados direto da Shopee, do Mercado Livre e da Amazon.</p></div>
+    <div><b>2</b><h3>Você compara por fralda</h3><p>Pacotes têm quantidades diferentes, então mostro o preço de cada fralda.</p></div>
+    <div><b>3</b><h3>Compra direto na loja</h3><p>O botão leva para a loja oficial. Você compra pelo menor preço entre as três lojas.</p></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <strong style="color:var(--escuro)">Publicidade:</strong> esta página contém links de afiliado da Shopee, do Mercado Livre e da Amazon. Como associada Amazon, recebo por compras qualificadas.
+    Os preços e a disponibilidade dos produtos estão corretos na data e no horário indicados e podem sofrer alterações. Confira sempre o valor final na loja.
+    <div style="margin-top:10px">@ellenrodriguesr9</div>
+  </div>
+</footer>
+
+<div id="instalar" role="dialog" aria-label="Instalar app">
+  <span id="instalar-texto">Quer o Maternidade Prática como app no seu celular?</span>
+  <button class="sim" id="instalar-sim">Instalar</button>
+  <button class="nao" id="instalar-nao">Agora não</button>
+</div>
+
+<script>
+const ORDEM_TAM = ["RN","P","M","G","XG","XXG","XXXG"];
+const brl = v => "R$ " + v.toFixed(2).replace(".", ",");
+const guardar = (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} };
+const lembrar = k => { try { return localStorage.getItem(k); } catch (e) { return null; } };
+const el = (tag, attrs = {}, ...filhos) => {
+  const n = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) {
+    if (k === "class") n.className = v; else if (k.startsWith("on")) n.addEventListener(k.slice(2), v); else n.setAttribute(k, v);
+  }
+  for (const f of filhos) if (f != null) n.append(f);
+  return n;
+};
+const seta = () => { const s = el("span", { class: "seta", "aria-hidden": "true" }); s.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>'; return s; };
+
+let produtos = [];
+let estado = { linha: lembrar("mp-linha") || "Todas", tamanho: lembrar("mp-tamanho") || "M" };
+
+function botoes(alvo, opcoes, atual, aoEscolher, extraClasse = "") {
+  const box = document.getElementById(alvo);
+  box.querySelectorAll("button").forEach(b => b.remove());
+  for (const op of opcoes) {
+    box.append(el("button", { class: "chip " + extraClasse, "aria-pressed": String(op === atual), onclick: () => aoEscolher(op) }, op));
+  }
+}
+
+function render() {
+  const linhas = ["Todas", ...new Set(produtos.map(p => p.linha))];
+  if (!linhas.includes(estado.linha)) estado.linha = "Todas";
+  const tamanhos = ORDEM_TAM.filter(t => produtos.some(p => p.tamanho === t && (estado.linha === "Todas" || p.linha === estado.linha)));
+  if (!tamanhos.includes(estado.tamanho)) estado.tamanho = tamanhos.includes("M") ? "M" : tamanhos[0];
+
+  botoes("f-linha", linhas, estado.linha, v => { estado.linha = v; guardar("mp-linha", v); render(); });
+  botoes("f-tamanho", tamanhos, estado.tamanho, v => { estado.tamanho = v; guardar("mp-tamanho", v); render(); }, "tam");
+  document.getElementById("titulo").textContent = "Fraldas · tamanho " + estado.tamanho;
+
+  const lista = document.getElementById("lista");
+  lista.innerHTML = "";
+  const doTamanho = produtos.filter(p => p.tamanho === estado.tamanho && (estado.linha === "Todas" || p.linha === estado.linha));
+  const grupos = {};
+  for (const p of doTamanho) (grupos[p.marca + " " + p.linha] ||= []).push(p);
+
+  const cards = Object.entries(grupos).map(([nome, pacotes]) => {
+    pacotes.sort((a, b) => a.quantidade - b.quantidade);
+    const ofertas = pacotes.flatMap(p => p.lojas.filter(l => l.preco).map(l => ({ ...l, qtd: p.quantidade })));
+    const melhor = ofertas.sort((a, b) => a.por_unidade - b.por_unidade)[0];
+    return { nome, pacotes, melhor };
+  }).sort((a, b) => (a.melhor ? a.melhor.por_unidade : 99) - (b.melhor ? b.melhor.por_unidade : 99));
+
+  if (!cards.length) { lista.append(el("div", { class: "vazio" }, "Ainda não temos produtos nesse tamanho.")); return; }
+
+  for (const c of cards) {
+    const card = el("article", { class: "card" },
+      el("div", {}, el("h3", {}, c.nome), el("div", { class: "sub" }, "Tamanho " + estado.tamanho + " · " + c.pacotes.length + (c.pacotes.length > 1 ? " pacotes" : " pacote"))));
+    if (c.melhor) {
+      card.append(el("div", { class: "melhor" },
+        el("small", {}, "Menor preço hoje · " + c.melhor.loja + " · " + c.melhor.qtd + " un"),
+        el("div", {}, el("span", { class: "preco" }, brl(c.melhor.preco)), " ", el("span", { class: "unit" }, brl(c.melhor.por_unidade) + " por fralda"))));
+    }
+    for (const p of c.pacotes) {
+      const bloco = el("div", { class: "pacote" }, el("div", { class: "pacote-titulo" }, "Pacote com " + p.quantidade + " fraldas"));
+      const lojas = [...p.lojas].sort((a, b) => (a.por_unidade || 99) - (b.por_unidade || 99));
+      for (const l of lojas) {
+        const top = c.melhor && l.preco && l.link === c.melhor.link;
+        const valor = l.preco
+          ? el("span", { class: "valor" }, brl(l.preco), el("small", {}, brl(l.por_unidade) + "/fralda"))
+          : el("span", { class: "valor" }, el("small", {}, "ver preço na loja"));
+        bloco.append(el("a", { class: "oferta" + (top ? " top" : ""), href: l.link, target: "_blank", rel: "sponsored noopener" },
+          el("span", { class: "loja" }, l.loja), top ? el("span", { class: "selo" }, "mais barato") : null, valor, seta()));
+      }
+      card.append(bloco);
+    }
+    if (c.melhor) card.append(el("a", { class: "comprar", href: c.melhor.link, target: "_blank", rel: "sponsored noopener" }, "Comprar na " + c.melhor.loja));
+    lista.append(card);
+  }
+}
+
+fetch("data/produtos.json", { cache: "no-cache" })
+  .then(r => r.json())
+  .then(d => {
+    produtos = (d.produtos || []).filter(p => (p.categoria || "Fraldas") === "Fraldas");
+    document.getElementById("atualizado").textContent = d.atualizado_em ? "Preços atualizados em " + d.atualizado_em : "";
+    render();
+  })
+  .catch(() => { document.getElementById("lista").append(el("div", { class: "vazio" }, "Não consegui carregar os preços agora. Tente de novo em instantes.")); });
+
+// App instalável
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
+let pedidoInstalar = null;
+const caixa = document.getElementById("instalar");
+const jaRecusou = lembrar("mp-instalar-nao");
+window.addEventListener("beforeinstallprompt", e => { e.preventDefault(); pedidoInstalar = e; if (!jaRecusou) caixa.style.display = "flex"; });
+document.getElementById("instalar-sim").onclick = async () => {
+  if (pedidoInstalar) { pedidoInstalar.prompt(); await pedidoInstalar.userChoice; pedidoInstalar = null; }
+  caixa.style.display = "none";
+};
+document.getElementById("instalar-nao").onclick = () => { caixa.style.display = "none"; guardar("mp-instalar-nao", "1"); };
+const ehIOS = /iphone|ipad|ipod/i.test(navigator.userAgent) && !window.navigator.standalone;
+if (ehIOS && !jaRecusou) {
+  document.getElementById("instalar-texto").textContent = "Pra ter como app: toque em Compartilhar e depois em \"Adicionar à Tela de Início\".";
+  document.getElementById("instalar-sim").style.display = "none";
+  document.getElementById("instalar-nao").textContent = "Ok";
+  setTimeout(() => { caixa.style.display = "flex"; }, 4000);
+}
+</script>
+</body>
+</html>

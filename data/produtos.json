@@ -1,0 +1,853 @@
+{
+ "atualizado_em": "",
+ "produtos": [
+  {
+   "id": "pampers-confort-sec-p-50",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Confort Sec",
+   "tamanho": "P",
+   "quantidade": 50,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/1S8idjy",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-confort-sec-p-72",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Confort Sec",
+   "tamanho": "P",
+   "quantidade": 72,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/1ADZffW",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-confort-sec-p-100",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Confort Sec",
+   "tamanho": "P",
+   "quantidade": 100,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/1kteNmG",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-confort-sec-m-70",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Confort Sec",
+   "tamanho": "M",
+   "quantidade": 70,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/1FYobBv",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-confort-sec-m-108",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Confort Sec",
+   "tamanho": "M",
+   "quantidade": 108,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/2oT9TwZ",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-confort-sec-m-148",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Confort Sec",
+   "tamanho": "M",
+   "quantidade": 148,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/2UrnHhB",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-confort-sec-g-60",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Confort Sec",
+   "tamanho": "G",
+   "quantidade": 60,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/2T1eR5Z",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-confort-sec-g-92",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Confort Sec",
+   "tamanho": "G",
+   "quantidade": 92,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/1LTJxUG",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-confort-sec-g-128",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Confort Sec",
+   "tamanho": "G",
+   "quantidade": 128,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/116y7ed",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-confort-sec-xg-58",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Confort Sec",
+   "tamanho": "XG",
+   "quantidade": 58,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/2roSBMo",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-confort-sec-xg-86",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Confort Sec",
+   "tamanho": "XG",
+   "quantidade": 86,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/1sbGx7P",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-confort-sec-xg-116",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Confort Sec",
+   "tamanho": "XG",
+   "quantidade": 116,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/2vtH7fp",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-confort-sec-xxg-56",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Confort Sec",
+   "tamanho": "XXG",
+   "quantidade": 56,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/2h6sDn1",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-confort-sec-xxg-82",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Confort Sec",
+   "tamanho": "XXG",
+   "quantidade": 82,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/2MtjAWT",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-confort-sec-xxg-112",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Confort Sec",
+   "tamanho": "XXG",
+   "quantidade": 112,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/27XKdm2",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-premium-care-p-40",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Premium Care",
+   "tamanho": "P",
+   "quantidade": 40,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/19xassx",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-premium-care-m-34",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Premium Care",
+   "tamanho": "M",
+   "quantidade": 34,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/2AsZwRF",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-premium-care-m-80",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Premium Care",
+   "tamanho": "M",
+   "quantidade": 80,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/2VtynVm",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-premium-care-m-160",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Premium Care",
+   "tamanho": "M",
+   "quantidade": 160,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/1ZuWV4Q",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-premium-care-g-68",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Premium Care",
+   "tamanho": "G",
+   "quantidade": 68,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/2VTBF8L",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-premium-care-g-94",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Premium Care",
+   "tamanho": "G",
+   "quantidade": 94,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/1z4412A",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-premium-care-g-136",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Premium Care",
+   "tamanho": "G",
+   "quantidade": 136,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/1VGi8uU",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-premium-care-xg-60",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Premium Care",
+   "tamanho": "XG",
+   "quantidade": 60,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/2XdoZNV",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-premium-care-xg-120",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Premium Care",
+   "tamanho": "XG",
+   "quantidade": 120,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/1RtP4iv",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-premium-care-xxg-56",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Premium Care",
+   "tamanho": "XXG",
+   "quantidade": 56,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/13rUJWe",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-premium-care-xxg-84",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Premium Care",
+   "tamanho": "XXG",
+   "quantidade": 84,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/1LLxFrs",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-premium-care-xxg-112",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Premium Care",
+   "tamanho": "XXG",
+   "quantidade": 112,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/2tdjmmi",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-pants-ajuste-total-m-42",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Pants Ajuste Total",
+   "tamanho": "M",
+   "quantidade": 42,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/1ux8TDG",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-pants-ajuste-total-m-84",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Pants Ajuste Total",
+   "tamanho": "M",
+   "quantidade": 84,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/15iqMzY",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-pants-ajuste-total-m-112",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Pants Ajuste Total",
+   "tamanho": "M",
+   "quantidade": 112,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/1Sq2xMy",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-pants-ajuste-total-g-72",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Pants Ajuste Total",
+   "tamanho": "G",
+   "quantidade": 72,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/159x918",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-pants-ajuste-total-g-94",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Pants Ajuste Total",
+   "tamanho": "G",
+   "quantidade": 94,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/2EmTfyF",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-pants-ajuste-total-g-144",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Pants Ajuste Total",
+   "tamanho": "G",
+   "quantidade": 144,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/2mu2efF",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-pants-ajuste-total-xg-66",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Pants Ajuste Total",
+   "tamanho": "XG",
+   "quantidade": 66,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/1MvAiC4",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-pants-ajuste-total-xg-86",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Pants Ajuste Total",
+   "tamanho": "XG",
+   "quantidade": 86,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/2NJfAnB",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-pants-ajuste-total-xg-132",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Pants Ajuste Total",
+   "tamanho": "XG",
+   "quantidade": 132,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/2GA3Z7e",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-pants-ajuste-total-xxg-60",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Pants Ajuste Total",
+   "tamanho": "XXG",
+   "quantidade": 60,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/1ufgqzE",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-pants-ajuste-total-xxg-78",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Pants Ajuste Total",
+   "tamanho": "XXG",
+   "quantidade": 78,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/2T2Ehbf",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-pants-ajuste-total-xxg-120",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Pants Ajuste Total",
+   "tamanho": "XXG",
+   "quantidade": 120,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/2tjYMj1",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-supersec-p-42",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Supersec",
+   "tamanho": "P",
+   "quantidade": 42,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/26feKBs",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-supersec-p-168",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Supersec",
+   "tamanho": "P",
+   "quantidade": 168,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/2iWrmj6",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-supersec-m-52",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Supersec",
+   "tamanho": "M",
+   "quantidade": 52,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/2afHQC4",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-supersec-m-90",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Supersec",
+   "tamanho": "M",
+   "quantidade": 90,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/2KnNoeZ",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-supersec-m-104",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Supersec",
+   "tamanho": "M",
+   "quantidade": 104,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/14Ay2oi",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-supersec-g-34",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Supersec",
+   "tamanho": "G",
+   "quantidade": 34,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/2SNxkhc",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-supersec-g-80",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Supersec",
+   "tamanho": "G",
+   "quantidade": 80,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/2nQx6u5",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-supersec-g-160",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Supersec",
+   "tamanho": "G",
+   "quantidade": 160,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/1hKZsTm",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-supersec-xg-32",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Supersec",
+   "tamanho": "XG",
+   "quantidade": 32,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/22gT2Fg",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-supersec-xg-68",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Supersec",
+   "tamanho": "XG",
+   "quantidade": 68,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/2VXEoab",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-supersec-xg-140",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Supersec",
+   "tamanho": "XG",
+   "quantidade": 140,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/2TtJqtG",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-supersec-xxg-30",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Supersec",
+   "tamanho": "XXG",
+   "quantidade": 30,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/2Paiqa2",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-supersec-xxg-64",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Supersec",
+   "tamanho": "XXG",
+   "quantidade": 64,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/1seeCE3",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-supersec-xxg-132",
+   "categoria": "Fraldas",
+   "marca": "Pampers",
+   "linha": "Supersec",
+   "tamanho": "XXG",
+   "quantidade": 132,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/1hHXuwV",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  }
+ ]
+}

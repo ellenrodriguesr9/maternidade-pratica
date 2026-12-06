@@ -132,6 +132,91 @@ def ml_menor_preco(token, catalogo):
     return min(precos) if precos else None
 
 
+# ---------- Shopee (API oficial de afiliados) ----------
+
+SHOPEE_URL = "https://open-api.affiliate.shopee.com.br/graphql"
+TAMANHOS = ["RN", "P", "M", "G", "XG", "XXG", "XXXG"]
+PALAVRAS_LINHA = {
+    "confort sec": ["confort"],
+    "premium care": ["premium"],
+    "pants ajuste total": ["ajuste"],
+    "supersec": ["supersec", "super sec", "sequinha"],
+}
+
+
+def shopee_chamar(consulta):
+    import hashlib
+
+    app, sec = os.getenv("SHOPEE_APP_ID"), os.getenv("SHOPEE_SECRET")
+    if not (app and sec):
+        return None
+    corpo = json.dumps({"query": consulta}, separators=(",", ":"))
+    ts = str(int(time.time()))
+    assinatura = hashlib.sha256((app + ts + corpo + sec).encode()).hexdigest()
+    h = {
+        "Content-Type": "application/json",
+        "Authorization": f"SHA256 Credential={app}, Timestamp={ts}, Signature={assinatura}",
+    }
+    try:
+        r = requests.post(SHOPEE_URL, data=corpo, headers=h, timeout=30)
+        dados = r.json()
+    except Exception as e:
+        print("Shopee: erro", e)
+        return None
+    if dados.get("errors"):
+        print("Shopee: erro da API", str(dados["errors"])[:300])
+        return None
+    time.sleep(0.6)
+    return dados.get("data")
+
+
+def _tokens(nome):
+    import re
+    return re.findall(r"[a-z0-9]+", nome.lower())
+
+
+def shopee_combina(nome, linha, tamanho, qtd):
+    """Só aceita o anúncio se for exatamente a mesma linha, tamanho e quantidade."""
+    n = nome.lower()
+    toks = _tokens(nome)
+    if "pampers" not in n or "kit" in toks or "combo" in toks:
+        return False
+    if not any(p in n for p in PALAVRAS_LINHA.get(linha.lower(), [linha.lower()])):
+        return False
+    if linha.lower() != "pants ajuste total" and "pants" in toks:
+        return False
+    tam = tamanho.lower()
+    outros = [t.lower() for t in TAMANHOS if t.lower() != tam]
+    if tam not in toks or any(o in toks for o in outros):
+        return False
+    q = str(qtd)
+    return any(t == q or t in (q + "un", q + "u", q + "unidades") for t in toks)
+
+
+def shopee_melhor_oferta(linha, tamanho, qtd):
+    busca = f"Pampers {linha} {tamanho} {qtd}".replace('"', "")
+    consulta = (
+        'query{productOfferV2(keyword:"%s",sortType:2,page:1,limit:50){nodes{'
+        "itemId productName priceMin priceMax offerLink ratingStar sales shopName shopType}}}" % busca
+    )
+    dados = shopee_chamar(consulta)
+    if not dados:
+        return None
+    nodes = ((dados.get("productOfferV2") or {}).get("nodes")) or []
+    bons = []
+    for nd in nodes:
+        try:
+            preco = float(nd.get("priceMin") or 0)
+        except ValueError:
+            continue
+        if preco > 0 and shopee_combina(nd.get("productName", ""), linha, tamanho, qtd):
+            bons.append((preco, nd))
+    if not bons:
+        return None
+    preco, nd = min(bons, key=lambda x: x[0])
+    return {"preco": preco, "link": nd.get("offerLink"), "nota": nd.get("ratingStar"), "loja": nd.get("shopName")}
+
+
 # ---------- montagem ----------
 
 def montar():
@@ -170,7 +255,10 @@ def montar():
                 preco = antigo and antigo.get("preco")
             lojas.append({"loja": "Mercado Livre", "link": link_ml, "preco": preco})
         link_sp = campo(l, "Link Shopee")
-        if link_sp:
+        oferta = shopee_melhor_oferta(linha_nome, tamanho, int(qtd))
+        if oferta and oferta.get("link"):
+            lojas.append({"loja": "Shopee", "link": oferta["link"], "preco": oferta["preco"]})
+        elif link_sp:
             lojas.append({"loja": "Shopee", "link": link_sp, "preco": None})
         link_az = campo(l, "Link Amazon")
         if link_az:
