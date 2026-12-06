@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "17 9 * * *"   # todo dia às 06:17 (horário de Brasília)
   workflow_dispatch:        # botão "Run workflow" para rodar na hora
+    inputs:
+      ml_code:
+        description: "Código do Mercado Livre (TG-...). Só na primeira vez; deixe vazio nas outras."
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -24,6 +29,7 @@ jobs:
           ML_CLIENT_SECRET: ${{ secrets.ML_CLIENT_SECRET }}
           ML_REFRESH_TOKEN: ${{ secrets.ML_REFRESH_TOKEN }}
           GH_PAT: ${{ secrets.GH_PAT }}
+          ML_AUTH_CODE: ${{ github.event.inputs.ml_code }}
           SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
           SHOPEE_SECRET: ${{ secrets.SHOPEE_SECRET }}
         run: python robo/atualizar.py

@@ -65,8 +65,32 @@ def campo(linha, *nomes):
 
 # ---------- Mercado Livre ----------
 
+ML_REDIRECT = "https://ellenrodriguesr9.github.io/maternidade-pratica/"
+
+
+def ml_primeiro_acesso(cid, sec, codigo):
+    """Troca o código de autorização (TG-...) pelo primeiro token e guarda o refresh token."""
+    r = requests.post(
+        "https://api.mercadolibre.com/oauth/token",
+        data={"grant_type": "authorization_code", "client_id": cid, "client_secret": sec,
+              "code": codigo.strip(), "redirect_uri": ML_REDIRECT},
+        headers={"accept": "application/json"},
+        timeout=30,
+    )
+    if r.status_code != 200:
+        print("Mercado Livre: código de autorização recusado:", r.status_code, r.text[:300])
+        return None
+    dados = r.json()
+    if dados.get("refresh_token"):
+        guardar_segredo("ML_REFRESH_TOKEN", dados["refresh_token"])
+    return dados.get("access_token")
+
+
 def ml_token():
     cid, sec, ref = (os.getenv("ML_CLIENT_ID"), os.getenv("ML_CLIENT_SECRET"), os.getenv("ML_REFRESH_TOKEN"))
+    codigo = os.getenv("ML_AUTH_CODE")
+    if cid and sec and codigo:
+        return ml_primeiro_acesso(cid, sec, codigo)
     if not (cid and sec and ref):
         print("Mercado Livre: credenciais ausentes, preços do ML ficam em branco.")
         return None

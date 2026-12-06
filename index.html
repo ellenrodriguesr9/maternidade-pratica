@@ -214,6 +214,15 @@ fetch("data/produtos.json", { cache: "no-cache" })
   })
   .catch(() => { document.getElementById("lista").append(el("div", { class: "vazio" }, "Não consegui carregar os preços agora. Tente de novo em instantes.")); });
 
+// Primeira conexão com o Mercado Livre: mostra o código de autorização para copiar
+const codigoML = new URLSearchParams(location.search).get("code");
+if (codigoML && codigoML.startsWith("TG-")) {
+  const aviso = el("div", { class: "publi", style: "display:block;background:#E7ECDB;border-color:#B9C6A0;font-size:15px" },
+    el("strong", {}, "Código do Mercado Livre: "), el("code", { style: "word-break:break-all" }, codigoML),
+    el("div", { style: "margin-top:6px" }, "Copie esse código e cole no GitHub, em Actions → Atualizar preços → Run workflow. Ele vale por poucos minutos."));
+  document.querySelector(".hero").prepend(aviso);
+}
+
 // App instalável
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
 let pedidoInstalar = null;
