@@ -95,6 +95,7 @@ footer .wrap{padding-top:22px;padding-bottom:40px;font-size:13px;line-height:1.6
       <button class="chip" disabled>Higiene · em breve</button>
       <button class="chip" disabled>Enxoval · em breve</button>
     </div>
+    <div class="linha-filtro" id="f-marca"><span class="rotulo">Marca</span></div>
     <div class="linha-filtro" id="f-linha"><span class="rotulo">Linha</span></div>
     <div class="linha-filtro" id="f-tamanho"><span class="rotulo">Tamanho</span></div>
   </section>
@@ -144,7 +145,7 @@ const el = (tag, attrs = {}, ...filhos) => {
 const seta = () => { const s = el("span", { class: "seta", "aria-hidden": "true" }); s.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>'; return s; };
 
 let produtos = [];
-let estado = { linha: lembrar("mp-linha") || "Todas", tamanho: lembrar("mp-tamanho") || "M" };
+let estado = { marca: lembrar("mp-marca") || "Todas", linha: lembrar("mp-linha") || "Todas", tamanho: lembrar("mp-tamanho") || "M" };
 
 function botoes(alvo, opcoes, atual, aoEscolher, extraClasse = "") {
   const box = document.getElementById(alvo);
@@ -155,18 +156,23 @@ function botoes(alvo, opcoes, atual, aoEscolher, extraClasse = "") {
 }
 
 function render() {
-  const linhas = ["Todas", ...new Set(produtos.map(p => p.linha))];
+  const marcas = ["Todas", ...new Set(produtos.map(p => p.marca))];
+  if (!marcas.includes(estado.marca)) estado.marca = "Todas";
+  const daMarca = produtos.filter(p => estado.marca === "Todas" || p.marca === estado.marca);
+  const linhas = ["Todas", ...new Set(daMarca.map(p => p.linha))];
   if (!linhas.includes(estado.linha)) estado.linha = "Todas";
-  const tamanhos = ORDEM_TAM.filter(t => produtos.some(p => p.tamanho === t && (estado.linha === "Todas" || p.linha === estado.linha)));
+  const filtrados = daMarca.filter(p => estado.linha === "Todas" || p.linha === estado.linha);
+  const tamanhos = ORDEM_TAM.filter(t => filtrados.some(p => p.tamanho === t));
   if (!tamanhos.includes(estado.tamanho)) estado.tamanho = tamanhos.includes("M") ? "M" : tamanhos[0];
 
+  botoes("f-marca", marcas, estado.marca, v => { estado.marca = v; estado.linha = "Todas"; guardar("mp-marca", v); guardar("mp-linha", "Todas"); render(); });
   botoes("f-linha", linhas, estado.linha, v => { estado.linha = v; guardar("mp-linha", v); render(); });
   botoes("f-tamanho", tamanhos, estado.tamanho, v => { estado.tamanho = v; guardar("mp-tamanho", v); render(); }, "tam");
   document.getElementById("titulo").textContent = "Fraldas · tamanho " + estado.tamanho;
 
   const lista = document.getElementById("lista");
   lista.innerHTML = "";
-  const doTamanho = produtos.filter(p => p.tamanho === estado.tamanho && (estado.linha === "Todas" || p.linha === estado.linha));
+  const doTamanho = filtrados.filter(p => p.tamanho === estado.tamanho);
   const grupos = {};
   for (const p of doTamanho) (grupos[p.marca + " " + p.linha] ||= []).push(p);
 

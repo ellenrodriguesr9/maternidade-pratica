@@ -1,5 +1,5 @@
 // Guarda o site no celular para abrir rápido; os preços sempre vêm da internet quando houver conexão.
-const CACHE = "mp-v1";
+const CACHE = "mp-v2";
 const BASE = ["./", "index.html", "manifest.webmanifest", "icones/icone-192.png"];
 
 self.addEventListener("install", e => {

@@ -165,7 +165,28 @@ PALAVRAS_LINHA = {
     "premium care": ["premium"],
     "pants ajuste total": ["ajuste"],
     "supersec": ["supersec", "super sec", "sequinha"],
+    "maxima protecao": ["maxima", "supreme"],
+    "natural care": ["natural care"],
+    "tripla protecao": ["tripla"],
+    "dia & noite": ["dia"],
+    "ultrasec": ["ultra"],
+    "protek": ["protek"],
+    "baby": [""],
 }
+PALAVRAS_MARCA = {
+    "pampers": ["pampers"],
+    "huggies": ["huggies"],
+    "mamypoko": ["mamypoko", "mamy poko"],
+    "babysec": ["babysec", "baby sec"],
+    "pom pom": ["pom pom", "pompom"],
+    "turma da monica": ["turma da monica"],
+}
+LINHAS_CALCA = {"pants ajuste total", "dia & noite"}
+
+
+def _sem_acento(t):
+    import unicodedata
+    return "".join(c for c in unicodedata.normalize("NFD", t.lower()) if unicodedata.category(c) != "Mn")
 
 
 def shopee_chamar(consulta):
@@ -196,18 +217,24 @@ def shopee_chamar(consulta):
 
 def _tokens(nome):
     import re
-    return re.findall(r"[a-z0-9]+", nome.lower())
+    toks = re.findall(r"[a-z0-9]+", _sem_acento(nome))
+    return ["xxg" if t == "xgg" else t for t in toks]
 
 
-def shopee_combina(nome, linha, tamanho, qtd):
-    """Só aceita o anúncio se for exatamente a mesma linha, tamanho e quantidade."""
-    n = nome.lower()
+def shopee_combina(nome, marca, linha, tamanho, qtd):
+    """Só aceita o anúncio se for exatamente a mesma marca, linha, tamanho e quantidade."""
+    n = _sem_acento(nome)
     toks = _tokens(nome)
-    if "pampers" not in n or "kit" in toks or "combo" in toks:
+    m, li = _sem_acento(marca), _sem_acento(linha)
+    if not any(p in n for p in PALAVRAS_MARCA.get(m, [m])):
         return False
-    if not any(p in n for p in PALAVRAS_LINHA.get(linha.lower(), [linha.lower()])):
+    if m == "turma da monica" and "huggies" in n:
         return False
-    if linha.lower() != "pants ajuste total" and "pants" in toks:
+    if "kit" in toks or "combo" in toks:
+        return False
+    if not any(p in n for p in PALAVRAS_LINHA.get(li, [li])):
+        return False
+    if li not in LINHAS_CALCA and any(x in toks for x in ("pants", "roupinha", "shortinho", "calca")):
         return False
     tam = tamanho.lower()
     outros = [t.lower() for t in TAMANHOS if t.lower() != tam]
@@ -217,8 +244,8 @@ def shopee_combina(nome, linha, tamanho, qtd):
     return any(t == q or t in (q + "un", q + "u", q + "unidades") for t in toks)
 
 
-def shopee_melhor_oferta(linha, tamanho, qtd):
-    busca = f"Pampers {linha} {tamanho} {qtd}".replace('"', "")
+def shopee_melhor_oferta(marca, linha, tamanho, qtd):
+    busca = f"{marca} {linha} {tamanho} {qtd}".replace('"', "").replace("&", "e")
     consulta = (
         'query{productOfferV2(keyword:"%s",sortType:2,page:1,limit:50){nodes{'
         "itemId productName priceMin priceMax offerLink ratingStar sales shopName shopType}}}" % busca
@@ -233,7 +260,7 @@ def shopee_melhor_oferta(linha, tamanho, qtd):
             preco = float(nd.get("priceMin") or 0)
         except ValueError:
             continue
-        if preco > 0 and shopee_combina(nd.get("productName", ""), linha, tamanho, qtd):
+        if preco > 0 and shopee_combina(nd.get("productName", ""), marca, linha, tamanho, qtd):
             bons.append((preco, nd))
     if not bons:
         return None
@@ -279,7 +306,7 @@ def montar():
                 preco = antigo and antigo.get("preco")
             lojas.append({"loja": "Mercado Livre", "link": link_ml, "preco": preco})
         link_sp = campo(l, "Link Shopee")
-        oferta = shopee_melhor_oferta(linha_nome, tamanho, int(qtd))
+        oferta = shopee_melhor_oferta(campo(l, "Marca") or "Pampers", linha_nome, tamanho, int(qtd))
         if oferta and oferta.get("link"):
             lojas.append({"loja": "Shopee", "link": oferta["link"], "preco": oferta["preco"]})
         elif link_sp:
