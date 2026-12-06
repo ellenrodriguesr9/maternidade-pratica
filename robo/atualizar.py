@@ -1,0 +1,206 @@
+"""
+Robô de preços da Maternidade Prática.
+
+Roda todo dia (GitHub Actions) e:
+1. lê a planilha de produtos (Google Sheets, exportada como CSV);
+2. busca o menor preço de cada produto de catálogo no Mercado Livre (API oficial);
+3. usa o preço da Amazon que está na planilha (até a API da Amazon ser liberada);
+4. calcula o preço por fralda e grava tudo em data/produtos.json, que o site lê.
+
+Variáveis de ambiente (guardadas nos "Secrets" do GitHub):
+  SHEET_ID            id da planilha (obrigatório)
+  ML_CLIENT_ID        app de desenvolvedor do Mercado Livre (opcional)
+  ML_CLIENT_SECRET    idem
+  ML_REFRESH_TOKEN    token de renovação do Mercado Livre
+  GH_PAT + GITHUB_REPOSITORY  para guardar o novo token de renovação (o ML troca a cada uso)
+"""
+
+import base64
+import csv
+import io
+import json
+import os
+import sys
+import time
+from datetime import datetime, timezone, timedelta
+
+import requests
+
+RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SAIDA = os.path.join(RAIZ, "data", "produtos.json")
+BRT = timezone(timedelta(hours=-3))
+UA = {"User-Agent": "MaternidadePratica/1.0 (+https://github.com/ellenrodriguesr9/maternidade-pratica)"}
+
+
+def ler_planilha(sheet_id):
+    url = f"https://docs.google.com/spreadsheets/d/{sheet_id}/export?format=csv&gid=0"
+    r = requests.get(url, headers=UA, timeout=30)
+    r.raise_for_status()
+    r.encoding = "utf-8"
+    return list(csv.DictReader(io.StringIO(r.text)))
+
+
+def num(texto):
+    """'R$ 1.234,56' -> 1234.56 ; '' -> None"""
+    if texto is None:
+        return None
+    t = str(texto).replace("R$", "").replace(" ", "").strip()
+    if not t:
+        return None
+    if "," in t:
+        t = t.replace(".", "").replace(",", ".")
+    try:
+        return float(t)
+    except ValueError:
+        return None
+
+
+def campo(linha, *nomes):
+    for n in nomes:
+        for k, v in linha.items():
+            if k and k.strip().lower().startswith(n.lower()):
+                return (v or "").strip()
+    return ""
+
+
+# ---------- Mercado Livre ----------
+
+def ml_token():
+    cid, sec, ref = (os.getenv("ML_CLIENT_ID"), os.getenv("ML_CLIENT_SECRET"), os.getenv("ML_REFRESH_TOKEN"))
+    if not (cid and sec and ref):
+        print("Mercado Livre: credenciais ausentes, preços do ML ficam em branco.")
+        return None
+    r = requests.post(
+        "https://api.mercadolibre.com/oauth/token",
+        data={"grant_type": "refresh_token", "client_id": cid, "client_secret": sec, "refresh_token": ref},
+        headers={"accept": "application/json"},
+        timeout=30,
+    )
+    if r.status_code != 200:
+        print("Mercado Livre: não consegui renovar o token:", r.status_code, r.text[:300])
+        return None
+    dados = r.json()
+    novo = dados.get("refresh_token")
+    if novo and novo != ref:
+        guardar_segredo("ML_REFRESH_TOKEN", novo)
+    return dados.get("access_token")
+
+
+def guardar_segredo(nome, valor):
+    """Atualiza um Secret do repositório (o ML só aceita cada refresh token uma vez)."""
+    pat, repo = os.getenv("GH_PAT"), os.getenv("GITHUB_REPOSITORY")
+    if not (pat and repo):
+        print(f"Aviso: sem GH_PAT, não salvei o novo {nome}. Na próxima execução o token antigo pode falhar.")
+        return
+    from nacl import encoding, public
+
+    h = {"Authorization": f"Bearer {pat}", "Accept": "application/vnd.github+json"}
+    chave = requests.get(f"https://api.github.com/repos/{repo}/actions/secrets/public-key", headers=h, timeout=30).json()
+    pk = public.PublicKey(chave["key"].encode(), encoding.Base64Encoder())
+    cifrado = base64.b64encode(public.SealedBox(pk).encrypt(valor.encode())).decode()
+    r = requests.put(
+        f"https://api.github.com/repos/{repo}/actions/secrets/{nome}",
+        headers=h,
+        json={"encrypted_value": cifrado, "key_id": chave["key_id"]},
+        timeout=30,
+    )
+    print(f"Secret {nome} atualizado: HTTP {r.status_code}")
+
+
+def ml_menor_preco(token, catalogo):
+    """Menor preço entre os vendedores ativos daquele produto de catálogo."""
+    if not (token and catalogo):
+        return None
+    h = {"Authorization": f"Bearer {token}", **UA}
+    precos = []
+    try:
+        r = requests.get(f"https://api.mercadolibre.com/products/{catalogo}/items", headers=h, timeout=30)
+        if r.status_code == 200:
+            for it in r.json().get("results", []):
+                p = it.get("price")
+                if p:
+                    precos.append(float(p))
+        if not precos:
+            r = requests.get(f"https://api.mercadolibre.com/products/{catalogo}", headers=h, timeout=30)
+            if r.status_code == 200:
+                bb = (r.json() or {}).get("buy_box_winner") or {}
+                if bb.get("price"):
+                    precos.append(float(bb["price"]))
+    except requests.RequestException as e:
+        print("Erro ML", catalogo, e)
+    time.sleep(0.4)
+    return min(precos) if precos else None
+
+
+# ---------- montagem ----------
+
+def montar():
+    sheet_id = os.getenv("SHEET_ID")
+    if not sheet_id:
+        sys.exit("Falta o SHEET_ID.")
+    linhas = ler_planilha(sheet_id)
+    token = ml_token()
+
+    anterior = {}
+    if os.path.exists(SAIDA):
+        try:
+            for p in json.load(open(SAIDA, encoding="utf-8")).get("produtos", []):
+                anterior[p["id"]] = p
+        except Exception:
+            pass
+
+    produtos = []
+    for i, l in enumerate(linhas):
+        if campo(l, "Mostrar").lower().startswith("n"):
+            continue
+        linha_nome = campo(l, "Linha")
+        tamanho = campo(l, "Tamanho").upper()
+        qtd = num(campo(l, "Fraldas no pacote", "Quantidade"))
+        if not (linha_nome and tamanho and qtd):
+            continue
+        catalogo = campo(l, "ID cat")
+        pid = f"{campo(l, 'Marca')}-{linha_nome}-{tamanho}-{int(qtd)}".lower().replace(" ", "-")
+
+        lojas = []
+        link_ml = campo(l, "Link Mercado")
+        if link_ml:
+            preco = ml_menor_preco(token, catalogo)
+            if preco is None and pid in anterior:
+                antigo = next((x for x in anterior[pid]["lojas"] if x["loja"] == "Mercado Livre"), None)
+                preco = antigo and antigo.get("preco")
+            lojas.append({"loja": "Mercado Livre", "link": link_ml, "preco": preco})
+        link_sp = campo(l, "Link Shopee")
+        if link_sp:
+            lojas.append({"loja": "Shopee", "link": link_sp, "preco": None})
+        link_az = campo(l, "Link Amazon")
+        if link_az:
+            lojas.append({"loja": "Amazon", "link": link_az, "preco": num(campo(l, "Preço Amazon", "Preco Amazon"))})
+
+        for lj in lojas:
+            lj["por_unidade"] = round(lj["preco"] / qtd, 4) if lj["preco"] else None
+        if not lojas:
+            continue
+        produtos.append({
+            "id": pid,
+            "categoria": campo(l, "Categoria") or "Fraldas",
+            "marca": campo(l, "Marca"),
+            "linha": linha_nome,
+            "tamanho": tamanho,
+            "quantidade": int(qtd),
+            "lojas": lojas,
+        })
+
+    os.makedirs(os.path.dirname(SAIDA), exist_ok=True)
+    agora = datetime.now(BRT)
+    json.dump(
+        {"atualizado_em": agora.strftime("%d/%m/%Y às %H:%M"), "produtos": produtos},
+        open(SAIDA, "w", encoding="utf-8"),
+        ensure_ascii=False,
+        indent=1,
+    )
+    com_preco = sum(1 for p in produtos for lj in p["lojas"] if lj["preco"])
+    print(f"{len(produtos)} produtos gravados, {com_preco} preços encontrados.")
+
+
+if __name__ == "__main__":
+    montar()
