@@ -1,5 +1,5 @@
 {
- "atualizado_em": "06/12/2026 às 16:12",
+ "atualizado_em": "06/12/2026 às 17:00",
  "produtos": [
   {
    "id": "pampers-confort-sec-p-50",
@@ -12,6 +12,18 @@
     {
      "loja": "Mercado Livre",
      "link": "https://meli.la/1S8idjy",
+     "preco": null,
+     "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/6VQ0Dbs6Ea",
+     "preco": 50.99,
+     "por_unidade": 1.0198
+    },
+    {
+     "loja": "Amazon",
+     "link": "https://www.amazon.com.br/dp/B07GMCX7P4?tag=ellenrodrig08-20",
      "preco": null,
      "por_unidade": null
     }
@@ -30,6 +42,18 @@
      "link": "https://meli.la/1ADZffW",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/50bCQrFtDy",
+     "preco": 107.75,
+     "por_unidade": 1.4965
+    },
+    {
+     "loja": "Amazon",
+     "link": "https://www.amazon.com.br/dp/B095D5PSPG?tag=ellenrodrig08-20",
+     "preco": null,
+     "por_unidade": null
     }
    ]
   },
@@ -46,6 +70,12 @@
      "link": "https://meli.la/1kteNmG",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/gSDGtnz8H",
+     "preco": 134.7,
+     "por_unidade": 1.347
     }
    ]
   },
@@ -68,6 +98,12 @@
      "link": "https://s.shopee.com.br/4qHmBEBGJ0",
      "preco": 89.99,
      "por_unidade": 1.2856
+    },
+    {
+     "loja": "Amazon",
+     "link": "https://www.amazon.com.br/dp/B07GMBH9WF?tag=ellenrodrig08-20",
+     "preco": null,
+     "por_unidade": null
     }
    ]
   },
@@ -90,6 +126,12 @@
      "link": "https://s.shopee.com.br/4qHmBETLGX",
      "preco": 139.99,
      "por_unidade": 1.2962
+    },
+    {
+     "loja": "Amazon",
+     "link": "https://www.amazon.com.br/dp/B0GW3TH25S?tag=ellenrodrig08-20",
+     "preco": null,
+     "por_unidade": null
     }
    ]
   },
@@ -112,6 +154,12 @@
      "link": "https://s.shopee.com.br/W8n1H1RB5",
      "preco": 249.99,
      "por_unidade": 1.6891
+    },
+    {
+     "loja": "Amazon",
+     "link": "https://www.amazon.com.br/dp/B0841NWWP9?tag=ellenrodrig08-20",
+     "preco": null,
+     "por_unidade": null
     }
    ]
   },
@@ -128,12 +176,6 @@
      "link": "https://meli.la/2T1eR5Z",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/4fyLyw36br",
-     "preco": 99.9,
-     "por_unidade": 1.665
     }
    ]
   },
@@ -148,6 +190,12 @@
     {
      "loja": "Mercado Livre",
      "link": "https://meli.la/1LTJxUG",
+     "preco": null,
+     "por_unidade": null
+    },
+    {
+     "loja": "Amazon",
+     "link": "https://www.amazon.com.br/dp/B0GW48RBS7?tag=ellenrodrig08-20",
      "preco": null,
      "por_unidade": null
     }
@@ -166,6 +214,18 @@
      "link": "https://meli.la/116y7ed",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/qldTDmwlC",
+     "preco": 199.99,
+     "por_unidade": 1.5624
+    },
+    {
+     "loja": "Amazon",
+     "link": "https://www.amazon.com.br/dp/B08K4L37HD?tag=ellenrodrig08-20",
+     "preco": null,
+     "por_unidade": null
     }
    ]
   },
@@ -182,6 +242,12 @@
      "link": "https://meli.la/2roSBMo",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/AUw8yzTGRU",
+     "preco": 97.46,
+     "por_unidade": 1.6803
     }
    ]
   },
@@ -226,6 +292,12 @@
      "link": "https://s.shopee.com.br/8VB4XzNmLp",
      "preco": 199.99,
      "por_unidade": 1.7241
+    },
+    {
+     "loja": "Amazon",
+     "link": "https://www.amazon.com.br/dp/B084BNQ7PK?tag=ellenrodrig08-20",
+     "preco": null,
+     "por_unidade": null
     }
    ]
   },
@@ -258,6 +330,18 @@
      "link": "https://meli.la/2MtjAWT",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/20xarNi24J",
+     "preco": 165.9,
+     "por_unidade": 2.0232
+    },
+    {
+     "loja": "Amazon",
+     "link": "https://www.amazon.com.br/dp/B0GW3YY6FY?tag=ellenrodrig08-20",
+     "preco": null,
+     "por_unidade": null
     }
    ]
   },
@@ -274,12 +358,6 @@
      "link": "https://meli.la/27XKdm2",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/6q2qYvlaLb",
-     "preco": 199.99,
-     "por_unidade": 1.7856
     }
    ]
   },
@@ -302,6 +380,12 @@
      "link": "https://s.shopee.com.br/9fN1w8wrk2",
      "preco": 63.99,
      "por_unidade": 1.5998
+    },
+    {
+     "loja": "Amazon",
+     "link": "https://www.amazon.com.br/dp/B07GQ136TS?tag=ellenrodrig08-20",
+     "preco": null,
+     "por_unidade": null
     }
    ]
   },
@@ -318,6 +402,18 @@
      "link": "https://meli.la/2AsZwRF",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/LpMsKNVTT",
+     "preco": 45.99,
+     "por_unidade": 1.3526
+    },
+    {
+     "loja": "Amazon",
+     "link": "https://www.amazon.com.br/dp/B07GPY9245?tag=ellenrodrig08-20",
+     "preco": null,
+     "por_unidade": null
     }
    ]
   },
@@ -332,6 +428,12 @@
     {
      "loja": "Mercado Livre",
      "link": "https://meli.la/2VtynVm",
+     "preco": null,
+     "por_unidade": null
+    },
+    {
+     "loja": "Amazon",
+     "link": "https://www.amazon.com.br/dp/B07GPXZR89?tag=ellenrodrig08-20",
      "preco": null,
      "por_unidade": null
     }
@@ -364,6 +466,12 @@
     {
      "loja": "Mercado Livre",
      "link": "https://meli.la/2VTBF8L",
+     "preco": null,
+     "por_unidade": null
+    },
+    {
+     "loja": "Amazon",
+     "link": "https://www.amazon.com.br/dp/B07GQYB3WP?tag=ellenrodrig08-20",
      "preco": null,
      "por_unidade": null
     }
@@ -414,12 +522,6 @@
      "link": "https://meli.la/2XdoZNV",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/1BOToXFYLN",
-     "preco": 111.0,
-     "por_unidade": 1.85
     }
    ]
   },
@@ -436,12 +538,6 @@
      "link": "https://meli.la/1RtP4iv",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/7Kz79s9oUw",
-     "preco": 339.0,
-     "por_unidade": 2.825
     }
    ]
   },
@@ -460,10 +556,10 @@
      "por_unidade": null
     },
     {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/AAJIX5GUKN",
-     "preco": 111.0,
-     "por_unidade": 1.9821
+     "loja": "Amazon",
+     "link": "https://www.amazon.com.br/dp/B07GQQDYH1?tag=ellenrodrig08-20",
+     "preco": null,
+     "por_unidade": null
     }
    ]
   },
@@ -546,10 +642,10 @@
      "por_unidade": null
     },
     {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/3g5on8wpgc",
-     "preco": 159.9,
-     "por_unidade": 1.4277
+     "loja": "Amazon",
+     "link": "https://www.amazon.com.br/dp/B0C5SQNSL4?tag=ellenrodrig08-20",
+     "preco": null,
+     "por_unidade": null
     }
    ]
   },
@@ -564,6 +660,12 @@
     {
      "loja": "Mercado Livre",
      "link": "https://meli.la/159x918",
+     "preco": null,
+     "por_unidade": null
+    },
+    {
+     "loja": "Amazon",
+     "link": "https://www.amazon.com.br/dp/B0BV7JLHVN?tag=ellenrodrig08-20",
      "preco": null,
      "por_unidade": null
     }
@@ -582,12 +684,6 @@
      "link": "https://meli.la/2EmTfyF",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/qldPwPDXa",
-     "preco": 163.0,
-     "por_unidade": 1.734
     }
    ]
   },
@@ -602,6 +698,12 @@
     {
      "loja": "Mercado Livre",
      "link": "https://meli.la/2mu2efF",
+     "preco": null,
+     "por_unidade": null
+    },
+    {
+     "loja": "Amazon",
+     "link": "https://www.amazon.com.br/dp/B0CGYR8GBT?tag=ellenrodrig08-20",
      "preco": null,
      "por_unidade": null
     }
@@ -674,12 +776,6 @@
      "link": "https://meli.la/1ufgqzE",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/1gKkPUHF0N",
-     "preco": 124.9,
-     "por_unidade": 2.0817
     }
    ]
   },
@@ -718,6 +814,12 @@
      "link": "https://s.shopee.com.br/9KkBXa5n6H",
      "preco": 438.14,
      "por_unidade": 3.6512
+    },
+    {
+     "loja": "Amazon",
+     "link": "https://www.amazon.com.br/dp/B0CGY6WDHC?tag=ellenrodrig08-20",
+     "preco": null,
+     "por_unidade": null
     }
    ]
   },
@@ -784,10 +886,10 @@
      "por_unidade": null
     },
     {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/1CWQR9dhp",
-     "preco": 103.46,
-     "por_unidade": 1.1496
+     "loja": "Amazon",
+     "link": "https://www.amazon.com.br/dp/B07X4GWDZY?tag=ellenrodrig08-20",
+     "preco": null,
+     "por_unidade": null
     }
    ]
   },
@@ -820,12 +922,6 @@
      "link": "https://meli.la/2SNxkhc",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/4fyLz1R4Un",
-     "preco": 33.99,
-     "por_unidade": 0.9997
     }
    ]
   },
@@ -844,10 +940,10 @@
      "por_unidade": null
     },
     {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/1CWQS0qfh",
-     "preco": 87.0,
-     "por_unidade": 1.0875
+     "loja": "Amazon",
+     "link": "https://www.amazon.com.br/dp/B07X4GVF9H?tag=ellenrodrig08-20",
+     "preco": null,
+     "por_unidade": null
     }
    ]
   },
@@ -862,6 +958,12 @@
     {
      "loja": "Mercado Livre",
      "link": "https://meli.la/1hKZsTm",
+     "preco": null,
+     "por_unidade": null
+    },
+    {
+     "loja": "Amazon",
+     "link": "https://www.amazon.com.br/dp/B0FXXVFZWP?tag=ellenrodrig08-20",
      "preco": null,
      "por_unidade": null
     }
@@ -880,12 +982,6 @@
      "link": "https://meli.la/22gT2Fg",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/3B9YCHNvDo",
-     "preco": 35.99,
-     "por_unidade": 1.1247
     }
    ]
   },
@@ -902,6 +998,12 @@
      "link": "https://meli.la/2VXEoab",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/907LCH7qVd",
+     "preco": 123.52,
+     "por_unidade": 1.8165
     }
    ]
   },
