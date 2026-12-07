@@ -44,6 +44,13 @@ h2{font-family:Lora,serif;font-size:24px;margin:0}
 .grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px;padding-bottom:40px}
 .card{background:var(--card);border:1px solid var(--borda);border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:14px}
 .card h3{font-family:Lora,serif;font-size:20px;margin:0}
+.card-topo{display:flex;gap:14px;align-items:center}
+.card-topo img{width:76px;height:76px;object-fit:contain;border-radius:12px;background:#fff;border:1px solid var(--borda);flex:none}
+.pacote-titulo{display:flex;align-items:center;gap:10px}
+.pacote-titulo img{width:34px;height:34px;object-fit:contain;border-radius:8px;background:#fff;border:1px solid var(--borda)}
+.esgotado-tag{display:inline-block;font-size:12px;font-weight:700;color:#8a6d5a;background:#efe4d8;border-radius:999px;padding:3px 10px}
+.card.esgotado{opacity:.6}
+.pacote.esgotado .pacote-titulo{color:#8a6d5a}
 .sub{font-size:14px;color:var(--suave)}
 .melhor{background:#F3E7DA;border-radius:12px;padding:12px 14px}
 .melhor small{display:block;font-size:12px;font-weight:800;color:var(--verde);text-transform:uppercase;letter-spacing:.05em}
@@ -182,26 +189,35 @@ function render() {
   const grupos = {};
   for (const p of doTamanho) (grupos[p.marca + " " + p.linha] ||= []).push(p);
 
+  const temLink = p => p.lojas && p.lojas.some(l => l.link);
   const cards = Object.entries(grupos).map(([nome, pacotes]) => {
-    pacotes.sort((a, b) => a.quantidade - b.quantidade);
+    pacotes.sort((a, b) => (temLink(b) - temLink(a)) || (a.quantidade - b.quantidade));
     const ofertas = pacotes.flatMap(p => p.lojas.filter(l => l.preco).map(l => ({ ...l, qtd: p.quantidade })));
     const melhor = ofertas.sort((a, b) => a.por_unidade - b.por_unidade)[0];
-    return { nome, pacotes, melhor };
-  }).sort((a, b) => (a.melhor ? a.melhor.por_unidade : 99) - (b.melhor ? b.melhor.por_unidade : 99));
+    const esgotado = !pacotes.some(temLink);
+    const fotoPac = (melhor && pacotes.find(p => p.lojas.some(l => l.link === melhor.link) && p.imagem)) || pacotes.find(p => p.imagem);
+    return { nome, pacotes, melhor, esgotado, foto: fotoPac && fotoPac.imagem };
+  }).sort((a, b) => (a.esgotado - b.esgotado) || ((a.melhor ? a.melhor.por_unidade : 99) - (b.melhor ? b.melhor.por_unidade : 99)));
 
   if (!cards.length) { lista.append(el("div", { class: "vazio" }, "Ainda não temos produtos nesse tamanho.")); return; }
 
   for (const c of cards) {
-    const card = el("article", { class: "card" },
-      el("div", {}, el("h3", {}, c.nome), el("div", { class: "sub" }, "Tamanho " + estado.tamanho + " · " + c.pacotes.length + (c.pacotes.length > 1 ? " pacotes" : " pacote"))));
+    const info = el("div", {}, el("h3", {}, c.nome),
+      el("div", { class: "sub" }, "Tamanho " + estado.tamanho + " · " + c.pacotes.length + (c.pacotes.length > 1 ? " pacotes" : " pacote")),
+      c.esgotado ? el("span", { class: "esgotado-tag" }, "Esgotado no momento") : null);
+    const topo = el("div", { class: "card-topo" }, c.foto ? el("img", { src: c.foto, alt: c.nome, loading: "lazy" }) : null, info);
+    const card = el("article", { class: "card" + (c.esgotado ? " esgotado" : "") }, topo);
     if (c.melhor) {
       card.append(el("div", { class: "melhor" },
         el("small", {}, "Menor preço hoje · " + c.melhor.loja + " · " + c.melhor.qtd + " un"),
         el("div", {}, el("span", { class: "preco" }, brl(c.melhor.preco)), " ", el("span", { class: "unit" }, brl(c.melhor.por_unidade) + " por fralda"))));
     }
     for (const p of c.pacotes) {
-      const bloco = el("div", { class: "pacote" }, el("div", { class: "pacote-titulo" }, "Pacote com " + p.quantidade + " fraldas"));
-      const lojas = [...p.lojas].sort((a, b) => (a.por_unidade || 99) - (b.por_unidade || 99));
+      const sem = !temLink(p);
+      const bloco = el("div", { class: "pacote" + (sem ? " esgotado" : "") },
+        el("div", { class: "pacote-titulo" }, p.imagem ? el("img", { src: p.imagem, alt: "", loading: "lazy" }) : null,
+          el("span", {}, "Pacote com " + p.quantidade + " fraldas"), sem ? el("span", { class: "esgotado-tag" }, "Esgotado") : null));
+      const lojas = [...p.lojas].filter(l => l.link).sort((a, b) => (a.por_unidade || 99) - (b.por_unidade || 99));
       for (const l of lojas) {
         const top = c.melhor && l.preco && l.link === c.melhor.link;
         const valor = l.preco

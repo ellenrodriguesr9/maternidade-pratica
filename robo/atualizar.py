@@ -270,7 +270,7 @@ def shopee_melhor_oferta(marca, linha, tamanho, qtd):
     busca = f"{marca} {linha} {tamanho} {qtd}".replace('"', "").replace("&", "e")
     consulta = (
         'query{productOfferV2(keyword:"%s",sortType:2,page:1,limit:50){nodes{'
-        "itemId productName priceMin priceMax offerLink ratingStar sales shopName shopType}}}" % busca
+        "itemId productName priceMin priceMax offerLink imageUrl ratingStar sales shopName shopType}}}" % busca
     )
     dados = shopee_chamar(consulta)
     if not dados:
@@ -287,7 +287,7 @@ def shopee_melhor_oferta(marca, linha, tamanho, qtd):
     if not bons:
         return None
     preco, nd = min(bons, key=lambda x: x[0])
-    return {"preco": preco, "link": nd.get("offerLink"), "nota": nd.get("ratingStar"), "loja": nd.get("shopName")}
+    return {"preco": preco, "link": nd.get("offerLink"), "imagem": nd.get("imageUrl"), "nota": nd.get("ratingStar"), "loja": nd.get("shopName")}
 
 
 # ---------- montagem ----------
@@ -320,8 +320,10 @@ def pague_menos_melhor_oferta(marca, linha, tamanho, qtd):
                 of = vend.get("commertialOffer", {})
                 preco = of.get("Price")
                 if preco and of.get("AvailableQuantity", 0) > 0 and (melhor is None or preco < melhor["preco"]):
+                    imgs = item.get("images") or []
                     melhor = {"preco": round(float(preco), 2),
-                              "link": f"https://www.paguemenos.com.br/{prod.get('linkText')}/p?{PM_UTM}"}
+                              "link": f"https://www.paguemenos.com.br/{prod.get('linkText')}/p?{PM_UTM}",
+                              "imagem": imgs[0].get("imageUrl") if imgs else None}
     return melhor
 
 
@@ -375,8 +377,8 @@ def montar():
 
         for lj in lojas:
             lj["por_unidade"] = round(lj["preco"] / qtd, 4) if lj["preco"] else None
-        if not lojas:
-            continue
+        imagem = ((oferta_pm or {}).get("imagem") or (oferta or {}).get("imagem")
+                  or campo(l, "Imagem") or (anterior.get(pid) or {}).get("imagem"))
         produtos.append({
             "id": pid,
             "categoria": campo(l, "Categoria") or "Fraldas",
@@ -385,6 +387,8 @@ def montar():
             "linha": linha_nome,
             "tamanho": tamanho,
             "quantidade": int(qtd),
+            "imagem": imagem,
+            "esgotado": not lojas,
             "lojas": lojas,
         })
 
