@@ -1,5 +1,5 @@
 {
- "atualizado_em": "07/12/2026 às 00:19",
+ "atualizado_em": "07/12/2026 às 00:38",
  "produtos": [
   {
    "id": "pampers-confort-sec-p-50",
@@ -9,6 +9,8 @@
    "linha": "Confort Sec",
    "tamanho": "P",
    "quantidade": 50,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ay-ms9wpxwoa0ayd2",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -38,6 +40,8 @@
    "linha": "Confort Sec",
    "tamanho": "P",
    "quantidade": 72,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/910558/7500435181297_1.jpg?v=638572535266900000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -73,6 +77,8 @@
    "linha": "Confort Sec",
    "tamanho": "P",
    "quantidade": 100,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l6-mmkl5bapjldw58",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -96,12 +102,20 @@
    "linha": "Confort Sec",
    "tamanho": "M",
    "quantidade": 70,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1116258/7500435106665_1.jpg?v=639017460147830000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
      "link": "https://meli.la/1FYobBv",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/4qHmBEBGJ0",
+     "preco": 89.99,
+     "por_unidade": 1.2856
     },
     {
      "loja": "Pague Menos",
@@ -125,6 +139,8 @@
    "linha": "Confort Sec",
    "tamanho": "M",
    "quantidade": 108,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1171669/fralda-pampers-confort-sec-m-108-unidades-principal.png.png?v=639144399759230000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -160,6 +176,8 @@
    "linha": "Confort Sec",
    "tamanho": "M",
    "quantidade": 148,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1116274/7500435130233_1.jpg?v=639017460639700000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -195,6 +213,8 @@
    "linha": "Confort Sec",
    "tamanho": "G",
    "quantidade": 60,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1116266/7500435106672_1.jpg?v=639017460391070000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -224,6 +244,8 @@
    "linha": "Confort Sec",
    "tamanho": "G",
    "quantidade": 92,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1177753/7500435264716_1.jpg?v=639154794626230000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -259,6 +281,8 @@
    "linha": "Confort Sec",
    "tamanho": "G",
    "quantidade": 128,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1116282/7500435130240_1.jpg?v=639017460889700000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -294,6 +318,8 @@
    "linha": "Confort Sec",
    "tamanho": "XG",
    "quantidade": 58,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1116298/7500435132602_1.jpg?v=639017461349370000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -323,6 +349,8 @@
    "linha": "Confort Sec",
    "tamanho": "XG",
    "quantidade": 86,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1177697/7500435264693_1.jpg?v=639154793865630000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -352,6 +380,8 @@
    "linha": "Confort Sec",
    "tamanho": "XG",
    "quantidade": 116,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1116290/7500435130257_1.jpg?v=639017461145330000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -387,6 +417,8 @@
    "linha": "Confort Sec",
    "tamanho": "XXG",
    "quantidade": 56,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8257x-mrvjlb2kfqiua9",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -410,6 +442,8 @@
    "linha": "Confort Sec",
    "tamanho": "XXG",
    "quantidade": 82,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1186556/Padrao-1200--10-.jpg?v=639316410879470000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -445,6 +479,8 @@
    "linha": "Confort Sec",
    "tamanho": "XXG",
    "quantidade": 112,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-moymc1ekvh1cd2",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -468,6 +504,8 @@
    "linha": "Premium Care",
    "tamanho": "P",
    "quantidade": 40,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259s-ms9yujo8fd376e",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -497,6 +535,8 @@
    "linha": "Premium Care",
    "tamanho": "M",
    "quantidade": 34,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258g-ms437gx67htw7e",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -526,6 +566,8 @@
    "linha": "Premium Care",
    "tamanho": "M",
    "quantidade": 80,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1096251/7500435132435_1.jpg?v=638979340528830000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -561,6 +603,8 @@
    "linha": "Premium Care",
    "tamanho": "M",
    "quantidade": 160,
+   "imagem": null,
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -578,6 +622,8 @@
    "linha": "Premium Care",
    "tamanho": "G",
    "quantidade": 68,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1096259/7500435132442_1.jpg?v=638979340887000000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -613,6 +659,8 @@
    "linha": "Premium Care",
    "tamanho": "G",
    "quantidade": 94,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1170509/7500435254328_1.jpg?v=639136148496500000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -642,6 +690,8 @@
    "linha": "Premium Care",
    "tamanho": "G",
    "quantidade": 136,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1028561/Fralda-Pampers-Premium-Care-Topissima---G---136-Unidades.jpg?v=638857617074730000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -665,6 +715,8 @@
    "linha": "Premium Care",
    "tamanho": "XG",
    "quantidade": 60,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1096267/7500435132459_1.jpg?v=638979341228900000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -694,6 +746,8 @@
    "linha": "Premium Care",
    "tamanho": "XG",
    "quantidade": 120,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lq-mp5sjexjk35v40",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -717,6 +771,8 @@
    "linha": "Premium Care",
    "tamanho": "XXG",
    "quantidade": 56,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1096275/7500435132466_1.jpg?v=638979341657100000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -752,18 +808,14 @@
    "linha": "Premium Care",
    "tamanho": "XXG",
    "quantidade": 84,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1170501/7500435254342_1.jpg?v=639136148311000000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
      "link": "https://meli.la/1LLxFrs",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/7VIXszwcox",
-     "preco": 242.89,
-     "por_unidade": 2.8915
     },
     {
      "loja": "Pague Menos",
@@ -781,6 +833,8 @@
    "linha": "Premium Care",
    "tamanho": "XXG",
    "quantidade": 112,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1028588/Fralda-Pampers-Premium-Care-Topissima---XXG---112-Unidades.jpg?v=638857617085900000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -804,6 +858,8 @@
    "linha": "Pants Ajuste Total",
    "tamanho": "M",
    "quantidade": 42,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258p-mv7nuo5ko8awda",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -827,6 +883,8 @@
    "linha": "Pants Ajuste Total",
    "tamanho": "M",
    "quantidade": 84,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mu5szj5wm4g2df",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -850,12 +908,20 @@
    "linha": "Pants Ajuste Total",
    "tamanho": "M",
    "quantidade": 112,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1178194/7500435205771_1.jpg?v=639154829096730000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
      "link": "https://meli.la/1Sq2xMy",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/3g5on8wpgc",
+     "preco": 159.9,
+     "por_unidade": 1.4277
     },
     {
      "loja": "Pague Menos",
@@ -879,12 +945,20 @@
    "linha": "Pants Ajuste Total",
    "tamanho": "G",
    "quantidade": 72,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l8-msbp2rsp31ms1b",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
      "link": "https://meli.la/159x918",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/9V3cI1d0eE",
+     "preco": 149.82,
+     "por_unidade": 2.0808
     },
     {
      "loja": "Amazon",
@@ -902,6 +976,8 @@
    "linha": "Pants Ajuste Total",
    "tamanho": "G",
    "quantidade": 94,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfljv9qixbt0b1",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -925,6 +1001,8 @@
    "linha": "Pants Ajuste Total",
    "tamanho": "G",
    "quantidade": 144,
+   "imagem": null,
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -948,6 +1026,8 @@
    "linha": "Pants Ajuste Total",
    "tamanho": "XG",
    "quantidade": 66,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8261f-mlgfv5968zk83e",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -971,12 +1051,20 @@
    "linha": "Pants Ajuste Total",
    "tamanho": "XG",
    "quantidade": 86,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mpp880v8whdudf",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
      "link": "https://meli.la/2NJfAnB",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/6AnA6SroC5",
+     "preco": 111.0,
+     "por_unidade": 1.2907
     }
    ]
   },
@@ -988,6 +1076,8 @@
    "linha": "Pants Ajuste Total",
    "tamanho": "XG",
    "quantidade": 132,
+   "imagem": null,
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -1005,6 +1095,8 @@
    "linha": "Pants Ajuste Total",
    "tamanho": "XXG",
    "quantidade": 60,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-823qi-mooiw7l8idc02a",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -1028,6 +1120,8 @@
    "linha": "Pants Ajuste Total",
    "tamanho": "XXG",
    "quantidade": 78,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfljhea0ye4gc3",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -1051,6 +1145,8 @@
    "linha": "Pants Ajuste Total",
    "tamanho": "XXG",
    "quantidade": 120,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-msob00xxbdvq50",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -1080,6 +1176,8 @@
    "linha": "Supersec",
    "tamanho": "P",
    "quantidade": 42,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258q-ms2omem2k1s48f",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -1103,6 +1201,8 @@
    "linha": "Supersec",
    "tamanho": "P",
    "quantidade": 168,
+   "imagem": null,
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -1120,18 +1220,14 @@
    "linha": "Supersec",
    "tamanho": "M",
    "quantidade": 52,
+   "imagem": null,
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
      "link": "https://meli.la/2afHQC4",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/5Auchdqx6S",
-     "preco": 74.9,
-     "por_unidade": 1.4404
     }
    ]
   },
@@ -1143,6 +1239,8 @@
    "linha": "Supersec",
    "tamanho": "M",
    "quantidade": 90,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdw3-lznkwilxht0o24",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -1172,6 +1270,8 @@
    "linha": "Supersec",
    "tamanho": "M",
    "quantidade": 104,
+   "imagem": null,
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -1189,12 +1289,20 @@
    "linha": "Supersec",
    "tamanho": "G",
    "quantidade": 34,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259d-mso7xr03o64h2e",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
      "link": "https://meli.la/2SNxkhc",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/4fyLz1R4Un",
+     "preco": 33.99,
+     "por_unidade": 0.9997
     }
    ]
   },
@@ -1206,12 +1314,20 @@
    "linha": "Supersec",
    "tamanho": "G",
    "quantidade": 80,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-ln52xyf05ohv0c",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
      "link": "https://meli.la/2nQx6u5",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/1CWQS0qfh",
+     "preco": 87.0,
+     "por_unidade": 1.0875
     },
     {
      "loja": "Amazon",
@@ -1229,6 +1345,8 @@
    "linha": "Supersec",
    "tamanho": "G",
    "quantidade": 160,
+   "imagem": null,
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -1252,6 +1370,8 @@
    "linha": "Supersec",
    "tamanho": "XG",
    "quantidade": 32,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a2-ms1tqf41pszobb",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -1275,6 +1395,8 @@
    "linha": "Supersec",
    "tamanho": "XG",
    "quantidade": 68,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdyr-mcjwz9krnqrk17",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -1298,6 +1420,8 @@
    "linha": "Supersec",
    "tamanho": "XG",
    "quantidade": 140,
+   "imagem": null,
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -1315,18 +1439,14 @@
    "linha": "Supersec",
    "tamanho": "XXG",
    "quantidade": 30,
+   "imagem": null,
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
      "link": "https://meli.la/2Paiqa2",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/6L6a3nNKeT",
-     "preco": 35.99,
-     "por_unidade": 1.1997
     }
    ]
   },
@@ -1338,6 +1458,8 @@
    "linha": "Supersec",
    "tamanho": "XXG",
    "quantidade": 64,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rdxw-mcjvvrrib68044",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -1361,6 +1483,8 @@
    "linha": "Supersec",
    "tamanho": "XXG",
    "quantidade": 132,
+   "imagem": null,
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -1378,6 +1502,8 @@
    "linha": "Confort Sec",
    "tamanho": "XXXG",
    "quantidade": 24,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82591-mv7n9cus5uyt18",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -1401,6 +1527,8 @@
    "linha": "Confort Sec",
    "tamanho": "XXXG",
    "quantidade": 44,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8257y-mrvjpec2dzpj0d",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -1424,6 +1552,8 @@
    "linha": "Confort Sec",
    "tamanho": "XXXG",
    "quantidade": 74,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lp-mt3w89ycctfoc3",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -1447,6 +1577,8 @@
    "linha": "Premium Care",
    "tamanho": "XXXG",
    "quantidade": 52,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1138391/7500435232920_1.jpg?v=639077274105700000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -1476,6 +1608,8 @@
    "linha": "Premium Care",
    "tamanho": "XXXG",
    "quantidade": 72,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1116416/7500435254359_1.jpg?v=639017464688230000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -1505,6 +1639,8 @@
    "linha": "Premium Care",
    "tamanho": "XXXG",
    "quantidade": 104,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1028543/Fralda-Pampers-Premium-Care-Topissima---XXXG---104-Unidades.jpg?v=638857617066900000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -1528,6 +1664,8 @@
    "linha": "Pants Ajuste Total",
    "tamanho": "XXXG",
    "quantidade": 54,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1178128/7500435246637_1.jpg?v=639154816209470000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -1557,18 +1695,14 @@
    "linha": "Pants Ajuste Total",
    "tamanho": "XXXG",
    "quantidade": 66,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1178062/7500435265355_1.jpg?v=639154802784730000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
      "link": "https://meli.la/1D5q29M",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/3qPFKFps9D",
-     "preco": 209.25,
-     "por_unidade": 3.1705
     },
     {
      "loja": "Pague Menos",
@@ -1586,6 +1720,8 @@
    "linha": "Pants Ajuste Total",
    "tamanho": "XXXG",
    "quantidade": 108,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m5-mmizyltznc3qbc",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -1609,6 +1745,8 @@
    "linha": "Ultrasec",
    "tamanho": "P",
    "quantidade": 20,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd57-lvez3m3b72nob9",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -1632,18 +1770,14 @@
    "linha": "Ultrasec",
    "tamanho": "P",
    "quantidade": 42,
+   "imagem": null,
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
      "link": "https://meli.la/2cua2aE",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/8VB4focZLf",
-     "preco": 42.0,
-     "por_unidade": 1.0
     }
    ]
   },
@@ -1655,6 +1789,8 @@
    "linha": "Ultrasec",
    "tamanho": "P",
    "quantidade": 72,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-824hn-mfkgqo5mb85rf1",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -1678,6 +1814,8 @@
    "linha": "Ultrasec",
    "tamanho": "M",
    "quantidade": 18,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd5z-lvez3st9d0sx69",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -1701,6 +1839,8 @@
    "linha": "Ultrasec",
    "tamanho": "M",
    "quantidade": 38,
+   "imagem": "https://cf.shopee.com.br/file/br-11134201-81z1k-mgi84fu1msqv35",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -1724,12 +1864,20 @@
    "linha": "Ultrasec",
    "tamanho": "M",
    "quantidade": 92,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ap-mw0kn4mo87i8ed",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
      "link": "https://meli.la/1a6iLG3",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/4qHmW6cWC2",
+     "preco": 87.99,
+     "por_unidade": 0.9564
     }
    ]
   },
@@ -1741,6 +1889,8 @@
    "linha": "Ultrasec",
    "tamanho": "G",
    "quantidade": 32,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l6-mqmk8jh0b4lf45",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -1764,6 +1914,8 @@
    "linha": "Ultrasec",
    "tamanho": "G",
    "quantidade": 60,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258f-mw04treu7dvob0",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -1787,18 +1939,14 @@
    "linha": "Ultrasec",
    "tamanho": "XG",
    "quantidade": 12,
+   "imagem": null,
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
      "link": "https://meli.la/1zFJxNg",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/1qeB8mDQ1T",
-     "preco": 31.99,
-     "por_unidade": 2.6658
     }
    ]
   },
@@ -1810,12 +1958,20 @@
    "linha": "Ultrasec",
    "tamanho": "XG",
    "quantidade": 30,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820li-mr6grwc0lvra21",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
      "link": "https://meli.la/1eti7Wf",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/5VXTJL9B71",
+     "preco": 34.9,
+     "por_unidade": 1.1633
     }
    ]
   },
@@ -1827,6 +1983,8 @@
    "linha": "Ultrasec",
    "tamanho": "XG",
    "quantidade": 56,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lt-mnu70gg92ygy2d",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -1850,12 +2008,20 @@
    "linha": "Ultrasec",
    "tamanho": "XXG",
    "quantidade": 12,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd4f-lvez3pwdmhwrcb",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
      "link": "https://meli.la/1ahpeRi",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/AAJIetNQwn",
+     "preco": 29.25,
+     "por_unidade": 2.4375
     }
    ]
   },
@@ -1867,18 +2033,14 @@
    "linha": "Ultrasec",
    "tamanho": "XXG",
    "quantidade": 28,
+   "imagem": null,
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
      "link": "https://meli.la/2oyCdt7",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/80Eo4unLlu",
-     "preco": 47.22,
-     "por_unidade": 1.6864
     }
    ]
   },
@@ -1890,6 +2052,8 @@
    "linha": "Ultrasec",
    "tamanho": "XXG",
    "quantidade": 48,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258z-mw04xeo00pab87",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -1913,6 +2077,8 @@
    "linha": "Máxima Proteção",
    "tamanho": "P",
    "quantidade": 28,
+   "imagem": "https://cf.shopee.com.br/file/br-11134201-820mb-mucik86ytwjn79",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -1936,6 +2102,8 @@
    "linha": "Máxima Proteção",
    "tamanho": "P",
    "quantidade": 48,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1044703/7896007548514_1.jpg?v=638888905983770000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -1965,6 +2133,8 @@
    "linha": "Máxima Proteção",
    "tamanho": "M",
    "quantidade": 24,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259h-mv4pobgc4xs6ff",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -1988,18 +2158,14 @@
    "linha": "Máxima Proteção",
    "tamanho": "M",
    "quantidade": 72,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1051153/7896007552771_1.jpg?v=638900135858100000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
      "link": "https://meli.la/2Av1Vcp",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/qldwyOjh5",
-     "preco": 109.99,
-     "por_unidade": 1.5276
     },
     {
      "loja": "Pague Menos",
@@ -2017,12 +2183,20 @@
    "linha": "Máxima Proteção",
    "tamanho": "M",
    "quantidade": 172,
+   "imagem": "https://cf.shopee.com.br/file/br-11134201-820lk-mtyotms24gsjf0",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
      "link": "https://meli.la/1kiddbK",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/8KreTXtzlC",
+     "preco": 219.0,
+     "por_unidade": 1.2733
     }
    ]
   },
@@ -2034,6 +2208,8 @@
    "linha": "Máxima Proteção",
    "tamanho": "G",
    "quantidade": 20,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81zud-ml4via3fvnk658",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -2057,6 +2233,8 @@
    "linha": "Máxima Proteção",
    "tamanho": "G",
    "quantidade": 66,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1048481/fralda-descartavel-huggies-maxima-protecao-tamanho-g-66-unidades-–-fralda-aberta-com-tecnologia-xtra-flex-canais-em-x-que-se-adaptam-aos-movimentos-e-maxima-protecao-sem-fralda-caida_7896007552795_1.jpg?v=639046110505500000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -2086,6 +2264,8 @@
    "linha": "Máxima Proteção",
    "tamanho": "G",
    "quantidade": 136,
+   "imagem": "https://cf.shopee.com.br/file/br-11134201-820li-mtjuqdppz2f6d6",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -2109,6 +2289,8 @@
    "linha": "Máxima Proteção",
    "tamanho": "XG",
    "quantidade": 16,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81zuc-ml4via2td5vo56",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -2132,12 +2314,20 @@
    "linha": "Máxima Proteção",
    "tamanho": "XG",
    "quantidade": 58,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1105851/7896007552818_1.jpg?v=638996703062700000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
      "link": "https://meli.la/1Q6w4g6",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/1qeAjbsLm5",
+     "preco": 109.99,
+     "por_unidade": 1.8964
     },
     {
      "loja": "Pague Menos",
@@ -2155,6 +2345,8 @@
    "linha": "Máxima Proteção",
    "tamanho": "XG",
    "quantidade": 112,
+   "imagem": "https://cf.shopee.com.br/file/br-11134275-820l6-ms3jdvrm3sav59",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -2178,18 +2370,14 @@
    "linha": "Máxima Proteção",
    "tamanho": "XXG",
    "quantidade": 16,
+   "imagem": null,
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
      "link": "https://meli.la/2gr5A7f",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/4B25VuIFhy",
-     "preco": 23.9,
-     "por_unidade": 1.4937
     }
    ]
   },
@@ -2201,6 +2389,8 @@
    "linha": "Máxima Proteção",
    "tamanho": "XXG",
    "quantidade": 58,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1105859/7896007552832_1.jpg?v=638996703650800000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -2230,12 +2420,20 @@
    "linha": "Máxima Proteção",
    "tamanho": "XXG",
    "quantidade": 112,
+   "imagem": "https://cf.shopee.com.br/file/br-11134275-820l8-ms3jdtwt1onabd",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
      "link": "https://meli.la/33QvNvD",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/1W1KL1609J",
+     "preco": 329.9,
+     "por_unidade": 2.9455
     }
    ]
   },
@@ -2247,12 +2445,20 @@
    "linha": "Máxima Proteção",
    "tamanho": "XXXG",
    "quantidade": 42,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1051069/7896007553747_1.jpg?v=638900124635600000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
      "link": "https://meli.la/2MDBq6o",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/30q8YHwZUq",
+     "preco": 124.99,
+     "por_unidade": 2.976
     },
     {
      "loja": "Pague Menos",
@@ -2270,6 +2476,8 @@
    "linha": "Máxima Proteção",
    "tamanho": "XXXG",
    "quantidade": 70,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1051039/7896007553761_1.jpg?v=638900121143530000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -2279,9 +2487,9 @@
     },
     {
      "loja": "Shopee",
-     "link": "https://s.shopee.com.br/1Lhu8iOEca",
-     "preco": 131.88,
-     "por_unidade": 1.884
+     "link": "https://s.shopee.com.br/3qPF7JEiY3",
+     "preco": 109.9,
+     "por_unidade": 1.57
     },
     {
      "loja": "Pague Menos",
@@ -2299,6 +2507,8 @@
    "linha": "Máxima Proteção",
    "tamanho": "XXXG",
    "quantidade": 128,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m2-mpi3rcyxfegxfb",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -2322,6 +2532,8 @@
    "linha": "Natural Care",
    "tamanho": "RN",
    "quantidade": 18,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258w-mvdc76e64g0184",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -2345,6 +2557,8 @@
    "linha": "Natural Care",
    "tamanho": "RN",
    "quantidade": 34,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1149232/huggies-fralda-descartavel-premium-natural-care-rn-34-un_7896007552016_1.jpg?v=639098630533530000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -2374,18 +2588,14 @@
    "linha": "Natural Care",
    "tamanho": "P",
    "quantidade": 36,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1233861/7896007552023_1.jpg?v=639270813411200000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
      "link": "https://meli.la/2RqGjdB",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/6fjQtl1KHR",
-     "preco": 57.99,
-     "por_unidade": 1.6108
     },
     {
      "loja": "Pague Menos",
@@ -2403,6 +2613,8 @@
    "linha": "Natural Care",
    "tamanho": "M",
    "quantidade": 78,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1105780/7896007554119_1.jpg?v=638996692658170000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -2432,6 +2644,8 @@
    "linha": "Natural Care",
    "tamanho": "G",
    "quantidade": 66,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1105789/7896007554126_1.jpg?v=638996693102700000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -2461,6 +2675,8 @@
    "linha": "Natural Care",
    "tamanho": "XXXG",
    "quantidade": 50,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1198953/fralda-huggies-natural-care-hiper-xxxg-50-unidades-principal.png.png?v=639185133879000000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -2490,6 +2706,8 @@
    "linha": "Tripla Proteção",
    "tamanho": "P",
    "quantidade": 32,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-823qf-mp18iza160az7a",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -2513,6 +2731,8 @@
    "linha": "Tripla Proteção",
    "tamanho": "P",
    "quantidade": 46,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825ax-ms3a6o56bbb521",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -2536,6 +2756,8 @@
    "linha": "Tripla Proteção",
    "tamanho": "M",
    "quantidade": 28,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lc-mv2c8azwcf7n1d",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -2559,6 +2781,8 @@
    "linha": "Tripla Proteção",
    "tamanho": "M",
    "quantidade": 42,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82590-mse2iq9iglqi25",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -2582,6 +2806,8 @@
    "linha": "Tripla Proteção",
    "tamanho": "G",
    "quantidade": 14,
+   "imagem": null,
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -2599,6 +2825,8 @@
    "linha": "Tripla Proteção",
    "tamanho": "G",
    "quantidade": 30,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/978236/Fralda-Huggies-Tripla-Protecao-Meguinha-G---30-Unidades.jpg?v=638738379489030000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -2628,6 +2856,8 @@
    "linha": "Tripla Proteção",
    "tamanho": "G",
    "quantidade": 78,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-824ja-meswegchphxj99",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -2651,6 +2881,8 @@
    "linha": "Tripla Proteção",
    "tamanho": "XG",
    "quantidade": 12,
+   "imagem": null,
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -2668,18 +2900,14 @@
    "linha": "Tripla Proteção",
    "tamanho": "XG",
    "quantidade": 28,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/977915/Fralda-Huggies-Tripla-Protecao-Mega--XG----28-Unidades.jpg?v=638737514219500000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
      "link": "https://meli.la/1GLCc67",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/1gKkwcS162",
-     "preco": 39.99,
-     "por_unidade": 1.4282
     },
     {
      "loja": "Pague Menos",
@@ -2697,6 +2925,8 @@
    "linha": "Tripla Proteção",
    "tamanho": "XG",
    "quantidade": 32,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259s-ms4pixkf4iyqe1",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -2720,6 +2950,8 @@
    "linha": "Tripla Proteção",
    "tamanho": "XXG",
    "quantidade": 12,
+   "imagem": null,
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -2737,12 +2969,20 @@
    "linha": "Tripla Proteção",
    "tamanho": "XXG",
    "quantidade": 26,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/978314/Fralda-Huggies-Tripla-Protecao-Meguinha-Xxg--26--Unidades.jpg?v=638738451255470000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
      "link": "https://meli.la/2xCYVZX",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/AAJIrzYH9M",
+     "preco": 43.99,
+     "por_unidade": 1.6919
     },
     {
      "loja": "Pague Menos",
@@ -2760,6 +3000,8 @@
    "linha": "Dia & Noite",
    "tamanho": "P",
    "quantidade": 46,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ln-mmmivcffsr9ic5",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -2783,6 +3025,8 @@
    "linha": "Dia & Noite",
    "tamanho": "M",
    "quantidade": 26,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk8s24duicxu5b",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -2806,6 +3050,8 @@
    "linha": "Dia & Noite",
    "tamanho": "M",
    "quantidade": 34,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1061737/UNM67_3D_MAMYPOKO_DIAENOITE_M34_FRONTAL.png?v=638923278166030000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -2835,6 +3081,8 @@
    "linha": "Dia & Noite",
    "tamanho": "M",
    "quantidade": 68,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1130030/fralda-mamypoko-calca-dia-noite-giga-m-68-principal.png?v=639062515819170000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -2864,6 +3112,8 @@
    "linha": "Dia & Noite",
    "tamanho": "G",
    "quantidade": 30,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1061734/UNM67_3D_MAMYPOKO_DIAENOITE_G30_FRONTAL.png?v=638923277631430000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -2893,6 +3143,8 @@
    "linha": "Dia & Noite",
    "tamanho": "G",
    "quantidade": 60,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1193136/7898656391527_2.png?v=639173210724870000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -2922,6 +3174,8 @@
    "linha": "Dia & Noite",
    "tamanho": "XG",
    "quantidade": 26,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1061735/UNM67_3D_MAMYPOKO_DIAENOITE_XG26_FRONTAL.png?v=638923277849530000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -2951,6 +3205,8 @@
    "linha": "Dia & Noite",
    "tamanho": "XG",
    "quantidade": 42,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rd6m-lvez1r7r29dtba",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -2974,6 +3230,8 @@
    "linha": "Dia & Noite",
    "tamanho": "XXG",
    "quantidade": 22,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1061736/UNM67_3D_MAMYPOKO_DIAENOITE_XXG22_FRONTAL.png?v=638923278015570000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -3003,6 +3261,8 @@
    "linha": "Dia & Noite",
    "tamanho": "XXG",
    "quantidade": 44,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1193132/7898656391541_2.png?v=639173210406300000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -3032,6 +3292,8 @@
    "linha": "Premium Care",
    "tamanho": "RN",
    "quantidade": 20,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-m99abukb55aaea",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -3055,6 +3317,8 @@
    "linha": "Premium Care",
    "tamanho": "RN",
    "quantidade": 36,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1178272/7500435132510_1.jpg?v=639154861851970000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -3084,6 +3348,8 @@
    "linha": "Protek",
    "tamanho": "RN",
    "quantidade": 18,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259h-msx4ofo9jpc616",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -3107,6 +3373,8 @@
    "linha": "Protek",
    "tamanho": "P",
    "quantidade": 54,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mnn3vbyub4zob6",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -3130,6 +3398,8 @@
    "linha": "Protek",
    "tamanho": "M",
    "quantidade": 28,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lq-mmj4t86kp2bk89",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -3153,6 +3423,8 @@
    "linha": "Protek",
    "tamanho": "M",
    "quantidade": 80,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lx-mszmx6u8jv2d22",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -3176,6 +3448,8 @@
    "linha": "Protek",
    "tamanho": "M",
    "quantidade": 86,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lu-mrsxt4wzxptw6a",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -3199,6 +3473,8 @@
    "linha": "Protek",
    "tamanho": "G",
    "quantidade": 24,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-may8n21aa4u1c6",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -3222,6 +3498,8 @@
    "linha": "Protek",
    "tamanho": "G",
    "quantidade": 68,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m4-mqsfkgtvb5kzc6",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -3245,6 +3523,8 @@
    "linha": "Protek",
    "tamanho": "XG",
    "quantidade": 20,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lk-mtzk66z2rc3k13",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -3268,6 +3548,8 @@
    "linha": "Protek",
    "tamanho": "XG",
    "quantidade": 38,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-81ztl-mn36vug548ar4a",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -3291,12 +3573,20 @@
    "linha": "Protek",
    "tamanho": "XG",
    "quantidade": 60,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82597-mvht95nl3i8626",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
      "link": "https://meli.la/22Q98tv",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/3VmOvmRZlQ",
+     "preco": 68.99,
+     "por_unidade": 1.1498
     }
    ]
   },
@@ -3308,6 +3598,8 @@
    "linha": "Protek",
    "tamanho": "XXG",
    "quantidade": 18,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a9-mq3nwmfguvpc7b",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -3331,6 +3623,8 @@
    "linha": "Protek",
    "tamanho": "XXG",
    "quantidade": 30,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m8-mrt2jrx54miv6d",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -3354,6 +3648,8 @@
    "linha": "Protek",
    "tamanho": "XXG",
    "quantidade": 50,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a6-mrmfubgk2txhb5",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -3377,6 +3673,8 @@
    "linha": "Baby",
    "tamanho": "RN",
    "quantidade": 18,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-22090-yw8l65bxtzhvab",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -3400,12 +3698,20 @@
    "linha": "Baby",
    "tamanho": "RN",
    "quantidade": 36,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1170910/7896012880098-1.png?v=639137572543400000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
      "link": "https://meli.la/18vZrNX",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/3qPF7PPuCU",
+     "preco": 29.99,
+     "por_unidade": 0.8331
     },
     {
      "loja": "Pague Menos",
@@ -3423,6 +3729,8 @@
    "linha": "Baby",
    "tamanho": "P",
    "quantidade": 30,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1170916/7896012879764-1.png?v=639137573522000000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -3452,12 +3760,20 @@
    "linha": "Baby",
    "tamanho": "P",
    "quantidade": 44,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8262n-mjnw6x8zaarq57",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
      "link": "https://meli.la/2bhohu2",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/3qPF7Ph5ny",
+     "preco": 41.99,
+     "por_unidade": 0.9543
     }
    ]
   },
@@ -3469,12 +3785,20 @@
    "linha": "Baby",
    "tamanho": "P",
    "quantidade": 62,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lq-mojvuqo2y2o669",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
      "link": "https://meli.la/2XfEj3h",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/3B9YKC1i5F",
+     "preco": 51.99,
+     "por_unidade": 0.8385
     }
    ]
   },
@@ -3486,12 +3810,20 @@
    "linha": "Baby",
    "tamanho": "M",
    "quantidade": 40,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lb-mob3sxdmccg573",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
      "link": "https://meli.la/2wBfV2S",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/6fjQUd5qbX",
+     "preco": 42.5,
+     "por_unidade": 1.0625
     }
    ]
   },
@@ -3503,6 +3835,8 @@
    "linha": "Baby",
    "tamanho": "M",
    "quantidade": 50,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820m3-mt3wpvwa2ubpd5",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -3526,6 +3860,8 @@
    "linha": "Baby",
    "tamanho": "M",
    "quantidade": 90,
+   "imagem": "https://cf.shopee.com.br/file/br-11134201-7qukw-leo98ti7imzvc2",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -3549,6 +3885,8 @@
    "linha": "Baby",
    "tamanho": "G",
    "quantidade": 16,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-lwgclwnejzp295",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -3572,12 +3910,20 @@
    "linha": "Baby",
    "tamanho": "G",
    "quantidade": 32,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82594-mw04uyfpxtdt33",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
      "link": "https://meli.la/1EMsgW8",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/5qAJV6mcKH",
+     "preco": 34.9,
+     "por_unidade": 1.0906
     }
    ]
   },
@@ -3589,6 +3935,8 @@
    "linha": "Baby",
    "tamanho": "G",
    "quantidade": 80,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mmzin7b8rqpt0c",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -3612,6 +3960,8 @@
    "linha": "Baby",
    "tamanho": "XG",
    "quantidade": 12,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-mu28nswrbabla9",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -3635,6 +3985,8 @@
    "linha": "Baby",
    "tamanho": "XG",
    "quantidade": 26,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259y-mw04utdrpte08f",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -3658,6 +4010,8 @@
    "linha": "Baby",
    "tamanho": "XG",
    "quantidade": 68,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820me-mrsueh201mh2f2",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -3681,6 +4035,8 @@
    "linha": "Baby",
    "tamanho": "XXG",
    "quantidade": 16,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1165177/Fralda-Turma-da-Monica-Baby-Jumbo-Tamanho-XXG---16-Unidades.jpg?v=639119697203000000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -3710,6 +4066,8 @@
    "linha": "Baby",
    "tamanho": "XXG",
    "quantidade": 36,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-7r98o-mb2t0saca9yx73",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -3733,6 +4091,8 @@
    "linha": "Baby",
    "tamanho": "XXG",
    "quantidade": 50,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b5-mw1u23xm64uk93",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -3756,12 +4116,20 @@
    "linha": "Premium Care",
    "tamanho": "RN+",
    "quantidade": 20,
+   "imagem": "https://cf.shopee.com.br/file/e932365ee51217eaa5e16149f8ab36ec",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
      "link": "https://meli.la/2cRxzab",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/1153xAOIX6",
+     "preco": 29.49,
+     "por_unidade": 1.4745
     }
    ]
   },
@@ -3773,6 +4141,8 @@
    "linha": "Little Swimmers",
    "tamanho": "P/M",
    "quantidade": 11,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1145174/7896007551095_1.jpg?v=639093556823470000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -3802,18 +4172,14 @@
    "linha": "Little Swimmers",
    "tamanho": "M/G",
    "quantidade": 10,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1145167/7896007551088_1.jpg?v=639093556524100000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
      "link": "https://meli.la/2LQLXXj",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/2VtrwLB85S",
-     "preco": 47.9,
-     "por_unidade": 4.79
     },
     {
      "loja": "Pague Menos",
@@ -3831,6 +4197,8 @@
    "linha": "Little Swimmers",
    "tamanho": "G/XG",
    "quantidade": 10,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1145181/7896007552214_1.jpg?v=639093557178600000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -3840,9 +4208,9 @@
     },
     {
      "loja": "Shopee",
-     "link": "https://s.shopee.com.br/3g5p893OfT",
-     "preco": 47.9,
-     "por_unidade": 4.79
+     "link": "https://s.shopee.com.br/40ifWl27zh",
+     "preco": 53.99,
+     "por_unidade": 5.399
     },
     {
      "loja": "Pague Menos",
@@ -3860,6 +4228,8 @@
    "linha": "Splashers",
    "tamanho": "M",
    "quantidade": 20,
+   "imagem": null,
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -3877,6 +4247,8 @@
    "linha": "Splashers",
    "tamanho": "G",
    "quantidade": 11,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82580-mr2asl30vz7rab",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -3900,6 +4272,8 @@
    "linha": "Splashers",
    "tamanho": "G",
    "quantidade": 17,
+   "imagem": null,
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -3917,18 +4291,14 @@
    "linha": "Splashers",
    "tamanho": "XG",
    "quantidade": 10,
+   "imagem": null,
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
      "link": "https://meli.la/1aWiMxg",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/1CWlQ3c9X",
-     "preco": 69.76,
-     "por_unidade": 6.976
     }
    ]
   },
@@ -3940,6 +4310,8 @@
    "linha": "Shortinho",
    "tamanho": "M",
    "quantidade": 26,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lh-mq6b307ton427d",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -3963,6 +4335,8 @@
    "linha": "Shortinho",
    "tamanho": "M",
    "quantidade": 60,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258q-mvht97qieio42b",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -3986,18 +4360,14 @@
    "linha": "Shortinho",
    "tamanho": "G",
    "quantidade": 14,
+   "imagem": null,
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
      "link": "https://meli.la/2mt5QB9",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/gSDYes0hN",
-     "preco": 30.99,
-     "por_unidade": 2.2136
     }
    ]
   },
@@ -4009,12 +4379,20 @@
    "linha": "Shortinho",
    "tamanho": "G",
    "quantidade": 24,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-mtpqc0trwy69c1",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
      "link": "https://meli.la/1KbfqXR",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/AKcjI2jNDv",
+     "preco": 56.9,
+     "por_unidade": 2.3708
     }
    ]
   },
@@ -4026,6 +4404,8 @@
    "linha": "Shortinho",
    "tamanho": "XG",
    "quantidade": 22,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82584-mg8i2fi6wpoo06",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -4049,6 +4429,8 @@
    "linha": "Shortinho",
    "tamanho": "XXG",
    "quantidade": 20,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258t-ms0m7tdojqbs0b",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -4072,6 +4454,8 @@
    "linha": "Shortinho",
    "tamanho": "XXG",
    "quantidade": 42,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lz-mrapdp6rd5hi66",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -4095,6 +4479,8 @@
    "linha": "Shortinho",
    "tamanho": "XXXG",
    "quantidade": 16,
+   "imagem": "https://cf.shopee.com.br/file/br-11134201-820m0-mtijg36ezda90f",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -4118,12 +4504,20 @@
    "linha": "Shortinho",
    "tamanho": "XXXG",
    "quantidade": 32,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a7-mw0k8x0xv7d6b4",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
      "link": "https://meli.la/1CUWcA1",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/1qeBARXL85",
+     "preco": 82.89,
+     "por_unidade": 2.5903
     }
    ]
   },
@@ -4135,6 +4529,8 @@
    "linha": "Natural Care Pants",
    "tamanho": "G",
    "quantidade": 24,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mq7r4uqdvbb54e",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -4158,6 +4554,8 @@
    "linha": "Natural Care Pants",
    "tamanho": "XG",
    "quantidade": 22,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mr61yojucl5181",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -4181,6 +4579,8 @@
    "linha": "Natural Care Pants",
    "tamanho": "XG",
    "quantidade": 56,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1236835/7896007552719_1.jpg?v=639283510531070000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -4210,6 +4610,8 @@
    "linha": "Natural Care Pants",
    "tamanho": "XXG",
    "quantidade": 20,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820li-mq7rbnz2v40081",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -4233,6 +4635,8 @@
    "linha": "Natural Care Pants",
    "tamanho": "XXG",
    "quantidade": 52,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1236854/7896007552733_1.jpg?v=639283512939530000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -4262,6 +4666,8 @@
    "linha": "Pants Roupinha",
    "tamanho": "M",
    "quantidade": 36,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1044711/7896007549672_1.jpg?v=638888906508500000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -4285,6 +4691,8 @@
    "linha": "Pants Roupinha",
    "tamanho": "M",
    "quantidade": 72,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1044813/7896007551262_1.jpg?v=638888926562230000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -4314,6 +4722,8 @@
    "linha": "Pants Roupinha",
    "tamanho": "M",
    "quantidade": 80,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820ld-msuk8nw0cr2eff",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -4337,6 +4747,8 @@
    "linha": "Pants Roupinha",
    "tamanho": "G",
    "quantidade": 28,
+   "imagem": null,
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -4354,6 +4766,8 @@
    "linha": "Pants Roupinha",
    "tamanho": "G",
    "quantidade": 60,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1236824/7896007552696_1.jpg?v=639283505793300000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -4383,6 +4797,8 @@
    "linha": "Pants Roupinha",
    "tamanho": "G",
    "quantidade": 70,
+   "imagem": null,
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -4400,6 +4816,8 @@
    "linha": "Pants Roupinha",
    "tamanho": "XG",
    "quantidade": 24,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1074207/fralda-descartavel-infantil-pants-huggies-soninho-perfeito-xg--24-unidades-principal.png?v=638944170416930000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -4423,6 +4841,8 @@
    "linha": "Pants Roupinha",
    "tamanho": "XG",
    "quantidade": 64,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mu86z2zx1cshce",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -4446,6 +4866,8 @@
    "linha": "Pants Roupinha",
    "tamanho": "XG",
    "quantidade": 80,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1048454/fralda-pants-huggies-protecao-acolchoada-tamanho-xg-80-unidades-–-fralda-estilo-roupinha-que-veste-como-shortinho-e-com-cintura-acolchoada-super-macia-que-previne-marquinhas-facil-de-colocar-e-tirar_7896007553648_1.jpg?v=639046123437530000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -4475,6 +4897,8 @@
    "linha": "Pants Roupinha",
    "tamanho": "XXG",
    "quantidade": 24,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1044727/7896007549702_1.jpg?v=638888914170600000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -4504,6 +4928,8 @@
    "linha": "Pants Roupinha",
    "tamanho": "XXG",
    "quantidade": 48,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1044805/7896007551279_1.jpg?v=638888923567970000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -4533,12 +4959,20 @@
    "linha": "Pants Roupinha",
    "tamanho": "XXG",
    "quantidade": 58,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b5-mt7rrgm8e80512",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
      "link": "https://meli.la/1Ja8Ttj",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/3qPFKXn8eN",
+     "preco": 145.99,
+     "por_unidade": 2.5171
     }
    ]
   },
@@ -4550,6 +4984,8 @@
    "linha": "Premium Care Pants",
    "tamanho": "P",
    "quantidade": 40,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a2-mvc89ggs8bgmb4",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -4559,9 +4995,9 @@
     },
     {
      "loja": "Shopee",
-     "link": "https://s.shopee.com.br/8KreLh1wRe",
-     "preco": 78.99,
-     "por_unidade": 1.9747
+     "link": "https://s.shopee.com.br/907L8uzP5q",
+     "preco": 105.99,
+     "por_unidade": 2.6498
     }
    ]
   },
@@ -4573,6 +5009,8 @@
    "linha": "Premium Care Pants",
    "tamanho": "M",
    "quantidade": 78,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1045728/7500435145978_1.jpg?v=638889815502870000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -4602,6 +5040,8 @@
    "linha": "Premium Care Pants",
    "tamanho": "M",
    "quantidade": 124,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lt-mspwm2rhd7gm85",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -4625,6 +5065,8 @@
    "linha": "Premium Care Pants",
    "tamanho": "G",
    "quantidade": 68,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1045736/7500435145985_1.jpg?v=638889815851930000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -4654,6 +5096,8 @@
    "linha": "Premium Care Pants",
    "tamanho": "G",
    "quantidade": 112,
+   "imagem": "https://cf.shopee.com.br/file/br-11134201-820m3-muqf8q8twcg191",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -4677,6 +5121,8 @@
    "linha": "Premium Care Pants",
    "tamanho": "XG",
    "quantidade": 64,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1045744/7500435145992_1.jpg?v=638889816138600000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -4706,6 +5152,8 @@
    "linha": "Premium Care Pants",
    "tamanho": "XG",
    "quantidade": 96,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8262l-mli7oel5ygaoc3",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -4729,6 +5177,8 @@
    "linha": "Premium Care Pants",
    "tamanho": "XXG",
    "quantidade": 60,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1170517/7500435146005_1.jpg?v=639136148748030000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -4758,12 +5208,20 @@
    "linha": "Premium Care Pants",
    "tamanho": "XXG",
    "quantidade": 90,
+   "imagem": "https://cf.shopee.com.br/file/br-11134201-820mc-mqx575hc24n81c",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
      "link": "https://meli.la/1b2wwvG",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/8fUV5RPSAW",
+     "preco": 189.0,
+     "por_unidade": 2.1
     }
    ]
   },
@@ -4775,6 +5233,8 @@
    "linha": "Premium Care Pants",
    "tamanho": "XXXG",
    "quantidade": 54,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1116376/7500435246644_1.jpg?v=639017463369100000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -4804,6 +5264,8 @@
    "linha": "Premium Care Pants",
    "tamanho": "XXXG",
    "quantidade": 80,
+   "imagem": "https://paguemenos.vteximg.com.br/arquivos/ids/1028572/Fralda-Pampers-Pants-Premium-Care---XXXG---80-Unidades.jpg?v=638857617079570000",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -4833,6 +5295,8 @@
    "linha": "Shortinho",
    "tamanho": "XG",
    "quantidade": 12,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l5-mmrwkpwn7pjbca",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -4856,6 +5320,8 @@
    "linha": "Shortinho",
    "tamanho": "G",
    "quantidade": 22,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825a8-mtmxg8zrfmrne4",
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
@@ -4879,6 +5345,8 @@
    "linha": "Shortinho",
    "tamanho": "XG",
    "quantidade": 24,
+   "imagem": null,
+   "esgotado": false,
    "lojas": [
     {
      "loja": "Mercado Livre",
