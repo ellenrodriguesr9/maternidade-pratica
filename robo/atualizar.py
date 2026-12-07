@@ -295,7 +295,8 @@ def shopee_melhor_oferta(marca, linha, tamanho, qtd):
     if not bons:
         return None
     preco, nd = min(bons, key=lambda x: x[0])
-    return {"preco": preco, "link": nd.get("offerLink"), "imagem": nd.get("imageUrl"), "nota": nd.get("ratingStar"), "loja": nd.get("shopName")}
+    return {"preco": preco, "link": nd.get("offerLink"), "imagem": nd.get("imageUrl"), "nota": nd.get("ratingStar"),
+            "loja": nd.get("shopName"), "anuncio": nd.get("productName")}
 
 
 # ---------- montagem ----------
@@ -331,7 +332,8 @@ def pague_menos_melhor_oferta(marca, linha, tamanho, qtd):
                     imgs = item.get("images") or []
                     melhor = {"preco": round(float(preco), 2),
                               "link": f"https://www.paguemenos.com.br/{prod.get('linkText')}/p?{PM_UTM}",
-                              "imagem": imgs[0].get("imageUrl") if imgs else None}
+                              "imagem": imgs[0].get("imageUrl") if imgs else None,
+                              "anuncio": nome}
     return melhor
 
 
@@ -375,16 +377,16 @@ def montar():
         link_sp = campo(l, "Link Shopee")
         oferta = shopee_melhor_oferta(campo(l, "Marca") or "Pampers", linha_nome, tamanho, int(qtd))
         if oferta and oferta.get("link"):
-            lojas.append({"loja": "Shopee", "link": oferta["link"], "preco": oferta["preco"]})
+            lojas.append({"loja": "Shopee", "link": oferta["link"], "preco": oferta["preco"], "anuncio": oferta.get("anuncio")})
         elif SHOPEE_FALHOU and pid in anterior and any(x["loja"] == "Shopee" for x in anterior[pid]["lojas"]):
             # a API falhou hoje: mantém a oferta de ontem em vez de sumir com ela
             antigo = next(x for x in anterior[pid]["lojas"] if x["loja"] == "Shopee")
-            lojas.append({"loja": "Shopee", "link": antigo["link"], "preco": antigo.get("preco")})
+            lojas.append({"loja": "Shopee", "link": antigo["link"], "preco": antigo.get("preco"), "anuncio": antigo.get("anuncio")})
         elif link_sp:
             lojas.append({"loja": "Shopee", "link": link_sp, "preco": None})
         oferta_pm = pague_menos_melhor_oferta(campo(l, "Marca") or "Pampers", linha_nome, tamanho, int(qtd))
         if oferta_pm:
-            lojas.append({"loja": "Pague Menos", "link": oferta_pm["link"], "preco": oferta_pm["preco"]})
+            lojas.append({"loja": "Pague Menos", "link": oferta_pm["link"], "preco": oferta_pm["preco"], "anuncio": oferta_pm.get("anuncio")})
         link_az = campo(l, "Link Amazon")
         if link_az:
             # As regras da Amazon só permitem mostrar preço vindo da API oficial (atualizado em até 24 h).
