@@ -159,7 +159,7 @@ def ml_menor_preco(token, catalogo):
 # ---------- Shopee (API oficial de afiliados) ----------
 
 SHOPEE_URL = "https://open-api.affiliate.shopee.com.br/graphql"
-TAMANHOS = ["RN", "P", "M", "G", "XG", "XXG", "XXXG"]
+TAMANHOS = ["RN", "RN+", "P", "P/M", "M", "M/G", "G", "G/XG", "XG", "XXG", "XXXG"]
 PALAVRAS_LINHA = {
     "confort sec": ["confort"],
     "premium care": ["premium"],
@@ -172,6 +172,12 @@ PALAVRAS_LINHA = {
     "ultrasec": ["ultra"],
     "protek": ["protek"],
     "baby": [""],
+    "little swimmers": ["swimmer"],
+    "splashers": ["splasher"],
+    "premium care pants": ["premium"],
+    "natural care pants": ["natural"],
+    "pants roupinha": ["roupinha", "pants"],
+    "shortinho": ["shortinho", "pants", "calca"],
 }
 PALAVRAS_MARCA = {
     "pampers": ["pampers"],
@@ -181,7 +187,14 @@ PALAVRAS_MARCA = {
     "pom pom": ["pom pom", "pompom"],
     "turma da monica": ["turma da monica"],
 }
-LINHAS_CALCA = {"pants ajuste total", "dia & noite"}
+LINHAS_CALCA = {"pants ajuste total", "dia & noite", "premium care pants", "natural care pants",
+                "pants roupinha", "shortinho", "little swimmers", "splashers"}
+LINHAS_SO_CALCA = {"premium care pants", "natural care pants", "pants roupinha", "shortinho"}
+LINHAS_PRAIA = {"little swimmers", "splashers"}
+
+
+def _tam_token(t):
+    return t.lower().replace("+", "plus").replace("/", "")
 
 
 def _sem_acento(t):
@@ -217,8 +230,11 @@ def shopee_chamar(consulta):
 
 def _tokens(nome):
     import re
-    toks = re.findall(r"[a-z0-9]+", _sem_acento(nome))
-    return ["xxg" if t == "xgg" else t for t in toks]
+    t = _sem_acento(nome)
+    t = re.sub(r"rn\s*(\+|mais|plus)", " rnplus ", t)
+    t = re.sub(r"\b(p|m|g|xg)\s*/\s*(m|g|xg|xxg)\b", r" \1\2 ", t)
+    toks = re.findall(r"[a-z0-9]+", t)
+    return ["xxg" if x == "xgg" else x for x in toks]
 
 
 def shopee_combina(nome, marca, linha, tamanho, qtd):
@@ -234,10 +250,16 @@ def shopee_combina(nome, marca, linha, tamanho, qtd):
         return False
     if not any(p in n for p in PALAVRAS_LINHA.get(li, [li])):
         return False
-    if li not in LINHAS_CALCA and any(x in toks for x in ("pants", "roupinha", "shortinho", "calca")):
+    calca = any(x in toks for x in ("pants", "roupinha", "shortinho", "calca"))
+    praia = any(x in n for x in ("swimmer", "splasher", "piscina", "praia", "nadar"))
+    if li not in LINHAS_CALCA and calca:
         return False
-    tam = tamanho.lower()
-    outros = [t.lower() for t in TAMANHOS if t.lower() != tam]
+    if li in LINHAS_SO_CALCA and not calca:
+        return False
+    if (li in LINHAS_PRAIA) != praia:
+        return False
+    tam = _tam_token(tamanho)
+    outros = [_tam_token(t) for t in TAMANHOS if _tam_token(t) != tam]
     if tam not in toks or any(o in toks for o in outros):
         return False
     q = str(qtd)
@@ -322,6 +344,7 @@ def montar():
         produtos.append({
             "id": pid,
             "categoria": campo(l, "Categoria") or "Fraldas",
+            "tipo": campo(l, "Tipo") or "Fita",
             "marca": campo(l, "Marca"),
             "linha": linha_nome,
             "tamanho": tamanho,
