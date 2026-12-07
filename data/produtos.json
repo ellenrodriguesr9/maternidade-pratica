@@ -1,5 +1,5 @@
 {
- "atualizado_em": "06/12/2026 às 21:19",
+ "atualizado_em": "07/12/2026 às 00:19",
  "produtos": [
   {
    "id": "pampers-confort-sec-p-50",
@@ -15,6 +15,12 @@
      "link": "https://meli.la/1S8idjy",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/6VQ0Dbs6Ea",
+     "preco": 50.99,
+     "por_unidade": 1.0198
     },
     {
      "loja": "Amazon",
@@ -44,6 +50,12 @@
      "link": "https://s.shopee.com.br/50bCQrFtDy",
      "preco": 107.75,
      "por_unidade": 1.4965
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-pampers-confort-sec-p-72-unidades/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 99.99,
+     "por_unidade": 1.3887
     },
     {
      "loja": "Amazon",
@@ -92,6 +104,12 @@
      "por_unidade": null
     },
     {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-pampers-confort-sec-m-com-70-unidades/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 99.99,
+     "por_unidade": 1.4284
+    },
+    {
      "loja": "Amazon",
      "link": "https://www.amazon.com.br/dp/B07GMBH9WF?tag=ellenrodrig08-20",
      "preco": null,
@@ -121,6 +139,12 @@
      "por_unidade": 1.2962
     },
     {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-pampers-confort-sec-m-108-unidades/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 139.99,
+     "por_unidade": 1.2962
+    },
+    {
      "loja": "Amazon",
      "link": "https://www.amazon.com.br/dp/B0GW3TH25S?tag=ellenrodrig08-20",
      "preco": null,
@@ -144,6 +168,18 @@
      "por_unidade": null
     },
     {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/W8n1H1RB5",
+     "preco": 249.99,
+     "por_unidade": 1.6891
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-pampers-confort-sec-m-148-unidades/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 204.99,
+     "por_unidade": 1.3851
+    },
+    {
      "loja": "Amazon",
      "link": "https://www.amazon.com.br/dp/B0841NWWP9?tag=ellenrodrig08-20",
      "preco": null,
@@ -165,6 +201,18 @@
      "link": "https://meli.la/2T1eR5Z",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/4fyLyw36br",
+     "preco": 99.9,
+     "por_unidade": 1.665
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-pampers-confort-sec-g-com-60-unidades/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 99.99,
+     "por_unidade": 1.6665
     }
    ]
   },
@@ -186,6 +234,12 @@
     {
      "loja": "Shopee",
      "link": "https://s.shopee.com.br/30q85YY2Q8",
+     "preco": 139.99,
+     "por_unidade": 1.5216
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-descartavel-infantil-pampers-confort-sec-g-92-unidades/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
      "preco": 139.99,
      "por_unidade": 1.5216
     },
@@ -219,6 +273,12 @@
      "por_unidade": 1.5624
     },
     {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-pampers-confort-sec-g-128-unidades/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 204.99,
+     "por_unidade": 1.6015
+    },
+    {
      "loja": "Amazon",
      "link": "https://www.amazon.com.br/dp/B08K4L37HD?tag=ellenrodrig08-20",
      "preco": null,
@@ -240,6 +300,18 @@
      "link": "https://meli.la/2roSBMo",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/AUw8yzTGRU",
+     "preco": 97.46,
+     "por_unidade": 1.6803
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-descartavel-pampers-confort-sec-xg-58-unidades/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 99.99,
+     "por_unidade": 1.724
     }
    ]
   },
@@ -257,6 +329,18 @@
      "link": "https://meli.la/1sbGx7P",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/qldPtYsyz",
+     "preco": 139.99,
+     "por_unidade": 1.6278
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-pampers-confort-sec-xg-86-unidades/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 139.99,
+     "por_unidade": 1.6278
     }
    ]
   },
@@ -274,6 +358,18 @@
      "link": "https://meli.la/2vtH7fp",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/8VB4XzNmLp",
+     "preco": 199.99,
+     "por_unidade": 1.7241
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-pampers-confort-sec-xg-116-unidades/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 204.99,
+     "por_unidade": 1.7672
     },
     {
      "loja": "Amazon",
@@ -297,6 +393,12 @@
      "link": "https://meli.la/2h6sDn1",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/W8n6yYlPS",
+     "preco": 99.9,
+     "por_unidade": 1.7839
     }
    ]
   },
@@ -314,6 +416,18 @@
      "link": "https://meli.la/2MtjAWT",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/20xarNi24J",
+     "preco": 165.9,
+     "por_unidade": 2.0232
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-pampers-confort-sec-xxg-82-unidades/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 139.99,
+     "por_unidade": 1.7072
     },
     {
      "loja": "Amazon",
@@ -337,6 +451,12 @@
      "link": "https://meli.la/27XKdm2",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/6q2qYvlaLb",
+     "preco": 199.99,
+     "por_unidade": 1.7856
     }
    ]
   },
@@ -385,6 +505,12 @@
      "por_unidade": null
     },
     {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/LpMsKNVTT",
+     "preco": 45.99,
+     "por_unidade": 1.3526
+    },
+    {
      "loja": "Amazon",
      "link": "https://www.amazon.com.br/dp/B07GPY9245?tag=ellenrodrig08-20",
      "preco": null,
@@ -406,6 +532,18 @@
      "link": "https://meli.la/2VtynVm",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/1gKkV8P6gQ",
+     "preco": 150.0,
+     "por_unidade": 1.875
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fraldas-pampers-premium-care-m-80-unidades/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 134.99,
+     "por_unidade": 1.6874
     },
     {
      "loja": "Amazon",
@@ -448,6 +586,18 @@
      "por_unidade": null
     },
     {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/LpMugm7o1",
+     "preco": 111.0,
+     "por_unidade": 1.6324
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-pampers-premium-care-g-68-unidades/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 134.99,
+     "por_unidade": 1.9851
+    },
+    {
      "loja": "Amazon",
      "link": "https://www.amazon.com.br/dp/B07GQYB3WP?tag=ellenrodrig08-20",
      "preco": null,
@@ -469,6 +619,18 @@
      "link": "https://meli.la/1z4412A",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/9fN21qUC0p",
+     "preco": 209.9,
+     "por_unidade": 2.233
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-infantil-pampers-premium-care-g-94-unidades/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 187.99,
+     "por_unidade": 1.9999
     }
    ]
   },
@@ -486,6 +648,12 @@
      "link": "https://meli.la/1VGi8uU",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-pampers-premium-care-topissima-g-136-unidades-17s49057z892t332/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 283.9,
+     "por_unidade": 2.0875
     }
    ]
   },
@@ -509,6 +677,12 @@
      "link": "https://s.shopee.com.br/1BOToXFYLN",
      "preco": 111.0,
      "por_unidade": 1.85
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-pampers-premium-care-xg-60-unidades/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 134.99,
+     "por_unidade": 2.2498
     }
    ]
   },
@@ -557,6 +731,12 @@
      "por_unidade": 1.9821
     },
     {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fraldas-pampers-premium-care-xxg-56-unidades/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 134.99,
+     "por_unidade": 2.4105
+    },
+    {
      "loja": "Amazon",
      "link": "https://www.amazon.com.br/dp/B07GQQDYH1?tag=ellenrodrig08-20",
      "preco": null,
@@ -578,6 +758,18 @@
      "link": "https://meli.la/1LLxFrs",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/7VIXszwcox",
+     "preco": 242.89,
+     "por_unidade": 2.8915
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-infantil-pampers-premium-care-xxg-84-unidades/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 187.99,
+     "por_unidade": 2.238
     }
    ]
   },
@@ -595,6 +787,12 @@
      "link": "https://meli.la/2tdjmmi",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-pampers-premium-care-topissima-xxg-112-unidades-17490y579065t9i7/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 304.34,
+     "por_unidade": 2.7173
     }
    ]
   },
@@ -612,6 +810,12 @@
      "link": "https://meli.la/1ux8TDG",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/8fUVH9Vqje",
+     "preco": 75.99,
+     "por_unidade": 1.8093
     }
    ]
   },
@@ -629,6 +833,12 @@
      "link": "https://meli.la/15iqMzY",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/9V3bpYhguZ",
+     "preco": 122.99,
+     "por_unidade": 1.4642
     }
    ]
   },
@@ -646,6 +856,12 @@
      "link": "https://meli.la/1Sq2xMy",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-pampers-pants-ajuste-total-tamanho-m-com-112-unidades/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 172.99,
+     "por_unidade": 1.5446
     },
     {
      "loja": "Amazon",
@@ -761,12 +977,6 @@
      "link": "https://meli.la/2NJfAnB",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/6AnA6SroC5",
-     "preco": 111.0,
-     "por_unidade": 1.2907
     }
    ]
   },
@@ -824,6 +1034,12 @@
      "link": "https://meli.la/2T2Ehbf",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/AAJJ3wlKZC",
+     "preco": 163.0,
+     "por_unidade": 2.0897
     }
    ]
   },
@@ -935,6 +1151,12 @@
      "por_unidade": null
     },
     {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/1CWQR9dhp",
+     "preco": 103.46,
+     "por_unidade": 1.1496
+    },
+    {
      "loja": "Amazon",
      "link": "https://www.amazon.com.br/dp/B07X4GWDZY?tag=ellenrodrig08-20",
      "preco": null,
@@ -973,12 +1195,6 @@
      "link": "https://meli.la/2SNxkhc",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/4fyLz1R4Un",
-     "preco": 33.99,
-     "por_unidade": 0.9997
     }
    ]
   },
@@ -996,12 +1212,6 @@
      "link": "https://meli.la/2nQx6u5",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/1CWQS0qfh",
-     "preco": 87.0,
-     "por_unidade": 1.0875
     },
     {
      "loja": "Amazon",
@@ -1249,6 +1459,12 @@
      "link": "https://s.shopee.com.br/qldVi8CCH",
      "preco": 144.0,
      "por_unidade": 2.7692
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-descartavel-infantil-pampers-premium-care-xxxg-mais-de-19kg-pacote-52-unidades/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 134.99,
+     "por_unidade": 2.596
     }
    ]
   },
@@ -1272,6 +1488,12 @@
      "link": "https://s.shopee.com.br/6AnA6XPSXF",
      "preco": 159.9,
      "por_unidade": 2.2208
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-infantil-pampers-premium-care-xxxg-72-unidades/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 187.99,
+     "por_unidade": 2.611
     }
    ]
   },
@@ -1289,6 +1511,12 @@
      "link": "https://meli.la/2bZ6MhE",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-pampers-premium-care-topissima-xxxg-104-unidades-174905c78r6r8030/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 283.9,
+     "por_unidade": 2.7298
     }
    ]
   },
@@ -1306,6 +1534,18 @@
      "link": "https://meli.la/2uijXPj",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/3VmOgcSyof",
+     "preco": 162.9,
+     "por_unidade": 3.0167
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-pampers-pants-ajuste-total-xxxg-54-unidades/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 148.99,
+     "por_unidade": 2.7591
     }
    ]
   },
@@ -1329,6 +1569,12 @@
      "link": "https://s.shopee.com.br/3qPFKFps9D",
      "preco": 209.25,
      "por_unidade": 3.1705
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-pampers-pants-ajuste-total-xxxg-66-unidades-pacote-economico/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 148.99,
+     "por_unidade": 2.2574
     }
    ]
   },
@@ -1346,6 +1592,12 @@
      "link": "https://meli.la/27dCMjJ",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/20xavrfjDV",
+     "preco": 299.0,
+     "por_unidade": 2.7685
     }
    ]
   },
@@ -1363,6 +1615,12 @@
      "link": "https://meli.la/1pXBHrw",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/3qPFWPtPhd",
+     "preco": 27.61,
+     "por_unidade": 1.3805
     }
    ]
   },
@@ -1380,6 +1638,12 @@
      "link": "https://meli.la/2cua2aE",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/8VB4focZLf",
+     "preco": 42.0,
+     "por_unidade": 1.0
     }
    ]
   },
@@ -1397,6 +1661,12 @@
      "link": "https://meli.la/2h5jBqW",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/1W1KKxLIVx",
+     "preco": 79.94,
+     "por_unidade": 1.1103
     }
    ]
   },
@@ -1460,12 +1730,6 @@
      "link": "https://meli.la/1a6iLG3",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/4qHmW6cWC2",
-     "preco": 87.99,
-     "por_unidade": 0.9564
     }
    ]
   },
@@ -1483,6 +1747,12 @@
      "link": "https://meli.la/2NFQ9uF",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/AAJJ458Url",
+     "preco": 35.99,
+     "por_unidade": 1.1247
     }
    ]
   },
@@ -1523,6 +1793,12 @@
      "link": "https://meli.la/1zFJxNg",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/1qeB8mDQ1T",
+     "preco": 31.99,
+     "por_unidade": 2.6658
     }
    ]
   },
@@ -1540,12 +1816,6 @@
      "link": "https://meli.la/1eti7Wf",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/5VXTJL9B71",
-     "preco": 34.9,
-     "por_unidade": 1.1633
     }
    ]
   },
@@ -1603,6 +1873,12 @@
      "link": "https://meli.la/2oyCdt7",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/80Eo4unLlu",
+     "preco": 47.22,
+     "por_unidade": 1.6864
     }
    ]
   },
@@ -1643,6 +1919,12 @@
      "link": "https://meli.la/2ykEaP7",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/9fN23zFilc",
+     "preco": 45.9,
+     "por_unidade": 1.6393
     }
    ]
   },
@@ -1660,6 +1942,18 @@
      "link": "https://meli.la/2TSSL4b",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/6AnAIlVZv4",
+     "preco": 50.0,
+     "por_unidade": 1.0417
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-huggies-supreme-care-mega-tamanho-p-com-48-unidades/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 57.99,
+     "por_unidade": 1.2081
     }
    ]
   },
@@ -1677,6 +1971,12 @@
      "link": "https://meli.la/16tqhkk",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/6L6a5rkUWA",
+     "preco": 49.99,
+     "por_unidade": 2.0829
     }
    ]
   },
@@ -1694,6 +1994,18 @@
      "link": "https://meli.la/2Av1Vcp",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/qldwyOjh5",
+     "preco": 109.99,
+     "por_unidade": 1.5276
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-huggies-supreme-care-hiper-tamanho-m-com-72-unidades/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 102.99,
+     "por_unidade": 1.4304
     }
    ]
   },
@@ -1711,12 +2023,6 @@
      "link": "https://meli.la/1kiddbK",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/8KreTXtzlC",
-     "preco": 219.0,
-     "por_unidade": 1.2733
     }
    ]
   },
@@ -1763,6 +2069,12 @@
      "link": "https://s.shopee.com.br/9zzsfdQqB8",
      "preco": 124.99,
      "por_unidade": 1.8938
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-huggies-suprecare-hiper-tamanho-g-com-66-unidades/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 102.99,
+     "por_unidade": 1.5605
     }
    ]
   },
@@ -1780,6 +2092,12 @@
      "link": "https://meli.la/1P1BysL",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/2Vtrw3IOqt",
+     "preco": 229.0,
+     "por_unidade": 1.6838
     }
    ]
   },
@@ -1797,6 +2115,12 @@
      "link": "https://meli.la/2ctSq8o",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/W8nYNlwXy",
+     "preco": 49.99,
+     "por_unidade": 3.1244
     }
    ]
   },
@@ -1816,10 +2140,10 @@
      "por_unidade": null
     },
     {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/1qeAjbsLm5",
-     "preco": 109.99,
-     "por_unidade": 1.8964
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-huggies-supreme-care-hiper-tamanho-xg-com-58-unidades/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 102.99,
+     "por_unidade": 1.7757
     }
    ]
   },
@@ -1837,6 +2161,12 @@
      "link": "https://meli.la/11FUc99",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/7VIXU1oRel",
+     "preco": 329.9,
+     "por_unidade": 2.9455
     }
    ]
   },
@@ -1854,6 +2184,12 @@
      "link": "https://meli.la/2gr5A7f",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/4B25VuIFhy",
+     "preco": 23.9,
+     "por_unidade": 1.4937
     }
    ]
   },
@@ -1871,6 +2207,18 @@
      "link": "https://meli.la/1aKZkAW",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/30q87ljAob",
+     "preco": 109.99,
+     "por_unidade": 1.8964
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-huggies-supreme-care-hiper-tamanho-xxg-com-58-unidades/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 102.99,
+     "por_unidade": 1.7757
     }
    ]
   },
@@ -1888,12 +2236,6 @@
      "link": "https://meli.la/33QvNvD",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/1W1KL1609J",
-     "preco": 329.9,
-     "por_unidade": 2.9455
     }
    ]
   },
@@ -1911,6 +2253,12 @@
      "link": "https://meli.la/2MDBq6o",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-huggies-supreme-care-xxxg-42-unidades/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 102.99,
+     "por_unidade": 2.4521
     }
    ]
   },
@@ -1931,9 +2279,15 @@
     },
     {
      "loja": "Shopee",
-     "link": "https://s.shopee.com.br/3qPF7JEiY3",
-     "preco": 109.9,
-     "por_unidade": 1.57
+     "link": "https://s.shopee.com.br/1Lhu8iOEca",
+     "preco": 131.88,
+     "por_unidade": 1.884
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-huggies-supreme-care-xxxg-70-unidades/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 136.99,
+     "por_unidade": 1.957
     }
    ]
   },
@@ -1951,6 +2305,12 @@
      "link": "https://meli.la/2hig3dU",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/gSDkibhY7",
+     "preco": 229.0,
+     "por_unidade": 1.7891
     }
    ]
   },
@@ -1991,6 +2351,18 @@
      "link": "https://meli.la/2WQi2Ef",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/1BOULe4Fkt",
+     "preco": 41.99,
+     "por_unidade": 1.235
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-huggies-natural-care-mega-recem-nascido-com-34-unidades/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 51.99,
+     "por_unidade": 1.5291
     }
    ]
   },
@@ -2008,6 +2380,18 @@
      "link": "https://meli.la/2RqGjdB",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/6fjQtl1KHR",
+     "preco": 57.99,
+     "por_unidade": 1.6108
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-huggies-natural-care-mega-tamanho-p-com-36-unidades-nova-embalagem/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 55.99,
+     "por_unidade": 1.5553
     }
    ]
   },
@@ -2031,6 +2415,12 @@
      "link": "https://s.shopee.com.br/9fN242W6mc",
      "preco": 139.9,
      "por_unidade": 1.7936
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-huggies-natural-care-hiper-m-78-unidades/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 121.99,
+     "por_unidade": 1.564
     }
    ]
   },
@@ -2048,6 +2438,18 @@
      "link": "https://meli.la/2SBqvTE",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/1BOULer88z",
+     "preco": 135.0,
+     "por_unidade": 2.0455
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-huggies-natural-care-hiper-g-66-unidades/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 121.99,
+     "por_unidade": 1.8483
     }
    ]
   },
@@ -2065,6 +2467,18 @@
      "link": "https://meli.la/1ig7kKR",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/6fjQtlnJHK",
+     "preco": 139.99,
+     "por_unidade": 2.7998
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-huggies-natural-care-hiper-xxxg-50-unidades/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 121.99,
+     "por_unidade": 2.4398
     }
    ]
   },
@@ -2082,6 +2496,12 @@
      "link": "https://meli.la/2kMrbBo",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/4qHmJA6WMH",
+     "preco": 292.9,
+     "por_unidade": 9.1531
     }
    ]
   },
@@ -2122,6 +2542,12 @@
      "link": "https://meli.la/2dXLRDF",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/6L6aVAfNLT",
+     "preco": 34.9,
+     "por_unidade": 1.2464
     }
    ]
   },
@@ -2139,6 +2565,12 @@
      "link": "https://meli.la/321QRrF",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/4LLW7V0bLS",
+     "preco": 31.99,
+     "por_unidade": 0.7617
     }
    ]
   },
@@ -2173,6 +2605,18 @@
      "link": "https://meli.la/1g16T6K",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/7pvNsglxsk",
+     "preco": 43.37,
+     "por_unidade": 1.4457
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-huggies-tripla-protecao-meguinha-g-30-unidades-173d69010f2r8278/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 115.27,
+     "por_unidade": 3.8423
     }
    ]
   },
@@ -2230,6 +2674,18 @@
      "link": "https://meli.la/1GLCc67",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/1gKkwcS162",
+     "preco": 39.99,
+     "por_unidade": 1.4282
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-huggies-tripla-protecao-mega-xg-28-unidades-h173691x8i161139/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 115.27,
+     "por_unidade": 4.1168
     }
    ]
   },
@@ -2247,6 +2703,12 @@
      "link": "https://meli.la/2zifJAE",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/1qeAjfdbUT",
+     "preco": 36.99,
+     "por_unidade": 1.1559
     }
    ]
   },
@@ -2283,10 +2745,10 @@
      "por_unidade": null
     },
     {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/AAJIrzYH9M",
-     "preco": 43.99,
-     "por_unidade": 1.6919
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-huggies-tripla-protecao-meguinhas-xxg-26-unidades--17i3u6910s162630/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 115.27,
+     "por_unidade": 4.4335
     }
    ]
   },
@@ -2304,6 +2766,12 @@
      "link": "https://meli.la/2wTNtHw",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/BVx9sXBYY",
+     "preco": 78.4,
+     "por_unidade": 1.7043
     }
    ]
   },
@@ -2321,6 +2789,12 @@
      "link": "https://meli.la/2FZULJR",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/8VB4fvVp6i",
+     "preco": 71.4,
+     "por_unidade": 2.7462
     }
    ]
   },
@@ -2338,6 +2812,18 @@
      "link": "https://meli.la/2cYsuwv",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/5LE3JNiS4l",
+     "preco": 73.35,
+     "por_unidade": 2.1574
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-calca-mamypoko-dia-noite-mega-tamanho-m-com-34-unidades/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 63.99,
+     "por_unidade": 1.8821
     }
    ]
   },
@@ -2361,6 +2847,12 @@
      "link": "https://s.shopee.com.br/AKcirIkMS9",
      "preco": 109.9,
      "por_unidade": 1.6162
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-mamypoko-calca-dia-noite-hiper-m-68/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 109.99,
+     "por_unidade": 1.6175
     }
    ]
   },
@@ -2384,6 +2876,12 @@
      "link": "https://s.shopee.com.br/1153x9kllE",
      "preco": 59.99,
      "por_unidade": 1.9997
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-calca-mamypoko-dia-noite-mega-tamanho-g-com-30-unidades/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 63.99,
+     "por_unidade": 2.133
     }
    ]
   },
@@ -2401,6 +2899,18 @@
      "link": "https://meli.la/1iEPqrs",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/3B9YjPll7x",
+     "preco": 114.9,
+     "por_unidade": 1.915
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-infantil-calca-mamypoko-dia-noite-giga-g-60-unidades/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 109.99,
+     "por_unidade": 1.8332
     }
    ]
   },
@@ -2424,6 +2934,12 @@
      "link": "https://s.shopee.com.br/1LhuLm16Cw",
      "preco": 69.9,
      "por_unidade": 2.6885
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-calca-mamypoko-dia-noite-mega-tamanho-xg-com-26-unidades/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 63.99,
+     "por_unidade": 2.4612
     }
    ]
   },
@@ -2441,6 +2957,12 @@
      "link": "https://meli.la/27wbYCs",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/4fyMWBOBQn",
+     "preco": 140.83,
+     "por_unidade": 3.3531
     }
    ]
   },
@@ -2458,6 +2980,18 @@
      "link": "https://meli.la/1EWKuPs",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/1Lhu8ladPj",
+     "preco": 62.9,
+     "por_unidade": 2.8591
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-calca-mamypoko-dia-noite-mega-tamanho-xxg-com-22-unidades/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 63.99,
+     "por_unidade": 2.9086
     }
    ]
   },
@@ -2475,6 +3009,18 @@
      "link": "https://meli.la/1mJ9K6b",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/AAJJ4IXYyJ",
+     "preco": 115.98,
+     "por_unidade": 2.6359
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-infantil-calca-mamypoko-dia-noite-giga-xxg-44-unidades/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 109.99,
+     "por_unidade": 2.4998
     }
    ]
   },
@@ -2515,6 +3061,18 @@
      "link": "https://meli.la/1tHEJNL",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/1Lhu8lwhaJ",
+     "preco": 59.99,
+     "por_unidade": 1.6664
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fraldas-pampers-recem-nascido-premium-care-rn-36-unidades/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 68.99,
+     "por_unidade": 1.9164
     }
    ]
   },
@@ -2532,6 +3090,12 @@
      "link": "https://meli.la/26y78Yq",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/6q2r6BSjLF",
+     "preco": 32.29,
+     "por_unidade": 1.7939
     }
    ]
   },
@@ -2549,6 +3113,12 @@
      "link": "https://meli.la/2aZPkc5",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/8pnvTrh7Bh",
+     "preco": 52.15,
+     "por_unidade": 0.9657
     }
    ]
   },
@@ -2566,6 +3136,12 @@
      "link": "https://meli.la/26FNGx8",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/2VtrWv9rMH",
+     "preco": 31.99,
+     "por_unidade": 1.1425
     }
    ]
   },
@@ -2606,6 +3182,12 @@
      "link": "https://meli.la/1oYAaZ3",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/9fN2TPZ8iJ",
+     "preco": 78.49,
+     "por_unidade": 0.9127
     }
    ]
   },
@@ -2646,6 +3228,12 @@
      "link": "https://meli.la/12JdwiL",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/9KkBfUIYxr",
+     "preco": 69.99,
+     "por_unidade": 1.0293
     }
    ]
   },
@@ -2663,6 +3251,12 @@
      "link": "https://meli.la/2PFsbJc",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/1gKkXOzI8N",
+     "preco": 32.9,
+     "por_unidade": 1.645
     }
    ]
   },
@@ -2703,12 +3297,6 @@
      "link": "https://meli.la/22Q98tv",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/3VmOvmRZlQ",
-     "preco": 68.99,
-     "por_unidade": 1.1498
     }
    ]
   },
@@ -2726,6 +3314,12 @@
      "link": "https://meli.la/1GGnd5E",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/7VIXU8Gorl",
+     "preco": 25.99,
+     "por_unidade": 1.4439
     }
    ]
   },
@@ -2743,6 +3337,12 @@
      "link": "https://meli.la/2CSZXxR",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/9pgSGQPXHE",
+     "preco": 59.99,
+     "por_unidade": 1.9997
     }
    ]
   },
@@ -2760,6 +3360,12 @@
      "link": "https://meli.la/1GSgX28",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/907LgDS4OQ",
+     "preco": 96.51,
+     "por_unidade": 1.9302
     }
    ]
   },
@@ -2802,10 +3408,10 @@
      "por_unidade": null
     },
     {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/3qPF7PPuCU",
-     "preco": 29.99,
-     "por_unidade": 0.8331
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-turma-da-monica-baby-jumbo-tamanho-rn-36-unidades-17g4i28u49995952-1/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 26.9,
+     "por_unidade": 0.7472
     }
    ]
   },
@@ -2829,6 +3435,12 @@
      "link": "https://s.shopee.com.br/2gDHwGPX44",
      "preco": 29.9,
      "por_unidade": 0.9967
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-turma-da-monica-baby-jumbo-p-pacote-com-30-unidades-1742f8y44y385715-1/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 26.9,
+     "por_unidade": 0.8967
     }
    ]
   },
@@ -2846,12 +3458,6 @@
      "link": "https://meli.la/2bhohu2",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/3qPF7Ph5ny",
-     "preco": 41.99,
-     "por_unidade": 0.9543
     }
    ]
   },
@@ -2869,12 +3475,6 @@
      "link": "https://meli.la/2XfEj3h",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/2gDHjH3c6A",
-     "preco": 51.99,
-     "por_unidade": 0.8385
     }
    ]
   },
@@ -2892,12 +3492,6 @@
      "link": "https://meli.la/2wBfV2S",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/6fjQUd5qbX",
-     "preco": 42.5,
-     "por_unidade": 1.0625
     }
    ]
   },
@@ -2918,9 +3512,9 @@
     },
     {
      "loja": "Shopee",
-     "link": "https://s.shopee.com.br/8AYEUODKjK",
-     "preco": 42.29,
-     "por_unidade": 0.8458
+     "link": "https://s.shopee.com.br/8KreghChOL",
+     "preco": 49.0,
+     "por_unidade": 0.98
     }
    ]
   },
@@ -2938,6 +3532,12 @@
      "link": "https://meli.la/2HGeShF",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/2qWhvagZnH",
+     "preco": 52.68,
+     "por_unidade": 0.5853
     }
    ]
   },
@@ -2955,6 +3555,12 @@
      "link": "https://meli.la/1zFwqnz",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/1W1KkSg8KS",
+     "preco": 29.99,
+     "por_unidade": 1.8744
     }
    ]
   },
@@ -3012,6 +3618,12 @@
      "link": "https://meli.la/2TMwKZq",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/5AuchtJbtH",
+     "preco": 21.99,
+     "por_unidade": 1.8325
     }
    ]
   },
@@ -3029,6 +3641,12 @@
      "link": "https://meli.la/116JvT7",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/7Afh5ZU4kW",
+     "preco": 34.9,
+     "por_unidade": 1.3423
     }
    ]
   },
@@ -3075,6 +3693,12 @@
      "link": "https://s.shopee.com.br/qldXwRNtf",
      "preco": 27.9,
      "por_unidade": 1.7437
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-turma-da-monica-baby-jumbo-tamanho-xxg-16-unidades-t17w4284q4390184/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 26.9,
+     "por_unidade": 1.6812
     }
    ]
   },
@@ -3115,6 +3739,12 @@
      "link": "https://meli.la/25xuQJk",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/W8n9KkFfm",
+     "preco": 69.99,
+     "por_unidade": 1.3998
     }
    ]
   },
@@ -3149,6 +3779,18 @@
      "link": "https://meli.la/1gRRakp",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/4qHmickZvS",
+     "preco": 45.99,
+     "por_unidade": 4.1809
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-huggies-little-swimmers-tamanho-m-com-11-unidades-nova-embalagem/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 43.99,
+     "por_unidade": 3.9991
     }
    ]
   },
@@ -3166,6 +3808,18 @@
      "link": "https://meli.la/2LQLXXj",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/2VtrwLB85S",
+     "preco": 47.9,
+     "por_unidade": 4.79
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-huggies-little-swimmers-tamanho-g-com-10-unidades-nova-embalagem/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 43.99,
+     "por_unidade": 4.399
     }
    ]
   },
@@ -3189,6 +3843,12 @@
      "link": "https://s.shopee.com.br/3g5p893OfT",
      "preco": 47.9,
      "por_unidade": 4.79
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-huggies-little-swimmers-tamanho-g-xg-com-10-unidades/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 43.99,
+     "por_unidade": 4.399
     }
    ]
   },
@@ -3372,6 +4032,12 @@
      "link": "https://meli.la/2EQBeRn",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/1W1KkYDJMp",
+     "preco": 44.75,
+     "por_unidade": 2.0341
     }
    ]
   },
@@ -3475,6 +4141,12 @@
      "link": "https://meli.la/1qNEMu3",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/LpNMQUY2H",
+     "preco": 105.49,
+     "por_unidade": 4.3954
     }
    ]
   },
@@ -3521,6 +4193,12 @@
      "link": "https://s.shopee.com.br/6VQ0VP081M",
      "preco": 104.99,
      "por_unidade": 1.8748
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-roupinha-huggies-natural-care-hiper-tamanho-xg-com-56-unidades/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 100.99,
+     "por_unidade": 1.8034
     }
    ]
   },
@@ -3567,6 +4245,12 @@
      "link": "https://s.shopee.com.br/6VQ0VPUrFM",
      "preco": 99.99,
      "por_unidade": 1.9229
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-roupinha-huggies-natural-care-hiper-tamanho-xxg-com-52-unidades/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 100.99,
+     "por_unidade": 1.9421
     }
    ]
   },
@@ -3584,6 +4268,12 @@
      "link": "https://meli.la/2u7f9Je",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-roupinha-huggies-supreme-care-m-36-un/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 56.99,
+     "por_unidade": 1.5831
     }
    ]
   },
@@ -3607,6 +4297,12 @@
      "link": "https://s.shopee.com.br/7AfhIdwm3k",
      "preco": 89.9,
      "por_unidade": 1.2486
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-huggies-supreme-care-hiper-roupinha-tamanho-m-com-72-unidades/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 128.99,
+     "por_unidade": 1.7915
     }
    ]
   },
@@ -3624,6 +4320,12 @@
      "link": "https://meli.la/1UqyXQd",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/3VmP8HI1pC",
+     "preco": 117.56,
+     "por_unidade": 1.4695
     }
    ]
   },
@@ -3664,6 +4366,12 @@
      "link": "https://s.shopee.com.br/2qWi8gUryN",
      "preco": 104.99,
      "por_unidade": 1.7498
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-roupinha-huggies-natural-care-hiper-tamanho-g-com-60-unidades/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 100.99,
+     "por_unidade": 1.6832
     }
    ]
   },
@@ -3698,6 +4406,12 @@
      "link": "https://meli.la/14Mpb2V",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-descartavel-infantil-pants-huggies-soninho-perfeito-xg-24-unidades/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 59.9,
+     "por_unidade": 2.4958
     }
    ]
   },
@@ -3738,6 +4452,18 @@
      "link": "https://meli.la/2YbYPDo",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/2BH1XqrdTh",
+     "preco": 169.9,
+     "por_unidade": 2.1238
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-roupinha-huggies-supreme-care-xg-80-unidades/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 138.99,
+     "por_unidade": 1.7374
     }
    ]
   },
@@ -3761,6 +4487,12 @@
      "link": "https://s.shopee.com.br/gSDYihSPV",
      "preco": 68.99,
      "por_unidade": 2.8746
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-huggies-supreme-care-mega-roupinha-tamanho-xxg-com-24-unidades/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 56.99,
+     "por_unidade": 2.3746
     }
    ]
   },
@@ -3778,6 +4510,18 @@
      "link": "https://meli.la/232RTRK",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/40ifjE6efc",
+     "preco": 112.9,
+     "por_unidade": 2.3521
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-huggies-supreme-care-hiper-roupinha-tamanho-xxg-com-48-unidades/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 128.99,
+     "por_unidade": 2.6873
     }
    ]
   },
@@ -3795,12 +4539,6 @@
      "link": "https://meli.la/1Ja8Ttj",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/3qPFKXn8eN",
-     "preco": 145.99,
-     "por_unidade": 2.5171
     }
    ]
   },
@@ -3841,6 +4579,18 @@
      "link": "https://meli.la/2WLZTcY",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/4qHmilcCQX",
+     "preco": 90.0,
+     "por_unidade": 1.1538
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-pampers-pants-premium-care-m-78-unidades/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 157.99,
+     "por_unidade": 2.0255
     }
    ]
   },
@@ -3858,6 +4608,12 @@
      "link": "https://meli.la/2Gkmu1G",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/8AYEgtdBqz",
+     "preco": 212.99,
+     "por_unidade": 1.7177
     }
    ]
   },
@@ -3875,6 +4631,18 @@
      "link": "https://meli.la/1kPMYn9",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/W8n6zlUT2",
+     "preco": 111.0,
+     "por_unidade": 1.6324
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-pampers-pants-premium-care-g-68-unidades/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 157.99,
+     "por_unidade": 2.3234
     }
    ]
   },
@@ -3892,6 +4660,12 @@
      "link": "https://meli.la/2x962Ja",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/9AQlskCub2",
+     "preco": 201.9,
+     "por_unidade": 1.8027
     }
    ]
   },
@@ -3909,6 +4683,18 @@
      "link": "https://meli.la/2Npdc36",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/3g5pKdkdVs",
+     "preco": 111.0,
+     "por_unidade": 1.7344
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-pampers-pants-premium-care-xg-64-unidades/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 157.99,
+     "por_unidade": 2.4686
     }
    ]
   },
@@ -3949,6 +4735,18 @@
      "link": "https://meli.la/1ay6n7E",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/4B25vZ590A",
+     "preco": 159.05,
+     "por_unidade": 2.6508
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-pampers-pants-premium-care-tamanho-xxg-com-60-unidades/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 157.99,
+     "por_unidade": 2.6332
     }
    ]
   },
@@ -3966,12 +4764,6 @@
      "link": "https://meli.la/1b2wwvG",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/8fUV5RPSAW",
-     "preco": 189.0,
-     "por_unidade": 2.1
     }
    ]
   },
@@ -3995,6 +4787,12 @@
      "link": "https://s.shopee.com.br/70MH6Nizuy",
      "preco": 149.99,
      "por_unidade": 2.7776
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-pampers-pants-premium-care-xxxg-54-unidades/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 157.99,
+     "por_unidade": 2.9257
     }
    ]
   },
@@ -4012,6 +4810,18 @@
      "link": "https://meli.la/1taREAn",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/7VIXthIvB0",
+     "preco": 387.9,
+     "por_unidade": 4.8487
+    },
+    {
+     "loja": "Pague Menos",
+     "link": "https://www.paguemenos.com.br/fralda-pampers-pants-premium-care-xxxg-80-unidades-i17490u579r25936/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
+     "preco": 246.56,
+     "por_unidade": 3.082
     }
    ]
   },
