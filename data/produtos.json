@@ -1,5 +1,5 @@
 {
- "atualizado_em": "07/12/2026 às 00:38",
+ "atualizado_em": "07/12/2026 às 01:37",
  "produtos": [
   {
    "id": "pampers-confort-sec-p-50",
@@ -17,12 +17,6 @@
      "link": "https://meli.la/1S8idjy",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/6VQ0Dbs6Ea",
-     "preco": 50.99,
-     "por_unidade": 1.0198
     },
     {
      "loja": "Amazon",
@@ -818,6 +812,12 @@
      "por_unidade": null
     },
     {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/7VIXszwcox",
+     "preco": 242.89,
+     "por_unidade": 2.8915
+    },
+    {
      "loja": "Pague Menos",
      "link": "https://www.paguemenos.com.br/fralda-infantil-pampers-premium-care-xxg-84-unidades/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
      "preco": 187.99,
@@ -1220,7 +1220,7 @@
    "linha": "Supersec",
    "tamanho": "M",
    "quantidade": 52,
-   "imagem": null,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mb-mrx3khqg8r9g13",
    "esgotado": false,
    "lojas": [
     {
@@ -1228,6 +1228,12 @@
      "link": "https://meli.la/2afHQC4",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/5Auchdqx6S",
+     "preco": 74.9,
+     "por_unidade": 1.4404
     }
    ]
   },
@@ -1439,7 +1445,7 @@
    "linha": "Supersec",
    "tamanho": "XXG",
    "quantidade": 30,
-   "imagem": null,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825bc-ms2o1wa7utj621",
    "esgotado": false,
    "lojas": [
     {
@@ -1447,6 +1453,12 @@
      "link": "https://meli.la/2Paiqa2",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/6L6a3nNKeT",
+     "preco": 35.99,
+     "por_unidade": 1.1997
     }
    ]
   },
@@ -1560,12 +1572,6 @@
      "link": "https://meli.la/17uzvuk",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/AAJIcrH8OL",
-     "preco": 159.99,
-     "por_unidade": 2.162
     }
    ]
   },
@@ -1705,6 +1711,12 @@
      "por_unidade": null
     },
     {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/3qPFKFps9D",
+     "preco": 209.25,
+     "por_unidade": 3.1705
+    },
+    {
      "loja": "Pague Menos",
      "link": "https://www.paguemenos.com.br/fralda-pampers-pants-ajuste-total-xxxg-66-unidades-pacote-economico/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
      "preco": 148.99,
@@ -1822,12 +1834,6 @@
      "link": "https://meli.la/1cKRsBv",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/4B25VrOLUQ",
-     "preco": 30.42,
-     "por_unidade": 1.69
     }
    ]
   },
@@ -1939,7 +1945,7 @@
    "linha": "Ultrasec",
    "tamanho": "XG",
    "quantidade": 12,
-   "imagem": null,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-7rfh4-m4b208vyy4w1bf",
    "esgotado": false,
    "lojas": [
     {
@@ -1947,6 +1953,12 @@
      "link": "https://meli.la/1zFJxNg",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/1qeB8mDQ1T",
+     "preco": 31.99,
+     "por_unidade": 2.6658
     }
    ]
   },
@@ -2033,7 +2045,7 @@
    "linha": "Ultrasec",
    "tamanho": "XXG",
    "quantidade": 28,
-   "imagem": null,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-81zug-mkx4z5nrh6v439",
    "esgotado": false,
    "lojas": [
     {
@@ -2041,6 +2053,12 @@
      "link": "https://meli.la/2oyCdt7",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/80Eo4unLlu",
+     "preco": 47.22,
+     "por_unidade": 1.6864
     }
    ]
   },
@@ -2166,6 +2184,12 @@
      "link": "https://meli.la/2Av1Vcp",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/qldwyOjh5",
+     "preco": 109.99,
+     "por_unidade": 1.5276
     },
     {
      "loja": "Pague Menos",
@@ -2297,12 +2321,6 @@
      "link": "https://meli.la/2ctSq8o",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/W8nYNlwXy",
-     "preco": 49.99,
-     "por_unidade": 3.1244
     }
    ]
   },
@@ -2322,12 +2340,6 @@
      "link": "https://meli.la/1Q6w4g6",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/1qeAjbsLm5",
-     "preco": 109.99,
-     "por_unidade": 1.8964
     },
     {
      "loja": "Pague Menos",
@@ -2370,7 +2382,7 @@
    "linha": "Máxima Proteção",
    "tamanho": "XXG",
    "quantidade": 16,
-   "imagem": null,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l4-mrma1k0h5ddza8",
    "esgotado": false,
    "lojas": [
     {
@@ -2378,6 +2390,12 @@
      "link": "https://meli.la/2gr5A7f",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/4B25VuIFhy",
+     "preco": 23.9,
+     "por_unidade": 1.4937
     }
    ]
   },
@@ -2397,12 +2415,6 @@
      "link": "https://meli.la/1aKZkAW",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/30q87ljAob",
-     "preco": 109.99,
-     "por_unidade": 1.8964
     },
     {
      "loja": "Pague Menos",
@@ -2487,9 +2499,9 @@
     },
     {
      "loja": "Shopee",
-     "link": "https://s.shopee.com.br/3qPF7JEiY3",
-     "preco": 109.9,
-     "por_unidade": 1.57
+     "link": "https://s.shopee.com.br/1Lhu8iOEca",
+     "preco": 131.88,
+     "por_unidade": 1.884
     },
     {
      "loja": "Pague Menos",
@@ -2596,6 +2608,12 @@
      "link": "https://meli.la/2RqGjdB",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/6fjQtl1KHR",
+     "preco": 57.99,
+     "por_unidade": 1.6108
     },
     {
      "loja": "Pague Menos",
@@ -2714,12 +2732,6 @@
      "link": "https://meli.la/2kMrbBo",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/4qHmJA6WMH",
-     "preco": 292.9,
-     "por_unidade": 9.1531
     }
    ]
   },
@@ -2839,12 +2851,6 @@
      "link": "https://s.shopee.com.br/7pvNsglxsk",
      "preco": 43.37,
      "por_unidade": 1.4457
-    },
-    {
-     "loja": "Pague Menos",
-     "link": "https://www.paguemenos.com.br/fralda-huggies-tripla-protecao-meguinha-g-30-unidades-173d69010f2r8278/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
-     "preco": 115.27,
-     "por_unidade": 3.8423
     }
    ]
   },
@@ -2910,10 +2916,10 @@
      "por_unidade": null
     },
     {
-     "loja": "Pague Menos",
-     "link": "https://www.paguemenos.com.br/fralda-huggies-tripla-protecao-mega-xg-28-unidades-h173691x8i161139/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
-     "preco": 115.27,
-     "por_unidade": 4.1168
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/1gKkwcS162",
+     "preco": 39.99,
+     "por_unidade": 1.4282
     }
    ]
   },
@@ -2983,12 +2989,6 @@
      "link": "https://s.shopee.com.br/AAJIrzYH9M",
      "preco": 43.99,
      "por_unidade": 1.6919
-    },
-    {
-     "loja": "Pague Menos",
-     "link": "https://www.paguemenos.com.br/fralda-huggies-tripla-protecao-meguinhas-xxg-26-unidades--17i3u6910s162630/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
-     "preco": 115.27,
-     "por_unidade": 4.4335
     }
    ]
   },
@@ -3356,12 +3356,6 @@
      "link": "https://meli.la/26y78Yq",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/6q2r6BSjLF",
-     "preco": 32.29,
-     "por_unidade": 1.7939
     }
    ]
   },
@@ -3785,7 +3779,7 @@
    "linha": "Baby",
    "tamanho": "P",
    "quantidade": 62,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lq-mojvuqo2y2o669",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820mh-mojvuqo33oxy82",
    "esgotado": false,
    "lojas": [
     {
@@ -3796,7 +3790,7 @@
     },
     {
      "loja": "Shopee",
-     "link": "https://s.shopee.com.br/3B9YKC1i5F",
+     "link": "https://s.shopee.com.br/2gDHjH3c6A",
      "preco": 51.99,
      "por_unidade": 0.8385
     }
@@ -3818,12 +3812,6 @@
      "link": "https://meli.la/2wBfV2S",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/6fjQUd5qbX",
-     "preco": 42.5,
-     "por_unidade": 1.0625
     }
    ]
   },
@@ -3943,12 +3931,6 @@
      "link": "https://meli.la/1ZvLAYZ",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/5Aucht6PUG",
-     "preco": 39.9,
-     "por_unidade": 0.4987
     }
    ]
   },
@@ -4124,12 +4106,6 @@
      "link": "https://meli.la/2cRxzab",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/1153xAOIX6",
-     "preco": 29.49,
-     "por_unidade": 1.4745
     }
    ]
   },
@@ -4180,6 +4156,12 @@
      "link": "https://meli.la/2LQLXXj",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/2VtrwLB85S",
+     "preco": 47.9,
+     "por_unidade": 4.79
     },
     {
      "loja": "Pague Menos",
@@ -4255,12 +4237,6 @@
      "link": "https://meli.la/1mMqVbz",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/4LLVvNa3VD",
-     "preco": 44.99,
-     "por_unidade": 4.09
     }
    ]
   },
@@ -4291,7 +4267,7 @@
    "linha": "Splashers",
    "tamanho": "XG",
    "quantidade": 10,
-   "imagem": null,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-msbmkw6b8rgl15",
    "esgotado": false,
    "lojas": [
     {
@@ -4299,6 +4275,12 @@
      "link": "https://meli.la/1aWiMxg",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/1CWlQ3c9X",
+     "preco": 69.76,
+     "por_unidade": 6.976
     }
    ]
   },
@@ -4360,7 +4342,7 @@
    "linha": "Shortinho",
    "tamanho": "G",
    "quantidade": 14,
-   "imagem": null,
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b3-msvhtagmv01w94",
    "esgotado": false,
    "lojas": [
     {
@@ -4368,6 +4350,12 @@
      "link": "https://meli.la/2mt5QB9",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/gSDYes0hN",
+     "preco": 30.99,
+     "por_unidade": 2.2136
     }
    ]
   },
@@ -4487,12 +4475,6 @@
      "link": "https://meli.la/1vmAP2n",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/6L6aJ5RZ6i",
-     "preco": 46.9,
-     "por_unidade": 2.9312
     }
    ]
   },
@@ -4537,12 +4519,6 @@
      "link": "https://meli.la/1qNEMu3",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/LpNMQUY2H",
-     "preco": 105.49,
-     "por_unidade": 4.3954
     }
    ]
   },
@@ -4562,12 +4538,6 @@
      "link": "https://meli.la/2Fuqdr2",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/6L6aJ5ikeL",
-     "preco": 97.08,
-     "por_unidade": 4.4127
     }
    ]
   },
@@ -4884,8 +4854,8 @@
     {
      "loja": "Pague Menos",
      "link": "https://www.paguemenos.com.br/fralda-roupinha-huggies-supreme-care-xg-80-unidades/p?utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil",
-     "preco": 138.99,
-     "por_unidade": 1.7374
+     "preco": 109.9,
+     "por_unidade": 1.3738
     }
    ]
   },
