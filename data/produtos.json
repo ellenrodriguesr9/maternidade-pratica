@@ -1,9 +1,10 @@
 {
- "atualizado_em": "06/12/2026 às 18:08",
+ "atualizado_em": "06/12/2026 às 21:19",
  "produtos": [
   {
    "id": "pampers-confort-sec-p-50",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pampers",
    "linha": "Confort Sec",
    "tamanho": "P",
@@ -16,12 +17,6 @@
      "por_unidade": null
     },
     {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/6VQ0Dbs6Ea",
-     "preco": 50.99,
-     "por_unidade": 1.0198
-    },
-    {
      "loja": "Amazon",
      "link": "https://www.amazon.com.br/dp/B07GMCX7P4?tag=ellenrodrig08-20",
      "preco": null,
@@ -32,6 +27,7 @@
   {
    "id": "pampers-confort-sec-p-72",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pampers",
    "linha": "Confort Sec",
    "tamanho": "P",
@@ -60,6 +56,7 @@
   {
    "id": "pampers-confort-sec-p-100",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pampers",
    "linha": "Confort Sec",
    "tamanho": "P",
@@ -70,12 +67,19 @@
      "link": "https://meli.la/1kteNmG",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/gSDGtnz8H",
+     "preco": 134.7,
+     "por_unidade": 1.347
     }
    ]
   },
   {
    "id": "pampers-confort-sec-m-70",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pampers",
    "linha": "Confort Sec",
    "tamanho": "M",
@@ -98,6 +102,7 @@
   {
    "id": "pampers-confort-sec-m-108",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pampers",
    "linha": "Confort Sec",
    "tamanho": "M",
@@ -110,6 +115,12 @@
      "por_unidade": null
     },
     {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/4qHmBETLGX",
+     "preco": 139.99,
+     "por_unidade": 1.2962
+    },
+    {
      "loja": "Amazon",
      "link": "https://www.amazon.com.br/dp/B0GW3TH25S?tag=ellenrodrig08-20",
      "preco": null,
@@ -120,6 +131,7 @@
   {
    "id": "pampers-confort-sec-m-148",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pampers",
    "linha": "Confort Sec",
    "tamanho": "M",
@@ -142,6 +154,7 @@
   {
    "id": "pampers-confort-sec-g-60",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pampers",
    "linha": "Confort Sec",
    "tamanho": "G",
@@ -152,18 +165,13 @@
      "link": "https://meli.la/2T1eR5Z",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/4fyLyw36br",
-     "preco": 99.9,
-     "por_unidade": 1.665
     }
    ]
   },
   {
    "id": "pampers-confort-sec-g-92",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pampers",
    "linha": "Confort Sec",
    "tamanho": "G",
@@ -192,6 +200,7 @@
   {
    "id": "pampers-confort-sec-g-128",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pampers",
    "linha": "Confort Sec",
    "tamanho": "G",
@@ -220,6 +229,7 @@
   {
    "id": "pampers-confort-sec-xg-58",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pampers",
    "linha": "Confort Sec",
    "tamanho": "XG",
@@ -236,6 +246,7 @@
   {
    "id": "pampers-confort-sec-xg-86",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pampers",
    "linha": "Confort Sec",
    "tamanho": "XG",
@@ -252,6 +263,7 @@
   {
    "id": "pampers-confort-sec-xg-116",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pampers",
    "linha": "Confort Sec",
    "tamanho": "XG",
@@ -274,6 +286,7 @@
   {
    "id": "pampers-confort-sec-xxg-56",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pampers",
    "linha": "Confort Sec",
    "tamanho": "XXG",
@@ -290,6 +303,7 @@
   {
    "id": "pampers-confort-sec-xxg-82",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pampers",
    "linha": "Confort Sec",
    "tamanho": "XXG",
@@ -302,12 +316,6 @@
      "por_unidade": null
     },
     {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/20xarNi24J",
-     "preco": 165.9,
-     "por_unidade": 2.0232
-    },
-    {
      "loja": "Amazon",
      "link": "https://www.amazon.com.br/dp/B0GW3YY6FY?tag=ellenrodrig08-20",
      "preco": null,
@@ -318,6 +326,7 @@
   {
    "id": "pampers-confort-sec-xxg-112",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pampers",
    "linha": "Confort Sec",
    "tamanho": "XXG",
@@ -334,6 +343,7 @@
   {
    "id": "pampers-premium-care-p-40",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pampers",
    "linha": "Premium Care",
    "tamanho": "P",
@@ -346,6 +356,12 @@
      "por_unidade": null
     },
     {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/9fN1w8wrk2",
+     "preco": 63.99,
+     "por_unidade": 1.5998
+    },
+    {
      "loja": "Amazon",
      "link": "https://www.amazon.com.br/dp/B07GQ136TS?tag=ellenrodrig08-20",
      "preco": null,
@@ -356,6 +372,7 @@
   {
    "id": "pampers-premium-care-m-34",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pampers",
    "linha": "Premium Care",
    "tamanho": "M",
@@ -378,6 +395,7 @@
   {
    "id": "pampers-premium-care-m-80",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pampers",
    "linha": "Premium Care",
    "tamanho": "M",
@@ -390,12 +408,6 @@
      "por_unidade": null
     },
     {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/1gKkV8P6gQ",
-     "preco": 150.0,
-     "por_unidade": 1.875
-    },
-    {
      "loja": "Amazon",
      "link": "https://www.amazon.com.br/dp/B07GPXZR89?tag=ellenrodrig08-20",
      "preco": null,
@@ -406,6 +418,7 @@
   {
    "id": "pampers-premium-care-m-160",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pampers",
    "linha": "Premium Care",
    "tamanho": "M",
@@ -422,6 +435,7 @@
   {
    "id": "pampers-premium-care-g-68",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pampers",
    "linha": "Premium Care",
    "tamanho": "G",
@@ -434,12 +448,6 @@
      "por_unidade": null
     },
     {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/LpMugm7o1",
-     "preco": 111.0,
-     "por_unidade": 1.6324
-    },
-    {
      "loja": "Amazon",
      "link": "https://www.amazon.com.br/dp/B07GQYB3WP?tag=ellenrodrig08-20",
      "preco": null,
@@ -450,6 +458,7 @@
   {
    "id": "pampers-premium-care-g-94",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pampers",
    "linha": "Premium Care",
    "tamanho": "G",
@@ -460,18 +469,13 @@
      "link": "https://meli.la/1z4412A",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/9fN21qUC0p",
-     "preco": 209.9,
-     "por_unidade": 2.233
     }
    ]
   },
   {
    "id": "pampers-premium-care-g-136",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pampers",
    "linha": "Premium Care",
    "tamanho": "G",
@@ -488,6 +492,7 @@
   {
    "id": "pampers-premium-care-xg-60",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pampers",
    "linha": "Premium Care",
    "tamanho": "XG",
@@ -510,6 +515,7 @@
   {
    "id": "pampers-premium-care-xg-120",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pampers",
    "linha": "Premium Care",
    "tamanho": "XG",
@@ -532,6 +538,7 @@
   {
    "id": "pampers-premium-care-xxg-56",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pampers",
    "linha": "Premium Care",
    "tamanho": "XXG",
@@ -560,6 +567,7 @@
   {
    "id": "pampers-premium-care-xxg-84",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pampers",
    "linha": "Premium Care",
    "tamanho": "XXG",
@@ -576,6 +584,7 @@
   {
    "id": "pampers-premium-care-xxg-112",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pampers",
    "linha": "Premium Care",
    "tamanho": "XXG",
@@ -592,6 +601,7 @@
   {
    "id": "pampers-pants-ajuste-total-m-42",
    "categoria": "Fraldas",
+   "tipo": "Shortinho",
    "marca": "Pampers",
    "linha": "Pants Ajuste Total",
    "tamanho": "M",
@@ -608,6 +618,7 @@
   {
    "id": "pampers-pants-ajuste-total-m-84",
    "categoria": "Fraldas",
+   "tipo": "Shortinho",
    "marca": "Pampers",
    "linha": "Pants Ajuste Total",
    "tamanho": "M",
@@ -618,18 +629,13 @@
      "link": "https://meli.la/15iqMzY",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/9V3bpYhguZ",
-     "preco": 122.99,
-     "por_unidade": 1.4642
     }
    ]
   },
   {
    "id": "pampers-pants-ajuste-total-m-112",
    "categoria": "Fraldas",
+   "tipo": "Shortinho",
    "marca": "Pampers",
    "linha": "Pants Ajuste Total",
    "tamanho": "M",
@@ -652,6 +658,7 @@
   {
    "id": "pampers-pants-ajuste-total-g-72",
    "categoria": "Fraldas",
+   "tipo": "Shortinho",
    "marca": "Pampers",
    "linha": "Pants Ajuste Total",
    "tamanho": "G",
@@ -674,6 +681,7 @@
   {
    "id": "pampers-pants-ajuste-total-g-94",
    "categoria": "Fraldas",
+   "tipo": "Shortinho",
    "marca": "Pampers",
    "linha": "Pants Ajuste Total",
    "tamanho": "G",
@@ -684,12 +692,19 @@
      "link": "https://meli.la/2EmTfyF",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/qldPwPDXa",
+     "preco": 163.0,
+     "por_unidade": 1.734
     }
    ]
   },
   {
    "id": "pampers-pants-ajuste-total-g-144",
    "categoria": "Fraldas",
+   "tipo": "Shortinho",
    "marca": "Pampers",
    "linha": "Pants Ajuste Total",
    "tamanho": "G",
@@ -712,6 +727,7 @@
   {
    "id": "pampers-pants-ajuste-total-xg-66",
    "categoria": "Fraldas",
+   "tipo": "Shortinho",
    "marca": "Pampers",
    "linha": "Pants Ajuste Total",
    "tamanho": "XG",
@@ -734,6 +750,7 @@
   {
    "id": "pampers-pants-ajuste-total-xg-86",
    "categoria": "Fraldas",
+   "tipo": "Shortinho",
    "marca": "Pampers",
    "linha": "Pants Ajuste Total",
    "tamanho": "XG",
@@ -744,12 +761,19 @@
      "link": "https://meli.la/2NJfAnB",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/6AnA6SroC5",
+     "preco": 111.0,
+     "por_unidade": 1.2907
     }
    ]
   },
   {
    "id": "pampers-pants-ajuste-total-xg-132",
    "categoria": "Fraldas",
+   "tipo": "Shortinho",
    "marca": "Pampers",
    "linha": "Pants Ajuste Total",
    "tamanho": "XG",
@@ -766,6 +790,7 @@
   {
    "id": "pampers-pants-ajuste-total-xxg-60",
    "categoria": "Fraldas",
+   "tipo": "Shortinho",
    "marca": "Pampers",
    "linha": "Pants Ajuste Total",
    "tamanho": "XXG",
@@ -788,6 +813,7 @@
   {
    "id": "pampers-pants-ajuste-total-xxg-78",
    "categoria": "Fraldas",
+   "tipo": "Shortinho",
    "marca": "Pampers",
    "linha": "Pants Ajuste Total",
    "tamanho": "XXG",
@@ -804,6 +830,7 @@
   {
    "id": "pampers-pants-ajuste-total-xxg-120",
    "categoria": "Fraldas",
+   "tipo": "Shortinho",
    "marca": "Pampers",
    "linha": "Pants Ajuste Total",
    "tamanho": "XXG",
@@ -816,6 +843,12 @@
      "por_unidade": null
     },
     {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/9KkBXa5n6H",
+     "preco": 438.14,
+     "por_unidade": 3.6512
+    },
+    {
      "loja": "Amazon",
      "link": "https://www.amazon.com.br/dp/B0CGY6WDHC?tag=ellenrodrig08-20",
      "preco": null,
@@ -826,6 +859,7 @@
   {
    "id": "pampers-supersec-p-42",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pampers",
    "linha": "Supersec",
    "tamanho": "P",
@@ -836,12 +870,19 @@
      "link": "https://meli.la/26feKBs",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/2gDHw2rbA8",
+     "preco": 35.99,
+     "por_unidade": 0.8569
     }
    ]
   },
   {
    "id": "pampers-supersec-p-168",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pampers",
    "linha": "Supersec",
    "tamanho": "P",
@@ -858,6 +899,7 @@
   {
    "id": "pampers-supersec-m-52",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pampers",
    "linha": "Supersec",
    "tamanho": "M",
@@ -880,6 +922,7 @@
   {
    "id": "pampers-supersec-m-90",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pampers",
    "linha": "Supersec",
    "tamanho": "M",
@@ -902,6 +945,7 @@
   {
    "id": "pampers-supersec-m-104",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pampers",
    "linha": "Supersec",
    "tamanho": "M",
@@ -918,6 +962,7 @@
   {
    "id": "pampers-supersec-g-34",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pampers",
    "linha": "Supersec",
    "tamanho": "G",
@@ -940,6 +985,7 @@
   {
    "id": "pampers-supersec-g-80",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pampers",
    "linha": "Supersec",
    "tamanho": "G",
@@ -952,6 +998,12 @@
      "por_unidade": null
     },
     {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/1CWQS0qfh",
+     "preco": 87.0,
+     "por_unidade": 1.0875
+    },
+    {
      "loja": "Amazon",
      "link": "https://www.amazon.com.br/dp/B07X4GVF9H?tag=ellenrodrig08-20",
      "preco": null,
@@ -962,6 +1014,7 @@
   {
    "id": "pampers-supersec-g-160",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pampers",
    "linha": "Supersec",
    "tamanho": "G",
@@ -984,6 +1037,7 @@
   {
    "id": "pampers-supersec-xg-32",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pampers",
    "linha": "Supersec",
    "tamanho": "XG",
@@ -994,12 +1048,19 @@
      "link": "https://meli.la/22gT2Fg",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/3B9YCHNvDo",
+     "preco": 35.99,
+     "por_unidade": 1.1247
     }
    ]
   },
   {
    "id": "pampers-supersec-xg-68",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pampers",
    "linha": "Supersec",
    "tamanho": "XG",
@@ -1010,12 +1071,19 @@
      "link": "https://meli.la/2VXEoab",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/907LCH7qVd",
+     "preco": 123.52,
+     "por_unidade": 1.8165
     }
    ]
   },
   {
    "id": "pampers-supersec-xg-140",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pampers",
    "linha": "Supersec",
    "tamanho": "XG",
@@ -1032,6 +1100,7 @@
   {
    "id": "pampers-supersec-xxg-30",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pampers",
    "linha": "Supersec",
    "tamanho": "XXG",
@@ -1054,6 +1123,7 @@
   {
    "id": "pampers-supersec-xxg-64",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pampers",
    "linha": "Supersec",
    "tamanho": "XXG",
@@ -1076,6 +1146,7 @@
   {
    "id": "pampers-supersec-xxg-132",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pampers",
    "linha": "Supersec",
    "tamanho": "XXG",
@@ -1092,6 +1163,7 @@
   {
    "id": "pampers-confort-sec-xxxg-24",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pampers",
    "linha": "Confort Sec",
    "tamanho": "XXXG",
@@ -1114,6 +1186,7 @@
   {
    "id": "pampers-confort-sec-xxxg-44",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pampers",
    "linha": "Confort Sec",
    "tamanho": "XXXG",
@@ -1136,6 +1209,7 @@
   {
    "id": "pampers-confort-sec-xxxg-74",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pampers",
    "linha": "Confort Sec",
    "tamanho": "XXXG",
@@ -1146,12 +1220,19 @@
      "link": "https://meli.la/17uzvuk",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/AAJIcrH8OL",
+     "preco": 159.99,
+     "por_unidade": 2.162
     }
    ]
   },
   {
    "id": "pampers-premium-care-xxxg-52",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pampers",
    "linha": "Premium Care",
    "tamanho": "XXXG",
@@ -1174,6 +1255,7 @@
   {
    "id": "pampers-premium-care-xxxg-72",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pampers",
    "linha": "Premium Care",
    "tamanho": "XXXG",
@@ -1184,12 +1266,19 @@
      "link": "https://meli.la/2dFngbr",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/6AnA6XPSXF",
+     "preco": 159.9,
+     "por_unidade": 2.2208
     }
    ]
   },
   {
    "id": "pampers-premium-care-xxxg-104",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pampers",
    "linha": "Premium Care",
    "tamanho": "XXXG",
@@ -1206,6 +1295,7 @@
   {
    "id": "pampers-pants-ajuste-total-xxxg-54",
    "categoria": "Fraldas",
+   "tipo": "Shortinho",
    "marca": "Pampers",
    "linha": "Pants Ajuste Total",
    "tamanho": "XXXG",
@@ -1222,6 +1312,7 @@
   {
    "id": "pampers-pants-ajuste-total-xxxg-66",
    "categoria": "Fraldas",
+   "tipo": "Shortinho",
    "marca": "Pampers",
    "linha": "Pants Ajuste Total",
    "tamanho": "XXXG",
@@ -1232,12 +1323,19 @@
      "link": "https://meli.la/1D5q29M",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/3qPFKFps9D",
+     "preco": 209.25,
+     "por_unidade": 3.1705
     }
    ]
   },
   {
    "id": "pampers-pants-ajuste-total-xxxg-108",
    "categoria": "Fraldas",
+   "tipo": "Shortinho",
    "marca": "Pampers",
    "linha": "Pants Ajuste Total",
    "tamanho": "XXXG",
@@ -1248,18 +1346,13 @@
      "link": "https://meli.la/27dCMjJ",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/20xavrfjDV",
-     "preco": 299.0,
-     "por_unidade": 2.7685
     }
    ]
   },
   {
    "id": "babysec-ultrasec-p-20",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Babysec",
    "linha": "Ultrasec",
    "tamanho": "P",
@@ -1276,6 +1369,7 @@
   {
    "id": "babysec-ultrasec-p-42",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Babysec",
    "linha": "Ultrasec",
    "tamanho": "P",
@@ -1286,18 +1380,13 @@
      "link": "https://meli.la/2cua2aE",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/8VB4focZLf",
-     "preco": 42.0,
-     "por_unidade": 1.0
     }
    ]
   },
   {
    "id": "babysec-ultrasec-p-72",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Babysec",
    "linha": "Ultrasec",
    "tamanho": "P",
@@ -1308,18 +1397,13 @@
      "link": "https://meli.la/2h5jBqW",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/1W1KKxLIVx",
-     "preco": 79.94,
-     "por_unidade": 1.1103
     }
    ]
   },
   {
    "id": "babysec-ultrasec-m-18",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Babysec",
    "linha": "Ultrasec",
    "tamanho": "M",
@@ -1342,6 +1426,7 @@
   {
    "id": "babysec-ultrasec-m-38",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Babysec",
    "linha": "Ultrasec",
    "tamanho": "M",
@@ -1352,12 +1437,19 @@
      "link": "https://meli.la/1iXP3BA",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/60TjuFGTj4",
+     "preco": 30.99,
+     "por_unidade": 0.8155
     }
    ]
   },
   {
    "id": "babysec-ultrasec-m-92",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Babysec",
    "linha": "Ultrasec",
    "tamanho": "M",
@@ -1368,12 +1460,19 @@
      "link": "https://meli.la/1a6iLG3",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/4qHmW6cWC2",
+     "preco": 87.99,
+     "por_unidade": 0.9564
     }
    ]
   },
   {
    "id": "babysec-ultrasec-g-32",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Babysec",
    "linha": "Ultrasec",
    "tamanho": "G",
@@ -1390,6 +1489,7 @@
   {
    "id": "babysec-ultrasec-g-60",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Babysec",
    "linha": "Ultrasec",
    "tamanho": "G",
@@ -1400,12 +1500,19 @@
      "link": "https://meli.la/2PnqsqP",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/9KkBsNdOlT",
+     "preco": 65.9,
+     "por_unidade": 1.0983
     }
    ]
   },
   {
    "id": "babysec-ultrasec-xg-12",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Babysec",
    "linha": "Ultrasec",
    "tamanho": "XG",
@@ -1422,6 +1529,7 @@
   {
    "id": "babysec-ultrasec-xg-30",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Babysec",
    "linha": "Ultrasec",
    "tamanho": "XG",
@@ -1432,12 +1540,19 @@
      "link": "https://meli.la/1eti7Wf",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/5VXTJL9B71",
+     "preco": 34.9,
+     "por_unidade": 1.1633
     }
    ]
   },
   {
    "id": "babysec-ultrasec-xg-56",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Babysec",
    "linha": "Ultrasec",
    "tamanho": "XG",
@@ -1448,12 +1563,19 @@
      "link": "https://meli.la/1WWkq1X",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/6AnA6ZSdf4",
+     "preco": 64.9,
+     "por_unidade": 1.1589
     }
    ]
   },
   {
    "id": "babysec-ultrasec-xxg-12",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Babysec",
    "linha": "Ultrasec",
    "tamanho": "XXG",
@@ -1464,18 +1586,13 @@
      "link": "https://meli.la/1ahpeRi",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/AAJIetNQwn",
-     "preco": 29.25,
-     "por_unidade": 2.4375
     }
    ]
   },
   {
    "id": "babysec-ultrasec-xxg-28",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Babysec",
    "linha": "Ultrasec",
    "tamanho": "XXG",
@@ -1486,18 +1603,13 @@
      "link": "https://meli.la/2oyCdt7",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/80Eo4unLlu",
-     "preco": 47.22,
-     "por_unidade": 1.6864
     }
    ]
   },
   {
    "id": "babysec-ultrasec-xxg-48",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Babysec",
    "linha": "Ultrasec",
    "tamanho": "XXG",
@@ -1520,6 +1632,7 @@
   {
    "id": "huggies-máxima-proteção-p-28",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Huggies",
    "linha": "Máxima Proteção",
    "tamanho": "P",
@@ -1530,18 +1643,13 @@
      "link": "https://meli.la/2ykEaP7",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/9fN23zFilc",
-     "preco": 45.9,
-     "por_unidade": 1.6393
     }
    ]
   },
   {
    "id": "huggies-máxima-proteção-p-48",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Huggies",
    "linha": "Máxima Proteção",
    "tamanho": "P",
@@ -1558,6 +1666,7 @@
   {
    "id": "huggies-máxima-proteção-m-24",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Huggies",
    "linha": "Máxima Proteção",
    "tamanho": "M",
@@ -1568,18 +1677,13 @@
      "link": "https://meli.la/16tqhkk",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/6L6a5rkUWA",
-     "preco": 49.99,
-     "por_unidade": 2.0829
     }
    ]
   },
   {
    "id": "huggies-máxima-proteção-m-72",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Huggies",
    "linha": "Máxima Proteção",
    "tamanho": "M",
@@ -1596,6 +1700,7 @@
   {
    "id": "huggies-máxima-proteção-m-172",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Huggies",
    "linha": "Máxima Proteção",
    "tamanho": "M",
@@ -1618,6 +1723,7 @@
   {
    "id": "huggies-máxima-proteção-g-20",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Huggies",
    "linha": "Máxima Proteção",
    "tamanho": "G",
@@ -1640,6 +1746,7 @@
   {
    "id": "huggies-máxima-proteção-g-66",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Huggies",
    "linha": "Máxima Proteção",
    "tamanho": "G",
@@ -1650,12 +1757,19 @@
      "link": "https://meli.la/1JTu5M2",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/9zzsfdQqB8",
+     "preco": 124.99,
+     "por_unidade": 1.8938
     }
    ]
   },
   {
    "id": "huggies-máxima-proteção-g-136",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Huggies",
    "linha": "Máxima Proteção",
    "tamanho": "G",
@@ -1672,6 +1786,7 @@
   {
    "id": "huggies-máxima-proteção-xg-16",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Huggies",
    "linha": "Máxima Proteção",
    "tamanho": "XG",
@@ -1688,6 +1803,7 @@
   {
    "id": "huggies-máxima-proteção-xg-58",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Huggies",
    "linha": "Máxima Proteção",
    "tamanho": "XG",
@@ -1710,6 +1826,7 @@
   {
    "id": "huggies-máxima-proteção-xg-112",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Huggies",
    "linha": "Máxima Proteção",
    "tamanho": "XG",
@@ -1720,18 +1837,13 @@
      "link": "https://meli.la/11FUc99",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/7VIXU1oRel",
-     "preco": 329.9,
-     "por_unidade": 2.9455
     }
    ]
   },
   {
    "id": "huggies-máxima-proteção-xxg-16",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Huggies",
    "linha": "Máxima Proteção",
    "tamanho": "XXG",
@@ -1742,18 +1854,13 @@
      "link": "https://meli.la/2gr5A7f",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/4B25VuIFhy",
-     "preco": 23.9,
-     "por_unidade": 1.4937
     }
    ]
   },
   {
    "id": "huggies-máxima-proteção-xxg-58",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Huggies",
    "linha": "Máxima Proteção",
    "tamanho": "XXG",
@@ -1764,18 +1871,13 @@
      "link": "https://meli.la/1aKZkAW",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/30q87ljAob",
-     "preco": 109.99,
-     "por_unidade": 1.8964
     }
    ]
   },
   {
    "id": "huggies-máxima-proteção-xxg-112",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Huggies",
    "linha": "Máxima Proteção",
    "tamanho": "XXG",
@@ -1798,6 +1900,7 @@
   {
    "id": "huggies-máxima-proteção-xxxg-42",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Huggies",
    "linha": "Máxima Proteção",
    "tamanho": "XXXG",
@@ -1814,6 +1917,7 @@
   {
    "id": "huggies-máxima-proteção-xxxg-70",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Huggies",
    "linha": "Máxima Proteção",
    "tamanho": "XXXG",
@@ -1836,6 +1940,7 @@
   {
    "id": "huggies-máxima-proteção-xxxg-128",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Huggies",
    "linha": "Máxima Proteção",
    "tamanho": "XXXG",
@@ -1852,6 +1957,7 @@
   {
    "id": "huggies-natural-care-rn-18",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Huggies",
    "linha": "Natural Care",
    "tamanho": "RN",
@@ -1874,6 +1980,7 @@
   {
    "id": "huggies-natural-care-rn-34",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Huggies",
    "linha": "Natural Care",
    "tamanho": "RN",
@@ -1890,6 +1997,7 @@
   {
    "id": "huggies-natural-care-p-36",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Huggies",
    "linha": "Natural Care",
    "tamanho": "P",
@@ -1906,6 +2014,7 @@
   {
    "id": "huggies-natural-care-m-78",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Huggies",
    "linha": "Natural Care",
    "tamanho": "M",
@@ -1928,6 +2037,7 @@
   {
    "id": "huggies-natural-care-g-66",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Huggies",
    "linha": "Natural Care",
    "tamanho": "G",
@@ -1944,6 +2054,7 @@
   {
    "id": "huggies-natural-care-xxxg-50",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Huggies",
    "linha": "Natural Care",
    "tamanho": "XXXG",
@@ -1960,6 +2071,7 @@
   {
    "id": "huggies-tripla-proteção-p-32",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Huggies",
    "linha": "Tripla Proteção",
    "tamanho": "P",
@@ -1970,18 +2082,13 @@
      "link": "https://meli.la/2kMrbBo",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/4qHmJA6WMH",
-     "preco": 292.9,
-     "por_unidade": 9.1531
     }
    ]
   },
   {
    "id": "huggies-tripla-proteção-p-46",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Huggies",
    "linha": "Tripla Proteção",
    "tamanho": "P",
@@ -2004,6 +2111,7 @@
   {
    "id": "huggies-tripla-proteção-m-28",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Huggies",
    "linha": "Tripla Proteção",
    "tamanho": "M",
@@ -2020,6 +2128,7 @@
   {
    "id": "huggies-tripla-proteção-m-42",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Huggies",
    "linha": "Tripla Proteção",
    "tamanho": "M",
@@ -2036,6 +2145,7 @@
   {
    "id": "huggies-tripla-proteção-g-14",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Huggies",
    "linha": "Tripla Proteção",
    "tamanho": "G",
@@ -2052,6 +2162,7 @@
   {
    "id": "huggies-tripla-proteção-g-30",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Huggies",
    "linha": "Tripla Proteção",
    "tamanho": "G",
@@ -2062,18 +2173,13 @@
      "link": "https://meli.la/1g16T6K",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/7pvNsglxsk",
-     "preco": 43.37,
-     "por_unidade": 1.4457
     }
    ]
   },
   {
    "id": "huggies-tripla-proteção-g-78",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Huggies",
    "linha": "Tripla Proteção",
    "tamanho": "G",
@@ -2084,12 +2190,19 @@
      "link": "https://meli.la/29yP9WZ",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/1gKkkMDhRK",
+     "preco": 94.99,
+     "por_unidade": 1.2178
     }
    ]
   },
   {
    "id": "huggies-tripla-proteção-xg-12",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Huggies",
    "linha": "Tripla Proteção",
    "tamanho": "XG",
@@ -2106,6 +2219,7 @@
   {
    "id": "huggies-tripla-proteção-xg-28",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Huggies",
    "linha": "Tripla Proteção",
    "tamanho": "XG",
@@ -2122,6 +2236,7 @@
   {
    "id": "huggies-tripla-proteção-xg-32",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Huggies",
    "linha": "Tripla Proteção",
    "tamanho": "XG",
@@ -2132,18 +2247,13 @@
      "link": "https://meli.la/2zifJAE",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/1qeAjfdbUT",
-     "preco": 36.99,
-     "por_unidade": 1.1559
     }
    ]
   },
   {
    "id": "huggies-tripla-proteção-xxg-12",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Huggies",
    "linha": "Tripla Proteção",
    "tamanho": "XXG",
@@ -2160,6 +2270,7 @@
   {
    "id": "huggies-tripla-proteção-xxg-26",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Huggies",
    "linha": "Tripla Proteção",
    "tamanho": "XXG",
@@ -2170,12 +2281,19 @@
      "link": "https://meli.la/2xCYVZX",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/AAJIrzYH9M",
+     "preco": 43.99,
+     "por_unidade": 1.6919
     }
    ]
   },
   {
    "id": "mamypoko-dia-&-noite-p-46",
    "categoria": "Fraldas",
+   "tipo": "Shortinho",
    "marca": "MamyPoko",
    "linha": "Dia & Noite",
    "tamanho": "P",
@@ -2192,6 +2310,7 @@
   {
    "id": "mamypoko-dia-&-noite-m-26",
    "categoria": "Fraldas",
+   "tipo": "Shortinho",
    "marca": "MamyPoko",
    "linha": "Dia & Noite",
    "tamanho": "M",
@@ -2202,18 +2321,13 @@
      "link": "https://meli.la/2FZULJR",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/8VB4fvVp6i",
-     "preco": 71.4,
-     "por_unidade": 2.7462
     }
    ]
   },
   {
    "id": "mamypoko-dia-&-noite-m-34",
    "categoria": "Fraldas",
+   "tipo": "Shortinho",
    "marca": "MamyPoko",
    "linha": "Dia & Noite",
    "tamanho": "M",
@@ -2230,6 +2344,7 @@
   {
    "id": "mamypoko-dia-&-noite-m-68",
    "categoria": "Fraldas",
+   "tipo": "Shortinho",
    "marca": "MamyPoko",
    "linha": "Dia & Noite",
    "tamanho": "M",
@@ -2252,6 +2367,7 @@
   {
    "id": "mamypoko-dia-&-noite-g-30",
    "categoria": "Fraldas",
+   "tipo": "Shortinho",
    "marca": "MamyPoko",
    "linha": "Dia & Noite",
    "tamanho": "G",
@@ -2262,12 +2378,19 @@
      "link": "https://meli.la/2PUroaC",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/1153x9kllE",
+     "preco": 59.99,
+     "por_unidade": 1.9997
     }
    ]
   },
   {
    "id": "mamypoko-dia-&-noite-g-60",
    "categoria": "Fraldas",
+   "tipo": "Shortinho",
    "marca": "MamyPoko",
    "linha": "Dia & Noite",
    "tamanho": "G",
@@ -2284,6 +2407,7 @@
   {
    "id": "mamypoko-dia-&-noite-xg-26",
    "categoria": "Fraldas",
+   "tipo": "Shortinho",
    "marca": "MamyPoko",
    "linha": "Dia & Noite",
    "tamanho": "XG",
@@ -2294,12 +2418,19 @@
      "link": "https://meli.la/2zafoNq",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/1LhuLm16Cw",
+     "preco": 69.9,
+     "por_unidade": 2.6885
     }
    ]
   },
   {
    "id": "mamypoko-dia-&-noite-xg-42",
    "categoria": "Fraldas",
+   "tipo": "Shortinho",
    "marca": "MamyPoko",
    "linha": "Dia & Noite",
    "tamanho": "XG",
@@ -2316,6 +2447,7 @@
   {
    "id": "mamypoko-dia-&-noite-xxg-22",
    "categoria": "Fraldas",
+   "tipo": "Shortinho",
    "marca": "MamyPoko",
    "linha": "Dia & Noite",
    "tamanho": "XXG",
@@ -2326,18 +2458,13 @@
      "link": "https://meli.la/1EWKuPs",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/1Lhu8ladPj",
-     "preco": 62.9,
-     "por_unidade": 2.8591
     }
    ]
   },
   {
    "id": "mamypoko-dia-&-noite-xxg-44",
    "categoria": "Fraldas",
+   "tipo": "Shortinho",
    "marca": "MamyPoko",
    "linha": "Dia & Noite",
    "tamanho": "XXG",
@@ -2354,6 +2481,7 @@
   {
    "id": "pampers-premium-care-rn-20",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pampers",
    "linha": "Premium Care",
    "tamanho": "RN",
@@ -2364,12 +2492,19 @@
      "link": "https://meli.la/11SRxPW",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/LpN9wQpsu",
+     "preco": 44.0,
+     "por_unidade": 2.2
     }
    ]
   },
   {
    "id": "pampers-premium-care-rn-36",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pampers",
    "linha": "Premium Care",
    "tamanho": "RN",
@@ -2380,18 +2515,13 @@
      "link": "https://meli.la/1tHEJNL",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/1Lhu8lwhaJ",
-     "preco": 59.99,
-     "por_unidade": 1.6664
     }
    ]
   },
   {
    "id": "pom-pom-protek-rn-18",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pom Pom",
    "linha": "Protek",
    "tamanho": "RN",
@@ -2408,6 +2538,7 @@
   {
    "id": "pom-pom-protek-p-54",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pom Pom",
    "linha": "Protek",
    "tamanho": "P",
@@ -2424,6 +2555,7 @@
   {
    "id": "pom-pom-protek-m-28",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pom Pom",
    "linha": "Protek",
    "tamanho": "M",
@@ -2434,18 +2566,13 @@
      "link": "https://meli.la/26FNGx8",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/2VtrWv9rMH",
-     "preco": 31.99,
-     "por_unidade": 1.1425
     }
    ]
   },
   {
    "id": "pom-pom-protek-m-80",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pom Pom",
    "linha": "Protek",
    "tamanho": "M",
@@ -2456,12 +2583,19 @@
      "link": "https://meli.la/2xsYMh7",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/1W1KY5dzft",
+     "preco": 76.89,
+     "por_unidade": 0.9611
     }
    ]
   },
   {
    "id": "pom-pom-protek-m-86",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pom Pom",
    "linha": "Protek",
    "tamanho": "M",
@@ -2478,6 +2612,7 @@
   {
    "id": "pom-pom-protek-g-24",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pom Pom",
    "linha": "Protek",
    "tamanho": "G",
@@ -2500,6 +2635,7 @@
   {
    "id": "pom-pom-protek-g-68",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pom Pom",
    "linha": "Protek",
    "tamanho": "G",
@@ -2510,18 +2646,13 @@
      "link": "https://meli.la/12JdwiL",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/9KkBfUIYxr",
-     "preco": 69.99,
-     "por_unidade": 1.0293
     }
    ]
   },
   {
    "id": "pom-pom-protek-xg-20",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pom Pom",
    "linha": "Protek",
    "tamanho": "XG",
@@ -2532,18 +2663,13 @@
      "link": "https://meli.la/2PFsbJc",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/1gKkXOzI8N",
-     "preco": 32.9,
-     "por_unidade": 1.645
     }
    ]
   },
   {
    "id": "pom-pom-protek-xg-38",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pom Pom",
    "linha": "Protek",
    "tamanho": "XG",
@@ -2566,6 +2692,7 @@
   {
    "id": "pom-pom-protek-xg-60",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pom Pom",
    "linha": "Protek",
    "tamanho": "XG",
@@ -2576,12 +2703,19 @@
      "link": "https://meli.la/22Q98tv",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/3VmOvmRZlQ",
+     "preco": 68.99,
+     "por_unidade": 1.1498
     }
    ]
   },
   {
    "id": "pom-pom-protek-xxg-18",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pom Pom",
    "linha": "Protek",
    "tamanho": "XXG",
@@ -2592,18 +2726,13 @@
      "link": "https://meli.la/1GGnd5E",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/7VIXU8Gorl",
-     "preco": 25.99,
-     "por_unidade": 1.4439
     }
    ]
   },
   {
    "id": "pom-pom-protek-xxg-30",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pom Pom",
    "linha": "Protek",
    "tamanho": "XXG",
@@ -2614,18 +2743,13 @@
      "link": "https://meli.la/2CSZXxR",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/9pgSGQPXHE",
-     "preco": 59.99,
-     "por_unidade": 1.9997
     }
    ]
   },
   {
    "id": "pom-pom-protek-xxg-50",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Pom Pom",
    "linha": "Protek",
    "tamanho": "XXG",
@@ -2642,6 +2766,7 @@
   {
    "id": "turma-da-mônica-baby-rn-18",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Turma da Mônica",
    "linha": "Baby",
    "tamanho": "RN",
@@ -2664,6 +2789,7 @@
   {
    "id": "turma-da-mônica-baby-rn-36",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Turma da Mônica",
    "linha": "Baby",
    "tamanho": "RN",
@@ -2686,6 +2812,7 @@
   {
    "id": "turma-da-mônica-baby-p-30",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Turma da Mônica",
    "linha": "Baby",
    "tamanho": "P",
@@ -2696,12 +2823,19 @@
      "link": "https://meli.la/2nSf5wD",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/2gDHwGPX44",
+     "preco": 29.9,
+     "por_unidade": 0.9967
     }
    ]
   },
   {
    "id": "turma-da-mônica-baby-p-44",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Turma da Mônica",
    "linha": "Baby",
    "tamanho": "P",
@@ -2724,6 +2858,7 @@
   {
    "id": "turma-da-mônica-baby-p-62",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Turma da Mônica",
    "linha": "Baby",
    "tamanho": "P",
@@ -2737,7 +2872,7 @@
     },
     {
      "loja": "Shopee",
-     "link": "https://s.shopee.com.br/3B9YKC1i5F",
+     "link": "https://s.shopee.com.br/2gDHjH3c6A",
      "preco": 51.99,
      "por_unidade": 0.8385
     }
@@ -2746,6 +2881,7 @@
   {
    "id": "turma-da-mônica-baby-m-40",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Turma da Mônica",
    "linha": "Baby",
    "tamanho": "M",
@@ -2768,6 +2904,7 @@
   {
    "id": "turma-da-mônica-baby-m-50",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Turma da Mônica",
    "linha": "Baby",
    "tamanho": "M",
@@ -2778,12 +2915,19 @@
      "link": "https://meli.la/1M4WHxR",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/8AYEUODKjK",
+     "preco": 42.29,
+     "por_unidade": 0.8458
     }
    ]
   },
   {
    "id": "turma-da-mônica-baby-m-90",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Turma da Mônica",
    "linha": "Baby",
    "tamanho": "M",
@@ -2794,18 +2938,13 @@
      "link": "https://meli.la/2HGeShF",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/2qWhvagZnH",
-     "preco": 52.68,
-     "por_unidade": 0.5853
     }
    ]
   },
   {
    "id": "turma-da-mônica-baby-g-16",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Turma da Mônica",
    "linha": "Baby",
    "tamanho": "G",
@@ -2822,6 +2961,7 @@
   {
    "id": "turma-da-mônica-baby-g-32",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Turma da Mônica",
    "linha": "Baby",
    "tamanho": "G",
@@ -2832,18 +2972,13 @@
      "link": "https://meli.la/1EMsgW8",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/5qAJV6mcKH",
-     "preco": 34.9,
-     "por_unidade": 1.0906
     }
    ]
   },
   {
    "id": "turma-da-mônica-baby-g-80",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Turma da Mônica",
    "linha": "Baby",
    "tamanho": "G",
@@ -2866,6 +3001,7 @@
   {
    "id": "turma-da-mônica-baby-xg-12",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Turma da Mônica",
    "linha": "Baby",
    "tamanho": "XG",
@@ -2876,18 +3012,13 @@
      "link": "https://meli.la/2TMwKZq",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/5AuchtJbtH",
-     "preco": 21.99,
-     "por_unidade": 1.8325
     }
    ]
   },
   {
    "id": "turma-da-mônica-baby-xg-26",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Turma da Mônica",
    "linha": "Baby",
    "tamanho": "XG",
@@ -2898,18 +3029,13 @@
      "link": "https://meli.la/116JvT7",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/7Afh5ZU4kW",
-     "preco": 34.9,
-     "por_unidade": 1.3423
     }
    ]
   },
   {
    "id": "turma-da-mônica-baby-xg-68",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Turma da Mônica",
    "linha": "Baby",
    "tamanho": "XG",
@@ -2932,6 +3058,7 @@
   {
    "id": "turma-da-mônica-baby-xxg-16",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Turma da Mônica",
    "linha": "Baby",
    "tamanho": "XXG",
@@ -2954,6 +3081,7 @@
   {
    "id": "turma-da-mônica-baby-xxg-36",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Turma da Mônica",
    "linha": "Baby",
    "tamanho": "XXG",
@@ -2964,12 +3092,19 @@
      "link": "https://meli.la/1939p2u",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/8fUV5KSHU2",
+     "preco": 47.9,
+     "por_unidade": 1.3306
     }
    ]
   },
   {
    "id": "turma-da-mônica-baby-xxg-50",
    "categoria": "Fraldas",
+   "tipo": "Fita",
    "marca": "Turma da Mônica",
    "linha": "Baby",
    "tamanho": "XXG",
@@ -2980,12 +3115,966 @@
      "link": "https://meli.la/25xuQJk",
      "preco": null,
      "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-premium-care-rn+-20",
+   "categoria": "Fraldas",
+   "tipo": "Fita",
+   "marca": "Pampers",
+   "linha": "Premium Care",
+   "tamanho": "RN+",
+   "quantidade": 20,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/2cRxzab",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "huggies-little-swimmers-p/m-11",
+   "categoria": "Fraldas",
+   "tipo": "Praia",
+   "marca": "Huggies",
+   "linha": "Little Swimmers",
+   "tamanho": "P/M",
+   "quantidade": 11,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/1gRRakp",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "huggies-little-swimmers-m/g-10",
+   "categoria": "Fraldas",
+   "tipo": "Praia",
+   "marca": "Huggies",
+   "linha": "Little Swimmers",
+   "tamanho": "M/G",
+   "quantidade": 10,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/2LQLXXj",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "huggies-little-swimmers-g/xg-10",
+   "categoria": "Fraldas",
+   "tipo": "Praia",
+   "marca": "Huggies",
+   "linha": "Little Swimmers",
+   "tamanho": "G/XG",
+   "quantidade": 10,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/2AhoHMg",
+     "preco": null,
+     "por_unidade": null
     },
     {
      "loja": "Shopee",
-     "link": "https://s.shopee.com.br/W8n9KkFfm",
+     "link": "https://s.shopee.com.br/3g5p893OfT",
+     "preco": 47.9,
+     "por_unidade": 4.79
+    }
+   ]
+  },
+  {
+   "id": "pampers-splashers-m-20",
+   "categoria": "Fraldas",
+   "tipo": "Praia",
+   "marca": "Pampers",
+   "linha": "Splashers",
+   "tamanho": "M",
+   "quantidade": 20,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/1w2Mn3k",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-splashers-g-11",
+   "categoria": "Fraldas",
+   "tipo": "Praia",
+   "marca": "Pampers",
+   "linha": "Splashers",
+   "tamanho": "G",
+   "quantidade": 11,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/1mMqVbz",
+     "preco": null,
+     "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/4LLVvNa3VD",
+     "preco": 44.99,
+     "por_unidade": 4.09
+    }
+   ]
+  },
+  {
+   "id": "pampers-splashers-g-17",
+   "categoria": "Fraldas",
+   "tipo": "Praia",
+   "marca": "Pampers",
+   "linha": "Splashers",
+   "tamanho": "G",
+   "quantidade": 17,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/2dpdwAd",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-splashers-xg-10",
+   "categoria": "Fraldas",
+   "tipo": "Praia",
+   "marca": "Pampers",
+   "linha": "Splashers",
+   "tamanho": "XG",
+   "quantidade": 10,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/1aWiMxg",
+     "preco": null,
+     "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/1CWlQ3c9X",
+     "preco": 69.76,
+     "por_unidade": 6.976
+    }
+   ]
+  },
+  {
+   "id": "babysec-shortinho-m-26",
+   "categoria": "Fraldas",
+   "tipo": "Shortinho",
+   "marca": "Babysec",
+   "linha": "Shortinho",
+   "tamanho": "M",
+   "quantidade": 26,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/2RyAsuU",
+     "preco": null,
+     "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/BVwxjKeBN",
+     "preco": 49.99,
+     "por_unidade": 1.9227
+    }
+   ]
+  },
+  {
+   "id": "babysec-shortinho-m-60",
+   "categoria": "Fraldas",
+   "tipo": "Shortinho",
+   "marca": "Babysec",
+   "linha": "Shortinho",
+   "tamanho": "M",
+   "quantidade": 60,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/1x9xPVf",
+     "preco": null,
+     "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/6L6aJ4JAZO",
      "preco": 69.99,
-     "por_unidade": 1.3998
+     "por_unidade": 1.1665
+    }
+   ]
+  },
+  {
+   "id": "babysec-shortinho-g-14",
+   "categoria": "Fraldas",
+   "tipo": "Shortinho",
+   "marca": "Babysec",
+   "linha": "Shortinho",
+   "tamanho": "G",
+   "quantidade": 14,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/2mt5QB9",
+     "preco": null,
+     "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/gSDYes0hN",
+     "preco": 30.99,
+     "por_unidade": 2.2136
+    }
+   ]
+  },
+  {
+   "id": "babysec-shortinho-g-24",
+   "categoria": "Fraldas",
+   "tipo": "Shortinho",
+   "marca": "Babysec",
+   "linha": "Shortinho",
+   "tamanho": "G",
+   "quantidade": 24,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/1KbfqXR",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "babysec-shortinho-xg-22",
+   "categoria": "Fraldas",
+   "tipo": "Shortinho",
+   "marca": "Babysec",
+   "linha": "Shortinho",
+   "tamanho": "XG",
+   "quantidade": 22,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/2EQBeRn",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "babysec-shortinho-xxg-20",
+   "categoria": "Fraldas",
+   "tipo": "Shortinho",
+   "marca": "Babysec",
+   "linha": "Shortinho",
+   "tamanho": "XXG",
+   "quantidade": 20,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/295rHTe",
+     "preco": null,
+     "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/5fqtVqqVST",
+     "preco": 41.9,
+     "por_unidade": 2.095
+    }
+   ]
+  },
+  {
+   "id": "babysec-shortinho-xxg-42",
+   "categoria": "Fraldas",
+   "tipo": "Shortinho",
+   "marca": "Babysec",
+   "linha": "Shortinho",
+   "tamanho": "XXG",
+   "quantidade": 42,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/17iEuh6",
+     "preco": null,
+     "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/2BH1LQL15k",
+     "preco": 69.0,
+     "por_unidade": 1.6429
+    }
+   ]
+  },
+  {
+   "id": "babysec-shortinho-xxxg-16",
+   "categoria": "Fraldas",
+   "tipo": "Shortinho",
+   "marca": "Babysec",
+   "linha": "Shortinho",
+   "tamanho": "XXXG",
+   "quantidade": 16,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/1vmAP2n",
+     "preco": null,
+     "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/6L6aJ5RZ6i",
+     "preco": 46.9,
+     "por_unidade": 2.9312
+    }
+   ]
+  },
+  {
+   "id": "babysec-shortinho-xxxg-32",
+   "categoria": "Fraldas",
+   "tipo": "Shortinho",
+   "marca": "Babysec",
+   "linha": "Shortinho",
+   "tamanho": "XXXG",
+   "quantidade": 32,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/1CUWcA1",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "huggies-natural-care-pants-g-24",
+   "categoria": "Fraldas",
+   "tipo": "Shortinho",
+   "marca": "Huggies",
+   "linha": "Natural Care Pants",
+   "tamanho": "G",
+   "quantidade": 24,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/1qNEMu3",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "huggies-natural-care-pants-xg-22",
+   "categoria": "Fraldas",
+   "tipo": "Shortinho",
+   "marca": "Huggies",
+   "linha": "Natural Care Pants",
+   "tamanho": "XG",
+   "quantidade": 22,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/2Fuqdr2",
+     "preco": null,
+     "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/6L6aJ5ikeL",
+     "preco": 97.08,
+     "por_unidade": 4.4127
+    }
+   ]
+  },
+  {
+   "id": "huggies-natural-care-pants-xg-56",
+   "categoria": "Fraldas",
+   "tipo": "Shortinho",
+   "marca": "Huggies",
+   "linha": "Natural Care Pants",
+   "tamanho": "XG",
+   "quantidade": 56,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/1iYPRv4",
+     "preco": null,
+     "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/6VQ0VP081M",
+     "preco": 104.99,
+     "por_unidade": 1.8748
+    }
+   ]
+  },
+  {
+   "id": "huggies-natural-care-pants-xxg-20",
+   "categoria": "Fraldas",
+   "tipo": "Shortinho",
+   "marca": "Huggies",
+   "linha": "Natural Care Pants",
+   "tamanho": "XXG",
+   "quantidade": 20,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/32c9XxS",
+     "preco": null,
+     "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/907LU08HKa",
+     "preco": 99.16,
+     "por_unidade": 4.958
+    }
+   ]
+  },
+  {
+   "id": "huggies-natural-care-pants-xxg-52",
+   "categoria": "Fraldas",
+   "tipo": "Shortinho",
+   "marca": "Huggies",
+   "linha": "Natural Care Pants",
+   "tamanho": "XXG",
+   "quantidade": 52,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/1AQ7MUQ",
+     "preco": null,
+     "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/6VQ0VPUrFM",
+     "preco": 99.99,
+     "por_unidade": 1.9229
+    }
+   ]
+  },
+  {
+   "id": "huggies-pants-roupinha-m-36",
+   "categoria": "Fraldas",
+   "tipo": "Shortinho",
+   "marca": "Huggies",
+   "linha": "Pants Roupinha",
+   "tamanho": "M",
+   "quantidade": 36,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/2u7f9Je",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "huggies-pants-roupinha-m-72",
+   "categoria": "Fraldas",
+   "tipo": "Shortinho",
+   "marca": "Huggies",
+   "linha": "Pants Roupinha",
+   "tamanho": "M",
+   "quantidade": 72,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/28LoyBx",
+     "preco": null,
+     "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/7AfhIdwm3k",
+     "preco": 89.9,
+     "por_unidade": 1.2486
+    }
+   ]
+  },
+  {
+   "id": "huggies-pants-roupinha-m-80",
+   "categoria": "Fraldas",
+   "tipo": "Shortinho",
+   "marca": "Huggies",
+   "linha": "Pants Roupinha",
+   "tamanho": "M",
+   "quantidade": 80,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/1UqyXQd",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "huggies-pants-roupinha-g-28",
+   "categoria": "Fraldas",
+   "tipo": "Shortinho",
+   "marca": "Huggies",
+   "linha": "Pants Roupinha",
+   "tamanho": "G",
+   "quantidade": 28,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/32fN7aM",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "huggies-pants-roupinha-g-60",
+   "categoria": "Fraldas",
+   "tipo": "Shortinho",
+   "marca": "Huggies",
+   "linha": "Pants Roupinha",
+   "tamanho": "G",
+   "quantidade": 60,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/2ZPxmhQ",
+     "preco": null,
+     "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/2qWi8gUryN",
+     "preco": 104.99,
+     "por_unidade": 1.7498
+    }
+   ]
+  },
+  {
+   "id": "huggies-pants-roupinha-g-70",
+   "categoria": "Fraldas",
+   "tipo": "Shortinho",
+   "marca": "Huggies",
+   "linha": "Pants Roupinha",
+   "tamanho": "G",
+   "quantidade": 70,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/29WUKrc",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "huggies-pants-roupinha-xg-24",
+   "categoria": "Fraldas",
+   "tipo": "Shortinho",
+   "marca": "Huggies",
+   "linha": "Pants Roupinha",
+   "tamanho": "XG",
+   "quantidade": 24,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/14Mpb2V",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "huggies-pants-roupinha-xg-64",
+   "categoria": "Fraldas",
+   "tipo": "Shortinho",
+   "marca": "Huggies",
+   "linha": "Pants Roupinha",
+   "tamanho": "XG",
+   "quantidade": 64,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/2Qt8AD7",
+     "preco": null,
+     "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/qldl1PIGB",
+     "preco": 123.96,
+     "por_unidade": 1.9369
+    }
+   ]
+  },
+  {
+   "id": "huggies-pants-roupinha-xg-80",
+   "categoria": "Fraldas",
+   "tipo": "Shortinho",
+   "marca": "Huggies",
+   "linha": "Pants Roupinha",
+   "tamanho": "XG",
+   "quantidade": 80,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/2YbYPDo",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "huggies-pants-roupinha-xxg-24",
+   "categoria": "Fraldas",
+   "tipo": "Shortinho",
+   "marca": "Huggies",
+   "linha": "Pants Roupinha",
+   "tamanho": "XXG",
+   "quantidade": 24,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/2MvrsH1",
+     "preco": null,
+     "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/gSDYihSPV",
+     "preco": 68.99,
+     "por_unidade": 2.8746
+    }
+   ]
+  },
+  {
+   "id": "huggies-pants-roupinha-xxg-48",
+   "categoria": "Fraldas",
+   "tipo": "Shortinho",
+   "marca": "Huggies",
+   "linha": "Pants Roupinha",
+   "tamanho": "XXG",
+   "quantidade": 48,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/232RTRK",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "huggies-pants-roupinha-xxg-58",
+   "categoria": "Fraldas",
+   "tipo": "Shortinho",
+   "marca": "Huggies",
+   "linha": "Pants Roupinha",
+   "tamanho": "XXG",
+   "quantidade": 58,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/1Ja8Ttj",
+     "preco": null,
+     "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/3qPFKXn8eN",
+     "preco": 145.99,
+     "por_unidade": 2.5171
+    }
+   ]
+  },
+  {
+   "id": "pampers-premium-care-pants-p-40",
+   "categoria": "Fraldas",
+   "tipo": "Shortinho",
+   "marca": "Pampers",
+   "linha": "Premium Care Pants",
+   "tamanho": "P",
+   "quantidade": 40,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/2upsVJs",
+     "preco": null,
+     "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/8KreLh1wRe",
+     "preco": 78.99,
+     "por_unidade": 1.9747
+    }
+   ]
+  },
+  {
+   "id": "pampers-premium-care-pants-m-78",
+   "categoria": "Fraldas",
+   "tipo": "Shortinho",
+   "marca": "Pampers",
+   "linha": "Premium Care Pants",
+   "tamanho": "M",
+   "quantidade": 78,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/2WLZTcY",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-premium-care-pants-m-124",
+   "categoria": "Fraldas",
+   "tipo": "Shortinho",
+   "marca": "Pampers",
+   "linha": "Premium Care Pants",
+   "tamanho": "M",
+   "quantidade": 124,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/2Gkmu1G",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-premium-care-pants-g-68",
+   "categoria": "Fraldas",
+   "tipo": "Shortinho",
+   "marca": "Pampers",
+   "linha": "Premium Care Pants",
+   "tamanho": "G",
+   "quantidade": 68,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/1kPMYn9",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-premium-care-pants-g-112",
+   "categoria": "Fraldas",
+   "tipo": "Shortinho",
+   "marca": "Pampers",
+   "linha": "Premium Care Pants",
+   "tamanho": "G",
+   "quantidade": 112,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/2x962Ja",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-premium-care-pants-xg-64",
+   "categoria": "Fraldas",
+   "tipo": "Shortinho",
+   "marca": "Pampers",
+   "linha": "Premium Care Pants",
+   "tamanho": "XG",
+   "quantidade": 64,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/2Npdc36",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-premium-care-pants-xg-96",
+   "categoria": "Fraldas",
+   "tipo": "Shortinho",
+   "marca": "Pampers",
+   "linha": "Premium Care Pants",
+   "tamanho": "XG",
+   "quantidade": 96,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/2prVtgC",
+     "preco": null,
+     "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/60TjuXI0Rw",
+     "preco": 191.9,
+     "por_unidade": 1.999
+    }
+   ]
+  },
+  {
+   "id": "pampers-premium-care-pants-xxg-60",
+   "categoria": "Fraldas",
+   "tipo": "Shortinho",
+   "marca": "Pampers",
+   "linha": "Premium Care Pants",
+   "tamanho": "XXG",
+   "quantidade": 60,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/1ay6n7E",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pampers-premium-care-pants-xxg-90",
+   "categoria": "Fraldas",
+   "tipo": "Shortinho",
+   "marca": "Pampers",
+   "linha": "Premium Care Pants",
+   "tamanho": "XXG",
+   "quantidade": 90,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/1b2wwvG",
+     "preco": null,
+     "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/8fUV5RPSAW",
+     "preco": 189.0,
+     "por_unidade": 2.1
+    }
+   ]
+  },
+  {
+   "id": "pampers-premium-care-pants-xxxg-54",
+   "categoria": "Fraldas",
+   "tipo": "Shortinho",
+   "marca": "Pampers",
+   "linha": "Premium Care Pants",
+   "tamanho": "XXXG",
+   "quantidade": 54,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/2nZbGZA",
+     "preco": null,
+     "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/70MH6Nizuy",
+     "preco": 149.99,
+     "por_unidade": 2.7776
+    }
+   ]
+  },
+  {
+   "id": "pampers-premium-care-pants-xxxg-80",
+   "categoria": "Fraldas",
+   "tipo": "Shortinho",
+   "marca": "Pampers",
+   "linha": "Premium Care Pants",
+   "tamanho": "XXXG",
+   "quantidade": 80,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/1taREAn",
+     "preco": null,
+     "por_unidade": null
+    }
+   ]
+  },
+  {
+   "id": "pom-pom-shortinho-xg-12",
+   "categoria": "Fraldas",
+   "tipo": "Shortinho",
+   "marca": "Pom Pom",
+   "linha": "Shortinho",
+   "tamanho": "XG",
+   "quantidade": 12,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/1yQMkTG",
+     "preco": null,
+     "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/40ifWsCMRa",
+     "preco": 26.9,
+     "por_unidade": 2.2417
+    }
+   ]
+  },
+  {
+   "id": "turma-da-mônica-shortinho-g-22",
+   "categoria": "Fraldas",
+   "tipo": "Shortinho",
+   "marca": "Turma da Mônica",
+   "linha": "Shortinho",
+   "tamanho": "G",
+   "quantidade": 22,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/2ejz1p4",
+     "preco": null,
+     "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/8KregqDX1t",
+     "preco": 47.9,
+     "por_unidade": 2.1773
+    }
+   ]
+  },
+  {
+   "id": "turma-da-mônica-shortinho-xg-24",
+   "categoria": "Fraldas",
+   "tipo": "Shortinho",
+   "marca": "Turma da Mônica",
+   "linha": "Shortinho",
+   "tamanho": "XG",
+   "quantidade": 24,
+   "lojas": [
+    {
+     "loja": "Mercado Livre",
+     "link": "https://meli.la/1g5QtPU",
+     "preco": null,
+     "por_unidade": null
     }
    ]
   }
