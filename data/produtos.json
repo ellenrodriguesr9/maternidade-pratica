@@ -1,5 +1,5 @@
 {
- "atualizado_em": "07/12/2026 às 01:37",
+ "atualizado_em": "07/12/2026 às 01:52",
  "produtos": [
   {
    "id": "pampers-confort-sec-p-50",
@@ -17,6 +17,12 @@
      "link": "https://meli.la/1S8idjy",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/6VQ0Dbs6Ea",
+     "preco": 50.99,
+     "por_unidade": 1.0198
     },
     {
      "loja": "Amazon",
@@ -1572,6 +1578,12 @@
      "link": "https://meli.la/17uzvuk",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/AAJIcrH8OL",
+     "preco": 159.99,
+     "por_unidade": 2.162
     }
    ]
   },
@@ -1782,7 +1794,7 @@
    "linha": "Ultrasec",
    "tamanho": "P",
    "quantidade": 42,
-   "imagem": null,
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lm-mt0g913up53a8c",
    "esgotado": false,
    "lojas": [
     {
@@ -1790,6 +1802,12 @@
      "link": "https://meli.la/2cua2aE",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/8VB4focZLf",
+     "preco": 42.0,
+     "por_unidade": 1.0
     }
    ]
   },
@@ -1834,6 +1852,12 @@
      "link": "https://meli.la/1cKRsBv",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/4B25VrOLUQ",
+     "preco": 30.42,
+     "por_unidade": 1.69
     }
    ]
   },
@@ -2219,8 +2243,8 @@
     {
      "loja": "Shopee",
      "link": "https://s.shopee.com.br/8KreTXtzlC",
-     "preco": 219.0,
-     "por_unidade": 1.2733
+     "preco": 199.0,
+     "por_unidade": 1.157
     }
    ]
   },
@@ -2321,6 +2345,12 @@
      "link": "https://meli.la/2ctSq8o",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/W8nYNlwXy",
+     "preco": 49.99,
+     "por_unidade": 3.1244
     }
    ]
   },
@@ -2340,6 +2370,12 @@
      "link": "https://meli.la/1Q6w4g6",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/1qeAjbsLm5",
+     "preco": 109.99,
+     "por_unidade": 1.8964
     },
     {
      "loja": "Pague Menos",
@@ -2415,6 +2451,12 @@
      "link": "https://meli.la/1aKZkAW",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/30q87ljAob",
+     "preco": 109.99,
+     "por_unidade": 1.8964
     },
     {
      "loja": "Pague Menos",
@@ -3356,6 +3398,12 @@
      "link": "https://meli.la/26y78Yq",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/6q2r6BSjLF",
+     "preco": 32.29,
+     "por_unidade": 1.7939
     }
    ]
   },
@@ -3812,6 +3860,12 @@
      "link": "https://meli.la/2wBfV2S",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/6fjQUd5qbX",
+     "preco": 42.5,
+     "por_unidade": 1.0625
     }
    ]
   },
@@ -4106,6 +4160,12 @@
      "link": "https://meli.la/2cRxzab",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/1153xAOIX6",
+     "preco": 29.49,
+     "por_unidade": 1.4745
     }
    ]
   },
@@ -4237,6 +4297,12 @@
      "link": "https://meli.la/1mMqVbz",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/4LLVvNa3VD",
+     "preco": 44.99,
+     "por_unidade": 4.09
     }
    ]
   },
@@ -4475,6 +4541,12 @@
      "link": "https://meli.la/1vmAP2n",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/6L6aJ5RZ6i",
+     "preco": 46.9,
+     "por_unidade": 2.9312
     }
    ]
   },
