@@ -1,5 +1,5 @@
 // Guarda o site no celular para abrir rápido; os preços sempre vêm da internet quando houver conexão.
-const CACHE = "mp-v6";
+const CACHE = "mp-v7";
 const BASE = ["./", "index.html", "manifest.webmanifest", "icones/icone-192.png"];
 
 self.addEventListener("install", e => {
@@ -17,7 +17,7 @@ self.addEventListener("fetch", e => {
   if (e.request.method !== "GET" || url.origin !== location.origin) return;
   e.respondWith(
     fetch(e.request)
-      .then(r => { const copia = r.clone(); caches.open(CACHE).then(c => c.put(e.request, copia)); return r; })
+      .then(r => { if (r.ok) { const copia = r.clone(); caches.open(CACHE).then(c => c.put(e.request, copia)); } return r; })
       .catch(() => caches.match(e.request))
   );
 });

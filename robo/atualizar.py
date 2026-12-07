@@ -332,6 +332,8 @@ def montar():
     if not sheet_id:
         sys.exit("Falta o SHEET_ID.")
     linhas = ler_planilha(sheet_id)
+    if not linhas or not any(k and k.strip().lower().startswith("linha") for k in linhas[0]):
+        sys.exit("A planilha não veio no formato esperado (está pública? as colunas mudaram?). Nada foi alterado no site.")
     token = ml_token()
 
     anterior = {}
@@ -373,7 +375,9 @@ def montar():
             lojas.append({"loja": "Pague Menos", "link": oferta_pm["link"], "preco": oferta_pm["preco"]})
         link_az = campo(l, "Link Amazon")
         if link_az:
-            lojas.append({"loja": "Amazon", "link": link_az, "preco": num(campo(l, "Preço Amazon", "Preco Amazon"))})
+            # As regras da Amazon só permitem mostrar preço vindo da API oficial (atualizado em até 24 h).
+            # Até a API ser liberada, o site mostra "ver preço na loja" e a coluna "Preço Amazon" é ignorada.
+            lojas.append({"loja": "Amazon", "link": link_az, "preco": None})
 
         for lj in lojas:
             lj["por_unidade"] = round(lj["preco"] / qtd, 4) if lj["preco"] else None
@@ -392,6 +396,16 @@ def montar():
             "lojas": lojas,
         })
 
+    descartar_precos_absurdos(produtos)
+
+    # Trava de segurança: se algo deu muito errado (planilha vazia, lojas fora do ar),
+    # não apaga o site; mantém os dados de ontem.
+    antes = len(anterior)
+    com_link = sum(1 for p in produtos if not p["esgotado"])
+    if antes and (len(produtos) < 0.6 * antes or com_link < 0.5 * len(produtos)):
+        sys.exit(f"Resultado suspeito ({len(produtos)} produtos, {com_link} com link; antes eram {antes}). "
+                 "Mantive os dados anteriores.")
+
     os.makedirs(os.path.dirname(SAIDA), exist_ok=True)
     agora = datetime.now(BRT)
     json.dump(
@@ -402,6 +416,31 @@ def montar():
     )
     com_preco = sum(1 for p in produtos for lj in p["lojas"] if lj["preco"])
     print(f"{len(produtos)} produtos gravados, {com_preco} preços encontrados.")
+
+
+def descartar_precos_absurdos(produtos):
+    """Tira ofertas com preço por fralda fora da realidade (kit com vários pacotes, anúncio errado).
+    Compara com a mediana do mesmo tipo e tamanho: abaixo de 45% ou acima de 2x é descartado."""
+    import statistics
+    grupos = {}
+    for p in produtos:
+        for lj in p["lojas"]:
+            if lj["por_unidade"]:
+                grupos.setdefault((p["tipo"], p["tamanho"]), []).append(lj["por_unidade"])
+    for p in produtos:
+        valores = grupos.get((p["tipo"], p["tamanho"]), [])
+        if len(valores) < 5:
+            continue
+        mediana = statistics.median(valores)
+        manter = []
+        for lj in p["lojas"]:
+            u = lj["por_unidade"]
+            if u and (u > 2 * mediana or u < 0.45 * mediana):
+                print(f"Descartado (preço fora da curva): {p['id']} {lj['loja']} R$ {lj['preco']} ({u:.2f}/fralda)")
+                continue
+            manter.append(lj)
+        p["lojas"] = manter
+        p["esgotado"] = not manter
 
 
 GID_CUPONS = 888

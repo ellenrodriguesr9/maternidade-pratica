@@ -129,7 +129,7 @@ footer .wrap{padding-top:22px;padding-bottom:40px;font-size:13px;line-height:1.6
   <div class="wrap">
     <div><b>1</b><h3>Preços atualizados todo dia</h3><p>Bem cedinho, os preços são atualizados direto da Shopee, do Mercado Livre, da Amazon e da Pague Menos.</p></div>
     <div><b>2</b><h3>Você compara por fralda</h3><p>Pacotes têm quantidades diferentes, então mostro o preço de cada fralda.</p></div>
-    <div><b>3</b><h3>Compra direto na loja</h3><p>O botão leva para a loja oficial. Você compra pelo menor preço entre as três lojas.</p></div>
+    <div><b>3</b><h3>Compra direto na loja</h3><p>O botão leva para a loja oficial. Você compra pelo menor preço entre as lojas comparadas.</p></div>
   </div>
 </section>
 
@@ -155,7 +155,10 @@ const lembrar = k => { try { return localStorage.getItem(k); } catch (e) { retur
 const el = (tag, attrs = {}, ...filhos) => {
   const n = document.createElement(tag);
   for (const [k, v] of Object.entries(attrs)) {
-    if (k === "class") n.className = v; else if (k.startsWith("on")) n.addEventListener(k.slice(2), v); else n.setAttribute(k, v);
+    if (k === "class") n.className = v;
+    else if (k.startsWith("on")) n.addEventListener(k.slice(2), v);
+    else if ((k === "href" || k === "src") && !/^(https:\/\/|#|\.?\/|data\/)/.test(String(v))) continue; // só links seguros
+    else n.setAttribute(k, v);
   }
   for (const f of filhos) if (f != null) n.append(f);
   return n;
@@ -257,7 +260,7 @@ function renderCupons() {
       c.vale_para && "vale para " + c.vale_para.toLowerCase(), c.validade && "até " + c.validade].filter(Boolean).join(" · ");
     ul.append(el("li", {}, el("strong", {}, c.loja), el("span", { class: "cupom-cod" }, "••••••"), el("span", { class: "cupom-info" }, info)));
   }
-  ul.append(el("li", {}, el("a", { class: "cupom-copiar", href: "#vip", style: "display:inline-flex;align-items:center;text-decoration:none" }, "Ver os códigos na Área VIP")));
+  ul.append(el("li", {}, el("span", { class: "cupom-info", style: "font-weight:700" }, "Os códigos ficam na Área VIP (em breve).")));
 }
 fetch("data/cupons.json", { cache: "no-cache" })
   .then(r => r.ok ? r.json() : { cupons: [] })
@@ -265,7 +268,7 @@ fetch("data/cupons.json", { cache: "no-cache" })
   .catch(() => {});
 
 fetch("data/produtos.json", { cache: "no-cache" })
-  .then(r => r.json())
+  .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
   .then(d => {
     produtos = (d.produtos || []).filter(p => (p.categoria || "Fraldas") === "Fraldas");
     document.getElementById("atualizado").textContent = d.atualizado_em ? "Preços atualizados em " + d.atualizado_em : "";
