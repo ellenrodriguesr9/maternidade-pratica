@@ -202,30 +202,38 @@ def _sem_acento(t):
     return "".join(c for c in unicodedata.normalize("NFD", t.lower()) if unicodedata.category(c) != "Mn")
 
 
-def shopee_chamar(consulta):
+SHOPEE_FALHOU = False  # True quando a última consulta deu erro da API (não "sem resultado")
+
+
+def shopee_chamar(consulta, tentativas=3):
+    """Chama a API de afiliados da Shopee; tenta de novo quando ela devolve erro de sistema."""
     import hashlib
+    global SHOPEE_FALHOU
 
     app, sec = os.getenv("SHOPEE_APP_ID"), os.getenv("SHOPEE_SECRET")
     if not (app and sec):
         return None
     corpo = json.dumps({"query": consulta}, separators=(",", ":"))
-    ts = str(int(time.time()))
-    assinatura = hashlib.sha256((app + ts + corpo + sec).encode()).hexdigest()
-    h = {
-        "Content-Type": "application/json",
-        "Authorization": f"SHA256 Credential={app}, Timestamp={ts}, Signature={assinatura}",
-    }
-    try:
-        r = requests.post(SHOPEE_URL, data=corpo, headers=h, timeout=30)
-        dados = r.json()
-    except Exception as e:
-        print("Shopee: erro", e)
-        return None
-    if dados.get("errors"):
-        print("Shopee: erro da API", str(dados["errors"])[:300])
-        return None
-    time.sleep(0.6)
-    return dados.get("data")
+    for n in range(tentativas):
+        ts = str(int(time.time()))
+        assinatura = hashlib.sha256((app + ts + corpo + sec).encode()).hexdigest()
+        h = {
+            "Content-Type": "application/json",
+            "Authorization": f"SHA256 Credential={app}, Timestamp={ts}, Signature={assinatura}",
+        }
+        try:
+            r = requests.post(SHOPEE_URL, data=corpo, headers=h, timeout=30)
+            dados = r.json()
+        except Exception as e:
+            dados = {"errors": [str(e)]}
+        if not dados.get("errors"):
+            SHOPEE_FALHOU = False
+            time.sleep(0.6)
+            return dados.get("data")
+        time.sleep(2 * (n + 1))
+    print("Shopee: erro da API depois de", tentativas, "tentativas:", str(dados["errors"])[:200])
+    SHOPEE_FALHOU = True
+    return None
 
 
 def _tokens(nome):
@@ -368,6 +376,10 @@ def montar():
         oferta = shopee_melhor_oferta(campo(l, "Marca") or "Pampers", linha_nome, tamanho, int(qtd))
         if oferta and oferta.get("link"):
             lojas.append({"loja": "Shopee", "link": oferta["link"], "preco": oferta["preco"]})
+        elif SHOPEE_FALHOU and pid in anterior and any(x["loja"] == "Shopee" for x in anterior[pid]["lojas"]):
+            # a API falhou hoje: mantém a oferta de ontem em vez de sumir com ela
+            antigo = next(x for x in anterior[pid]["lojas"] if x["loja"] == "Shopee")
+            lojas.append({"loja": "Shopee", "link": antigo["link"], "preco": antigo.get("preco")})
         elif link_sp:
             lojas.append({"loja": "Shopee", "link": link_sp, "preco": None})
         oferta_pm = pague_menos_melhor_oferta(campo(l, "Marca") or "Pampers", linha_nome, tamanho, int(qtd))
