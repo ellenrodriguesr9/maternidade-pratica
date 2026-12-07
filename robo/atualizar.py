@@ -292,6 +292,39 @@ def shopee_melhor_oferta(marca, linha, tamanho, qtd):
 
 # ---------- montagem ----------
 
+PM_UTM = "utm_source=mais&utm_medium=maisplataforma&utm_campaign=cupombabybrasil"
+
+
+def pague_menos_melhor_oferta(marca, linha, tamanho, qtd):
+    """Procura o pacote na busca pública da Pague Menos e devolve o menor preço com link da lojinha."""
+    import urllib.parse
+    termo = f"fralda {marca} {linha} {tamanho} {qtd}".replace("&", "e")
+    url = ("https://www.paguemenos.com.br/api/catalog_system/pub/products/search?ft="
+           + urllib.parse.quote(termo) + "&_from=0&_to=49")
+    try:
+        r = requests.get(url, timeout=30, headers={"User-Agent": "Mozilla/5.0", "Accept": "application/json"})
+        if r.status_code not in (200, 206):
+            print("Pague Menos", r.status_code, termo)
+            return None
+        dados = r.json()
+    except Exception as e:
+        print("Pague Menos erro", termo, e)
+        return None
+    melhor = None
+    for prod in dados:
+        nome = prod.get("productName", "")
+        if not shopee_combina(nome, marca, linha, tamanho, qtd):
+            continue
+        for item in prod.get("items", []):
+            for vend in item.get("sellers", []):
+                of = vend.get("commertialOffer", {})
+                preco = of.get("Price")
+                if preco and of.get("AvailableQuantity", 0) > 0 and (melhor is None or preco < melhor["preco"]):
+                    melhor = {"preco": round(float(preco), 2),
+                              "link": f"https://www.paguemenos.com.br/{prod.get('linkText')}/p?{PM_UTM}"}
+    return melhor
+
+
 def montar():
     sheet_id = os.getenv("SHEET_ID")
     if not sheet_id:
@@ -333,6 +366,9 @@ def montar():
             lojas.append({"loja": "Shopee", "link": oferta["link"], "preco": oferta["preco"]})
         elif link_sp:
             lojas.append({"loja": "Shopee", "link": link_sp, "preco": None})
+        oferta_pm = pague_menos_melhor_oferta(campo(l, "Marca") or "Pampers", linha_nome, tamanho, int(qtd))
+        if oferta_pm:
+            lojas.append({"loja": "Pague Menos", "link": oferta_pm["link"], "preco": oferta_pm["preco"]})
         link_az = campo(l, "Link Amazon")
         if link_az:
             lojas.append({"loja": "Amazon", "link": link_az, "preco": num(campo(l, "Preço Amazon", "Preco Amazon"))})
