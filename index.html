@@ -34,6 +34,14 @@ h1{font-family:Lora,serif;font-size:clamp(30px,5vw,50px);line-height:1.1;margin:
 .filtros{display:flex;flex-direction:column;gap:12px;padding:22px 0 10px}
 .linha-filtro{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
 .rotulo{font-size:12px;font-weight:800;color:var(--suave);text-transform:uppercase;letter-spacing:.05em;width:84px}
+.cupons{display:none;margin:4px 0 18px;background:#FFF6E8;border:2px dashed #C9955F;border-radius:16px;padding:14px 16px}
+.cupons h2{font-family:Lora,serif;font-size:20px;margin:0 0 10px}
+.cupons ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.cupons li{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:15px}
+.cupom-cod{font-family:monospace;font-size:16px;font-weight:800;background:#fff;border:1px solid #C9955F;border-radius:8px;padding:6px 10px}
+.cupom-copiar{min-height:40px;padding:0 14px;border-radius:10px;border:0;background:var(--escuro);color:var(--fundo);font-weight:800}
+.cupom-info{color:#6E5A4D;font-size:13px;width:100%}
+.tag-cupom{font-size:11px;font-weight:800;text-transform:uppercase;background:#C9955F;color:#fff;border-radius:999px;padding:3px 8px}
 .chip{min-height:44px;padding:0 18px;border-radius:999px;border:2px solid #CDB8A5;background:var(--card);color:var(--escuro);font-size:15px;font-weight:700}
 .chip[aria-pressed=true]{background:var(--escuro);border-color:var(--escuro);color:var(--fundo)}
 .chip:disabled{border-style:dashed;background:transparent;color:#7A6558;cursor:default;font-weight:600}
@@ -107,6 +115,8 @@ footer .wrap{padding-top:22px;padding-bottom:40px;font-size:13px;line-height:1.6
     <div class="linha-filtro" id="f-linha"><span class="rotulo">Linha</span></div>
     <div class="linha-filtro" id="f-tamanho"><span class="rotulo">Tamanho</span></div>
   </section>
+
+  <section class="cupons" id="cupons" aria-label="Cupons das lojas"><h2>Cupons VIP de hoje</h2><ul id="cupons-lista"></ul></section>
 
   <div class="titulo-lista">
     <h2 id="titulo">Fraldas</h2>
@@ -224,7 +234,8 @@ function render() {
           ? el("span", { class: "valor" }, brl(l.preco), el("small", {}, brl(l.por_unidade) + "/fralda"))
           : el("span", { class: "valor" }, el("small", {}, "ver preço na loja"));
         bloco.append(el("a", { class: "oferta" + (top ? " top" : ""), href: l.link, target: "_blank", rel: "sponsored noopener" },
-          el("span", { class: "loja" }, l.loja), top ? el("span", { class: "selo" }, "mais barato") : null, valor, seta()));
+          el("span", { class: "loja" }, l.loja), top ? el("span", { class: "selo" }, "mais barato") : null,
+          temCupom(l.loja) ? el("span", { class: "tag-cupom" }, "cupom VIP") : null, valor, seta()));
       }
       card.append(bloco);
     }
@@ -232,6 +243,26 @@ function render() {
     lista.append(card);
   }
 }
+
+let cupons = [];
+const valeFralda = c => /fralda|tudo|todos|site/i.test(c.vale_para || "tudo");
+function temCupom(loja) { return cupons.some(c => c.loja === loja && valeFralda(c)); }
+function renderCupons() {
+  const caixa = document.getElementById("cupons"), ul = document.getElementById("cupons-lista");
+  ul.innerHTML = "";
+  if (!cupons.length) { caixa.style.display = "none"; return; }
+  caixa.style.display = "block";
+  for (const c of cupons) {
+    const info = [c.desconto && c.desconto + " de desconto", c.minimo && "compra mínima " + c.minimo,
+      c.vale_para && "vale para " + c.vale_para.toLowerCase(), c.validade && "até " + c.validade].filter(Boolean).join(" · ");
+    ul.append(el("li", {}, el("strong", {}, c.loja), el("span", { class: "cupom-cod" }, "••••••"), el("span", { class: "cupom-info" }, info)));
+  }
+  ul.append(el("li", {}, el("a", { class: "cupom-copiar", href: "#vip", style: "display:inline-flex;align-items:center;text-decoration:none" }, "Ver os códigos na Área VIP")));
+}
+fetch("data/cupons.json", { cache: "no-cache" })
+  .then(r => r.ok ? r.json() : { cupons: [] })
+  .then(d => { cupons = d.cupons || []; renderCupons(); if (produtos.length) render(); })
+  .catch(() => {});
 
 fetch("data/produtos.json", { cache: "no-cache" })
   .then(r => r.json())

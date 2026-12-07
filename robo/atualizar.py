@@ -32,8 +32,8 @@ BRT = timezone(timedelta(hours=-3))
 UA = {"User-Agent": "MaternidadePratica/1.0 (+https://github.com/ellenrodriguesr9/maternidade-pratica)"}
 
 
-def ler_planilha(sheet_id):
-    url = f"https://docs.google.com/spreadsheets/d/{sheet_id}/export?format=csv&gid=0"
+def ler_planilha(sheet_id, gid=0):
+    url = f"https://docs.google.com/spreadsheets/d/{sheet_id}/export?format=csv&gid={gid}"
     r = requests.get(url, headers=UA, timeout=30)
     r.raise_for_status()
     r.encoding = "utf-8"
@@ -404,5 +404,46 @@ def montar():
     print(f"{len(produtos)} produtos gravados, {com_preco} preços encontrados.")
 
 
+GID_CUPONS = 888
+SAIDA_CUPONS = os.path.join(RAIZ, "data", "cupons.json")
+
+
+def montar_cupons():
+    """Lê a aba Cupons e grava data/cupons.json SEM os códigos: o site grátis só mostra
+    que existe cupom VIP naquela loja. Os códigos ficam para a Área VIP (com login)."""
+    sheet_id = os.getenv("SHEET_ID")
+    try:
+        linhas = ler_planilha(sheet_id, GID_CUPONS)
+    except Exception as e:
+        print("Aba Cupons não lida:", e)
+        return
+    hoje = datetime.now(BRT).date()
+    cupons = []
+    for l in linhas:
+        codigo = campo(l, "Código", "Codigo")
+        loja = campo(l, "Loja")
+        if not (codigo and loja):
+            continue
+        if not campo(l, "Mostrar").lower().startswith("s"):
+            continue
+        validade = campo(l, "Válido", "Valido")
+        if validade:
+            try:
+                if datetime.strptime(validade, "%d/%m/%Y").date() < hoje:
+                    continue
+            except ValueError:
+                pass
+        cupons.append({
+            "loja": loja,
+            "desconto": campo(l, "Desconto"),
+            "minimo": campo(l, "Compra m"),
+            "validade": validade,
+            "vale_para": campo(l, "Vale para") or "Tudo",
+        })
+    json.dump({"cupons": cupons}, open(SAIDA_CUPONS, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(f"{len(cupons)} cupons gravados.")
+
+
 if __name__ == "__main__":
     montar()
+    montar_cupons()
