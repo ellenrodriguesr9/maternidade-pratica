@@ -1,6 +1,6 @@
 // Guarda o site no celular para abrir rápido; os preços sempre vêm da internet quando houver conexão.
-const CACHE = "mp-v8";
-const BASE = ["./", "index.html", "manifest.webmanifest", "icones/icone-192.png"];
+const CACHE = "mp-v9";
+const BASE = ["./", "index.html", "comparador.html", "manifest.webmanifest", "icones/icone-192.png"];
 
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(BASE)));
