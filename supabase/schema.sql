@@ -68,3 +68,10 @@ create policy "cupons_so_vip" on public.cupons_vip
       where v.email = lower(auth.jwt() ->> 'email') and public.vip_valido(v)
     )
   );
+
+-- Acesso pela API (o projeto foi criado sem expor tabelas novas automaticamente).
+grant usage on schema public to anon, authenticated, service_role;
+grant select on public.vip, public.cupons_vip to authenticated;
+grant all on public.vip, public.cupons_vip, public.hotmart_eventos to service_role;
+grant usage, select on all sequences in schema public to service_role;
+grant execute on function public.vip_valido(public.vip) to authenticated, service_role;
