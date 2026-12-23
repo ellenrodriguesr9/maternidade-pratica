@@ -268,7 +268,7 @@ function renderCupons() {
       c.vale_para && "vale para " + c.vale_para.toLowerCase(), c.validade && "até " + c.validade].filter(Boolean).join(" · ");
     ul.append(el("li", {}, el("strong", {}, c.loja), el("span", { class: "cupom-cod" }, "••••••"), el("span", { class: "cupom-info" }, info)));
   }
-  ul.append(el("li", {}, el("span", { class: "cupom-info", style: "font-weight:700" }, "Os códigos ficam na Área VIP (em breve).")));
+  ul.append(el("li", {}, el("span", { class: "cupom-info", style: "font-weight:700" }, "Os códigos ficam na "), el("a", { href: "./vip.html", style: "font-weight:800" }, "Área VIP")));
 }
 fetch("data/cupons.json", { cache: "no-cache" })
   .then(r => r.ok ? r.json() : { cupons: [] })

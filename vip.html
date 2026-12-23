@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Área VIP · Maternidade Prática</title>
+<meta name="description" content="Entre na sua Área VIP do Maternidade Prática.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#3B2A20">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icones/icone-192.png">
+<link rel="apple-touch-icon" href="icones/icone-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#F5EDE3;color:#3B2A20;font-family:'Nunito Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:#8A4E2C}
+button{font-family:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #8A4E2C;outline-offset:2px}
+header{background:#3B2A20;color:#F5EDE3}
+.topo{max-width:1180px;margin:0 auto;padding:14px 24px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}
+.marca{display:flex;align-items:center;gap:10px;color:#F5EDE3;text-decoration:none}
+.marca span{font-family:Lora,serif;font-size:22px;font-weight:700}
+.topo nav{display:flex;gap:6px;font-size:15px;font-weight:700}
+.topo nav a{color:#F5EDE3;text-decoration:none;padding:10px 12px}
+main{max-width:920px;margin:0 auto;padding:40px 24px 64px}
+h1,h2,h3{font-family:Lora,serif;margin:0}
+h1{font-size:clamp(30px,4vw,42px);line-height:1.12}
+.cartao{background:#FFFBF6;border:1px solid #E6D5C3;border-radius:22px;padding:28px}
+.sub{color:#5C463A;font-size:17px;line-height:1.55;margin:10px 0 0}
+label{display:block;font-weight:800;font-size:15px;margin:22px 0 8px}
+input{width:100%;min-height:52px;border:2px solid #D9C3AE;border-radius:14px;padding:0 16px;font-size:17px;font-family:inherit;background:#fff;color:#3B2A20}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:999px;border:0;background:#8A4E2C;color:#FFF8F0;font-weight:800;font-size:16px;text-decoration:none}
+.btn.sec{background:transparent;color:#3B2A20;border:2px solid #3B2A20}
+.btn[disabled]{opacity:.6;cursor:wait}
+.linha{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.aviso{margin-top:16px;padding:14px 16px;border-radius:14px;font-size:15px;line-height:1.5}
+.aviso.ok{background:#E7EDDD;color:#3E5228}
+.aviso.erro{background:#F6DCCB;color:#7A3A1E}
+.pequeno{font-size:14px;color:#6E5A4D;line-height:1.5}
+.grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:20px}
+.item{background:#FFFBF6;border:1px solid #E6D5C3;border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:8px}
+.item b{font-size:18px}
+.item span{color:#5C463A;font-size:15px;line-height:1.45}
+.tag{align-self:flex-start;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:5px 10px;border-radius:999px;background:#E2B48C;color:#3B2A20}
+.tag.breve{background:#EDE3D8;color:#6E5A4D}
+.cupom{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;background:#FFFBF6;border:2px dashed #C9A27E;border-radius:18px;padding:16px 18px}
+.cupom code{font-size:18px;font-weight:800;letter-spacing:.06em;background:#F3E2CF;color:#8A4E2C;padding:8px 12px;border-radius:10px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header>
+  <div class="topo">
+    <a class="marca" href="./">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#E2B48C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10z"></path></svg>
+      <span>Maternidade Prática</span>
+    </a>
+    <nav aria-label="Principal">
+      <a href="./">Início</a>
+      <a href="comparador.html">Comparador</a>
+      <a href="./#planos" style="color:#E2B48C">Planos</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <p id="carregando" class="pequeno">Carregando…</p>
+
+  <!-- 1. Entrar -->
+  <section id="tela-entrar" hidden>
+    <div class="cartao" style="max-width:560px">
+      <span class="tag">Área VIP</span>
+      <h1 style="margin-top:14px">Entrar na Área VIP</h1>
+      <p class="sub">Digite o e-mail que você usou na compra pela Hotmart. Vou te mandar um código para entrar, sem precisar de senha.</p>
+      <form id="form-email" novalidate>
+        <label for="email">Seu e-mail</label>
+        <input id="email" type="email" inputmode="email" autocomplete="email" required placeholder="voce@exemplo.com">
+        <div class="linha"><button class="btn" type="submit" id="btn-enviar">Receber código</button></div>
+      </form>
+      <form id="form-codigo" hidden novalidate>
+        <div class="aviso ok" id="msg-enviado" role="status"></div>
+        <label for="codigo">Código que chegou no e-mail</label>
+        <input id="codigo" inputmode="numeric" autocomplete="one-time-code" maxlength="10" placeholder="123456">
+        <div class="linha">
+          <button class="btn" type="submit" id="btn-codigo">Entrar</button>
+          <button class="btn sec" type="button" id="btn-outro">Usar outro e-mail</button>
+        </div>
+        <p class="pequeno" style="margin-top:14px">Não chegou? Olhe o spam e a aba Promoções. Você também pode tocar no link do e-mail, que entra direto.</p>
+      </form>
+      <div class="aviso erro" id="msg-erro" role="alert" hidden></div>
+      <p class="pequeno" style="margin-top:22px">Ainda não é VIP? <a href="./#planos">Veja os planos</a>: 7 dias grátis, depois R$ 9,90 por mês.</p>
+    </div>
+  </section>
+
+  <!-- 2. Logada, mas sem assinatura -->
+  <section id="tela-sem-vip" hidden>
+    <div class="cartao" style="max-width:620px">
+      <h1>Quase lá</h1>
+      <p class="sub" id="txt-sem-vip"></p>
+      <div class="linha">
+        <a class="btn" href="./#planos">Ver os planos</a>
+        <button class="btn sec" type="button" data-sair>Sair</button>
+      </div>
+      <p class="pequeno" style="margin-top:18px">Acabou de assinar? A liberação costuma levar poucos minutos. Se você comprou com outro e-mail, saia e entre com ele. Dúvidas: <a href="https://instagram.com/ellenrodriguesr9" target="_blank" rel="noopener">@ellenrodriguesr9</a> ou <a href="mailto:ellenrodriguesr9@gmail.com">ellenrodriguesr9@gmail.com</a>.</p>
+    </div>
+  </section>
+
+  <!-- 3. Área VIP -->
+  <section id="tela-vip" hidden>
+    <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;justify-content:space-between">
+      <div>
+        <span class="tag">Área VIP</span>
+        <h1 style="margin-top:12px">Que bom te ver por aqui 💛</h1>
+        <p class="sub" id="txt-vip"></p>
+      </div>
+      <button class="btn sec" type="button" data-sair>Sair</button>
+    </div>
+
+    <h2 style="margin-top:36px;font-size:26px">Cupons de hoje</h2>
+    <div id="cupons" style="display:flex;flex-direction:column;gap:12px;margin-top:14px"></div>
+
+    <h2 style="margin-top:36px;font-size:26px">Suas ferramentas</h2>
+    <div class="grade">
+      <a class="item" href="comparador.html" style="text-decoration:none;color:inherit"><span class="tag">Liberado</span><b>Comparador de preços</b><span>O menor preço das fraldas do dia, em todas as lojas.</span></a>
+      <a class="item" href="./#vip" style="text-decoration:none;color:inherit"><span class="tag">Liberado</span><b>Calculadora de fraldas</b><span>Quantas fraldas o bebê vai usar e quanto isso custa no mês.</span></a>
+      <a class="item" href="./#maternidade" style="text-decoration:none;color:inherit"><span class="tag">Liberado</span><b>Dicas completas por fase</b><span>Gestação, pós-parto, amamentação, bebê e casa.</span></a>
+      <a class="item" href="./#cuidar" style="text-decoration:none;color:inherit"><span class="tag">Liberado</span><b>Mensagem do dia</b><span>Uma palavra de carinho para a sua fase.</span></a>
+      <div class="item"><span class="tag breve">Em breve</span><b>Alerta de preço e de troca de tamanho</b><span>Aviso quando o que você usa baixar de preço ou quando for hora do próximo tamanho.</span></div>
+      <div class="item"><span class="tag breve">Em breve</span><b>Economia estimada</b><span>Quanto você já economizou comprando pelos links do site.</span></div>
+      <div class="item"><span class="tag breve">Em breve</span><b>Marcos e diário do bebê</b><span>O que esperar mês a mês e um lugar para guardar as memórias.</span></div>
+      <div class="item"><span class="tag breve">Em breve</span><b>Organização da casa</b><span>Cronograma de limpeza, cardápio da semana e planner da mãe.</span></div>
+    </div>
+  </section>
+</main>
+
+<footer style="background:#3B2A20;color:#D9C3AE">
+  <div style="max-width:1180px;margin:0 auto;padding:24px;font-size:14px;line-height:1.6">
+    Seu e-mail é usado só para liberar o seu acesso. A assinatura é feita e cancelada pela Hotmart.
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+<script>
+// Chaves PÚBLICAS do Supabase (a "anon key" pode ficar no site; a proteção é feita pelas regras do banco).
+const SUPABASE_URL = "COLE_AQUI_A_URL_DO_PROJETO";
+const SUPABASE_ANON = "COLE_AQUI_A_ANON_KEY";
+
+(function () {
+  const $ = (id) => document.getElementById(id);
+  const telas = ["tela-entrar", "tela-sem-vip", "tela-vip"];
+  function mostrar(id) {
+    $("carregando").hidden = true;
+    telas.forEach((t) => ($(t).hidden = t !== id));
+  }
+  function erro(txt) { const e = $("msg-erro"); e.textContent = txt; e.hidden = !txt; }
+
+  if (!window.supabase || SUPABASE_URL.startsWith("COLE_")) {
+    $("carregando").textContent = "A Área VIP está sendo preparada. Volte em instantes.";
+    return;
+  }
+  const sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON, {
+    auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: true, flowType: "pkce" },
+  });
+
+  let emailAtual = "";
+
+  $("form-email").addEventListener("submit", async (ev) => {
+    ev.preventDefault();
+    erro("");
+    const email = $("email").value.trim().toLowerCase();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return erro("Confira o e-mail digitado.");
+    $("btn-enviar").disabled = true;
+    const { error } = await sb.auth.signInWithOtp({
+      email,
+      options: { emailRedirectTo: location.origin + location.pathname, shouldCreateUser: true },
+    });
+    $("btn-enviar").disabled = false;
+    if (error) {
+      return erro(/rate|limit|seconds/i.test(error.message)
+        ? "Espere um minutinho antes de pedir outro código."
+        : "Não consegui enviar o código agora. Tente de novo em instantes.");
+    }
+    emailAtual = email;
+    $("msg-enviado").textContent = "Enviei um código para " + email + ".";
+    $("form-email").hidden = true;
+    $("form-codigo").hidden = false;
+    $("codigo").focus();
+  });
+
+  $("form-codigo").addEventListener("submit", async (ev) => {
+    ev.preventDefault();
+    erro("");
+    const token = $("codigo").value.replace(/\D/g, "");
+    if (token.length < 6) return erro("O código tem 6 números.");
+    $("btn-codigo").disabled = true;
+    const { error } = await sb.auth.verifyOtp({ email: emailAtual, token, type: "email" });
+    $("btn-codigo").disabled = false;
+    if (error) return erro("Código inválido ou vencido. Peça um novo.");
+  });
+
+  $("btn-outro").addEventListener("click", () => {
+    $("form-codigo").hidden = true;
+    $("form-email").hidden = false;
+    $("codigo").value = "";
+    erro("");
+  });
+
+  document.querySelectorAll("[data-sair]").forEach((b) =>
+    b.addEventListener("click", async () => { await sb.auth.signOut(); location.reload(); })
+  );
+
+  function valido(v) {
+    if (!v) return false;
+    if (v.status === "ativo") return true;
+    return v.status === "cancelado" && v.acesso_ate && new Date(v.acesso_ate) > new Date();
+  }
+
+  function el(tag, attrs, txt) {
+    const e = document.createElement(tag);
+    for (const k in attrs || {}) e.setAttribute(k, attrs[k]);
+    if (txt) e.textContent = txt;
+    return e;
+  }
+
+  async function carregarCupons() {
+    const box = $("cupons");
+    box.textContent = "";
+    const { data, error } = await sb.from("cupons_vip").select("loja,codigo,desconto,minimo,validade,vale_para,link").order("loja");
+    if (error || !data || !data.length) {
+      box.appendChild(el("p", { class: "pequeno" }, "Nenhum cupom novo hoje. Assim que aparecer um bom, ele entra aqui."));
+      return;
+    }
+    data.forEach((c) => {
+      const linha = el("div", { class: "cupom" });
+      const info = el("div");
+      info.appendChild(el("b", { style: "display:block;font-size:17px" }, c.loja + (c.desconto ? " · " + c.desconto : "")));
+      const det = [c.vale_para, c.minimo ? "Compra mínima: " + c.minimo : "", c.validade ? "Até " + c.validade.split("-").reverse().join("/") : ""].filter(Boolean).join(" · ");
+      if (det) info.appendChild(el("span", { class: "pequeno" }, det));
+      const acoes = el("div", { style: "display:flex;gap:8px;align-items:center;flex-wrap:wrap" });
+      const cod = el("code", {}, c.codigo);
+      const copiar = el("button", { class: "btn sec", type: "button", style: "min-height:42px;padding:0 16px" }, "Copiar");
+      copiar.addEventListener("click", async () => {
+        try { await navigator.clipboard.writeText(c.codigo); copiar.textContent = "Copiado!"; } catch (e) { copiar.textContent = "Copie à mão"; }
+        setTimeout(() => (copiar.textContent = "Copiar"), 2000);
+      });
+      acoes.append(cod, copiar);
+      if (c.link && /^https:\/\//.test(c.link)) {
+        acoes.appendChild(el("a", { class: "btn", href: c.link, target: "_blank", rel: "sponsored noopener", style: "min-height:42px;padding:0 16px" }, "Ir à loja"));
+      }
+      linha.append(info, acoes);
+      box.appendChild(linha);
+    });
+  }
+
+  async function atualizar(sessao) {
+    if (!sessao) {
+      try { localStorage.removeItem("mp_vip"); } catch (e) {}
+      return mostrar("tela-entrar");
+    }
+    const email = (sessao.user.email || "").toLowerCase();
+    const { data } = await sb.from("vip").select("status,plano,acesso_ate").eq("email", email).maybeSingle();
+    if (valido(data)) {
+      try { localStorage.setItem("mp_vip", "1"); } catch (e) {}
+      let txt = "Você entrou com " + email + ".";
+      if (data.status === "cancelado") txt += " Sua assinatura foi cancelada, e o acesso vale até " + new Date(data.acesso_ate).toLocaleDateString("pt-BR") + ".";
+      $("txt-vip").textContent = txt;
+      mostrar("tela-vip");
+      carregarCupons();
+    } else {
+      try { localStorage.removeItem("mp_vip"); } catch (e) {}
+      $("txt-sem-vip").textContent = data && data.status === "atrasado"
+        ? "O pagamento da sua assinatura está em atraso. Assim que a Hotmart confirmar, o acesso volta sozinho."
+        : "Não encontrei uma assinatura VIP ativa para " + email + ".";
+      mostrar("tela-sem-vip");
+    }
+  }
+
+  sb.auth.onAuthStateChange((_ev, sessao) => { setTimeout(() => atualizar(sessao), 0); });
+})();
+</script>
+</body>
+</html>
