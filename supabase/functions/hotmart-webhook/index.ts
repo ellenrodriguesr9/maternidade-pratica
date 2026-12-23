@@ -33,6 +33,19 @@ function quando(v: unknown): string | null {
   return isNaN(d.getTime()) ? null : d.toISOString();
 }
 
+// Chave de serviço: a antiga (service_role) ou a nova (sb_secret_...), a que existir.
+function chaveServico(): string {
+  const antiga = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY");
+  if (antiga) return antiga;
+  const novas = Deno.env.get("SUPABASE_SECRET_KEYS") ?? "";
+  try {
+    const obj = JSON.parse(novas);
+    const v = Object.values(obj)[0];
+    if (typeof v === "string") return v;
+  } catch { /* não é JSON */ }
+  return novas;
+}
+
 Deno.serve(async (req) => {
   if (req.method !== "POST") return new Response("ok", { status: 200 });
 
@@ -53,11 +66,9 @@ Deno.serve(async (req) => {
   const produto = Number(d?.product?.id ?? 0);
   const email = String(d?.buyer?.email ?? d?.subscriber?.email ?? "").trim().toLowerCase();
 
-  const db = createClient(
-    Deno.env.get("SUPABASE_URL")!,
-    Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!,
-    { auth: { persistSession: false } },
-  );
+  const db = createClient(Deno.env.get("SUPABASE_URL")!, chaveServico(), {
+    auth: { persistSession: false },
+  });
 
   await db.from("hotmart_eventos").insert({ evento, email: email || null, corpo });
 
