@@ -131,6 +131,9 @@ def guardar_segredo(nome, valor):
     print(f"Secret {nome} atualizado: HTTP {r.status_code}")
 
 
+ML_STATUS = {}
+
+
 def ml_menor_preco(token, catalogo):
     """Menor preço entre os vendedores ativos daquele produto de catálogo."""
     if not (token and catalogo):
@@ -139,6 +142,9 @@ def ml_menor_preco(token, catalogo):
     precos = []
     try:
         r = requests.get(f"https://api.mercadolibre.com/products/{catalogo}/items", headers=h, timeout=30)
+        ML_STATUS[f"items {r.status_code}"] = ML_STATUS.get(f"items {r.status_code}", 0) + 1
+        if r.status_code != 200 and "items_erro" not in ML_STATUS:
+            ML_STATUS["items_erro"] = r.text[:300]
         if r.status_code == 200:
             for it in r.json().get("results", []):
                 p = it.get("price")
@@ -146,6 +152,9 @@ def ml_menor_preco(token, catalogo):
                     precos.append(float(p))
         if not precos:
             r = requests.get(f"https://api.mercadolibre.com/products/{catalogo}", headers=h, timeout=30)
+            ML_STATUS[f"produto {r.status_code}"] = ML_STATUS.get(f"produto {r.status_code}", 0) + 1
+            if r.status_code != 200 and "produto_erro" not in ML_STATUS:
+                ML_STATUS["produto_erro"] = r.text[:300]
             if r.status_code == 200:
                 bb = (r.json() or {}).get("buy_box_winner") or {}
                 if bb.get("price"):
@@ -410,6 +419,7 @@ def montar():
             "lojas": lojas,
         })
 
+    print("Mercado Livre (respostas da API):", ML_STATUS or "token ausente")
     descartar_precos_absurdos(produtos)
 
     # Trava de segurança: se algo deu muito errado (planilha vazia, lojas fora do ar),
