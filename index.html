@@ -31,7 +31,16 @@ button{font-family:inherit;cursor:pointer}
 button:focus-visible,a:focus-visible{outline:3px solid #8A4E2C;outline-offset:2px}
 .chip{min-height:44px;padding:0 16px;border-radius:999px;font-size:15px;font-weight:700;border:2px solid #D9C3AE;background:#FFFFFF;color:#3B2A20}
 .chip[aria-pressed="true"]{border-color:#8A4E2C;background:#8A4E2C;color:#FFF8F0}
-@media (max-width:640px){header nav{width:100%;overflow-x:auto;flex-wrap:nowrap!important}header nav a{white-space:nowrap}}
+.so-celular{display:none}
+@media (max-width:760px){
+  .so-celular{display:inline-flex}
+  .topo-marca span{font-size:19px!important}
+  .nav-principal{display:none!important;width:100%;grid-template-columns:1fr 1fr;gap:8px!important;padding:6px 0 4px}
+  .nav-principal.aberto{display:grid!important}
+  .nav-principal a{display:flex!important;align-items:center;justify-content:center;text-align:center;min-height:50px;padding:8px 10px!important;border-radius:14px!important;background:#4A372B;color:#F5EDE3!important;font-size:15px}
+  .nav-principal a.nav-vip{background:#E2B48C;color:#3B2A20!important}
+  .nav-principal a.nav-planos{background:#8A4E2C!important;color:#FFF8F0!important}
+}
 </style>
 </head>
 <body>
@@ -39,19 +48,23 @@ button:focus-visible,a:focus-visible{outline:3px solid #8A4E2C;outline-offset:2p
 
   <header style="background: #3B2A20; color: #F5EDE3">
     <div style="max-width: 1180px; margin: 0 auto; padding: 14px 24px; display: flex; flex-wrap: wrap; gap: 14px; align-items: center; justify-content: space-between">
-      <div style="display: flex; align-items: center; gap: 10px">
+      <div class="topo-marca" style="display: flex; align-items: center; gap: 10px">
         <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#E2B48C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10z"></path></svg>
         <span style="font-family: Lora, serif; font-size: 22px; font-weight: 700">Maternidade Prática</span>
       </div>
-      <nav aria-label="Principal" style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 15px; font-weight: 700">
+      <div class="so-celular" style="align-items: center; gap: 8px">
+        <a href="#vip" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 999px; background: #E2B48C; color: #3B2A20; font-weight: 800; font-size: 15px; text-decoration: none">Área VIP</a>
+        <button type="button" id="btn-menu" aria-expanded="false" aria-controls="menu-principal" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px; border-radius: 999px; border: 2px solid #E2B48C; background: transparent; color: #F5EDE3; font-weight: 800; font-size: 15px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menu</button>
+      </div>
+      <nav id="menu-principal" class="nav-principal" aria-label="Principal" style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 15px; font-weight: 700">
         <a href="#para-voce" style="color: #F5EDE3; text-decoration: none; padding: 10px 12px">Para você</a>
         <a href="#maternidade" style="color: #F5EDE3; text-decoration: none; padding: 10px 12px">Maternidade</a>
         <a href="#casa" style="color: #F5EDE3; text-decoration: none; padding: 10px 12px">Casa e rotina</a>
         <a href="comparador.html" style="color: #F5EDE3; text-decoration: none; padding: 10px 12px">Comparador de preços</a>
         <a href="#cuidar" style="color: #F5EDE3; text-decoration: none; padding: 10px 12px">Cuidar de você</a>
-        <a href="#vip" style="color: #E2B48C; text-decoration: none; padding: 10px 12px">Área VIP</a>
+        <a href="#vip" class="nav-vip" style="color: #E2B48C; text-decoration: none; padding: 10px 12px">Área VIP</a>
         <a href="vip.html" style="color: #F5EDE3; text-decoration: none; padding: 10px 12px">Entrar</a>
-        <a href="#planos" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; background: #E2B48C; color: #3B2A20; text-decoration: none">Planos</a>
+        <a href="#planos" class="nav-planos" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; background: #E2B48C; color: #3B2A20; text-decoration: none">Planos</a>
       </nav>
     </div>
   </header>
@@ -408,6 +421,14 @@ button:focus-visible,a:focus-visible{outline:3px solid #8A4E2C;outline-offset:2p
 </div>
 
 <script>
+// Menu do celular: abre e fecha a grade de atalhos
+(function () {
+  const b = document.getElementById("btn-menu"), m = document.getElementById("menu-principal");
+  if (!b || !m) return;
+  const fechar = () => { m.classList.remove("aberto"); b.setAttribute("aria-expanded", "false"); };
+  b.addEventListener("click", () => { const a = m.classList.toggle("aberto"); b.setAttribute("aria-expanded", a ? "true" : "false"); });
+  m.querySelectorAll("a").forEach((a) => a.addEventListener("click", fechar));
+})();
 // Volta do login do Mercado Livre (?code=TG-...): o código é mostrado na página do comparador
 if (/[?&]code=TG-/.test(location.search)) location.replace("comparador.html" + location.search);
 (function () {
