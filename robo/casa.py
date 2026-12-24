@@ -20,7 +20,7 @@ import atualizar as base  # reaproveita a chamada assinada da API da Shopee
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SAIDA = os.path.join(RAIZ, "data", "casa.json")
 
-# grupo, item, palavra de busca, palavras obrigatórias (todas), palavras proibidas, prioridade
+# grupo, item, palavra de busca, palavras obrigatórias (todas), palavras proibidas, prioridade[, preço mínimo]
 ITENS = [
     # Casa nova: o que comprar primeiro
     ("Cama e banho", "Protetor de colchão casal impermeável", "protetor de colchao casal impermeavel",
@@ -32,7 +32,7 @@ ITENS = [
     ("Cozinha", "Jogo de panelas antiaderente", "jogo de panelas antiaderente", ["panela"], ["pressao", "eletrica", "infantil", "brinquedo"], "essencial"),
     ("Cozinha", "Faqueiro / jogo de talheres inox", "faqueiro inox 24 pecas", ["faqueiro|talher"], ["infantil", "bebe", "descartavel", "madeira", "estojo", "viagem", "3 pecas"], "essencial"),
     ("Cozinha", "Potes herméticos de vidro", "potes hermeticos vidro", ["pote", "vidro"], ["tempero"], "essencial"),
-    ("Cozinha", "Panos de prato", "kit pano de prato", ["pano", "prato|copa"], ["toalha de mesa"], "essencial"),
+    ("Cozinha", "Panos de prato", "kit pano de prato algodao", ["pano de prato|panos de prato|pano de copa|panos de copa"], ["toalha de mesa", "arame", "aco", "esponja"], "essencial"),
     ("Limpeza", "Mop giratório", "mop giratorio balde", ["mop"], ["refil"], "essencial"),
     ("Limpeza", "Panos de microfibra", "pano microfibra limpeza kit", ["microfibra"], ["carro", "automotivo", "oculos"], "essencial"),
     ("Limpeza", "Escova sanitária com suporte", "escova sanitaria com suporte", ["escova", "sanitaria"], ["refil"], "essencial"),
@@ -43,7 +43,7 @@ ITENS = [
     ("Organização", "Cesto de roupa suja", "cesto roupa suja", ["cesto"], ["infantil"], "organizar"),
     ("Organização", "Organizador de geladeira", "organizador de geladeira", ["organizador", "geladeira"], ["adesivo"], "organizar"),
     # Pode esperar (na pesquisa, uso certo para a maioria)
-    ("Pode esperar", "Air fryer", "air fryer", ["fryer"], ["forma", "forminha", "papel", "cesto", "acessorio", "tapete", "capa", "silicone", "kit", "grelha"], "esperar"),
+    ("Pode esperar", "Air fryer", "fritadeira air fryer 4 litros", ["fryer|fritadeira"], ["forma", "forminha", "papel", "cesto", "acessorio", "tapete", "capa", "silicone", "kit", "grelha", "pururuca", "pellet"], "esperar", 150),
     ("Pode esperar", "Toalha de mesa", "toalha de mesa", ["toalha", "mesa"], ["banho", "rosto", "pvc", "plastico", "transparente"], "esperar"),
     ("Pode esperar", "Jogo de taças", "jogo de tacas vidro", ["taca"], ["plastico", "acrilico", "descartavel"], "esperar"),
     # Para os filhos
@@ -67,7 +67,7 @@ def combina(nome, obrig, proib):
     return not any(sem_acento(p) in n for p in proib)
 
 
-def melhor(busca, obrig, proib):
+def melhor(busca, obrig, proib, minimo=0):
     consulta = (
         'query{productOfferV2(keyword:"%s",sortType:2,page:1,limit:50){nodes{'
         "itemId productName priceMin offerLink imageUrl ratingStar sales shopName}}}" % busca.replace('"', "")
@@ -84,7 +84,7 @@ def melhor(busca, obrig, proib):
             vendas = int(nd.get("sales") or 0)
         except (TypeError, ValueError):
             continue
-        if preco <= 0 or nota < 4.7 or vendas < 50:
+        if preco <= minimo or nota < 4.7 or vendas < 50:
             continue
         if not combina(nd.get("productName", ""), obrig, proib):
             continue
@@ -107,8 +107,8 @@ def main():
         except Exception:
             pass
     itens, achados = [], 0
-    for grupo, item, busca, obrig, proib, prio in ITENS:
-        oferta, falhou = melhor(busca, obrig, proib)
+    for grupo, item, busca, obrig, proib, prio, *extra in ITENS:
+        oferta, falhou = melhor(busca, obrig, proib, extra[0] if extra else 0)
         if oferta is None and falhou and item in anterior:
             oferta = anterior[item].get("oferta")
         if oferta:
