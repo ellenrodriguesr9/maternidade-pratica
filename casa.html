@@ -50,7 +50,8 @@ ul.lista li{margin:4px 0}
 .calc label{display:flex;flex-direction:column;gap:6px;font-weight:700;font-size:15px}
 .calc input{min-height:48px;border:2px solid #D9C3AE;border-radius:12px;padding:0 12px;font-size:17px;background:#fff;color:#3B2A20}
 .resultado{margin-top:14px;padding:14px 16px;border-radius:14px;background:#E7EDDD;color:#2F4220;font-weight:700}
-.itens{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;margin-top:14px}
+.itens{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px;margin-top:14px}
+@media (max-width:420px){.itens{grid-template-columns:1fr 1fr;gap:10px}.item{padding:10px}.item b{font-size:14px}.item .preco{font-size:20px}.item .btn{min-height:42px;padding:0 10px;font-size:14px}}
 .item{background:#FFFBF6;border:1px solid #E6D5C3;border-radius:18px;padding:14px;display:flex;flex-direction:column;gap:8px}
 .item img{width:100%;aspect-ratio:1;object-fit:contain;background:#fff;border-radius:12px}
 .item b{font-size:16px}
