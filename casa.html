@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Casa e rotina · Maternidade Prática</title>
+<meta name="description" content="Respostas práticas para a casa e a rotina: o que comprar primeiro, cronograma de limpeza, dividir as contas, cardápio, lancheira e tarefas das crianças. Com fontes e os menores preços do dia.">
+<meta property="og:title" content="Casa e rotina · Maternidade Prática">
+<meta property="og:description" content="O que comprar primeiro, cronograma de limpeza, dividir as contas e mais, com os menores preços do dia.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#3B2A20">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icones/icone-192.png">
+<link rel="apple-touch-icon" href="icones/icone-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#F5EDE3;color:#3B2A20;font-family:'Nunito Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.55}
+a{color:#8A4E2C}
+button,input,select{font-family:inherit}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #8A4E2C;outline-offset:2px}
+header{background:#3B2A20;color:#F5EDE3}
+.topo{max-width:1180px;margin:0 auto;padding:14px 24px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.marca{display:flex;align-items:center;gap:10px;color:#F5EDE3;text-decoration:none}
+.marca span{font-family:Lora,serif;font-size:21px;font-weight:700}
+.topo nav{display:flex;flex-wrap:wrap;gap:4px;font-size:15px;font-weight:700}
+.topo nav a{color:#F5EDE3;text-decoration:none;padding:10px 12px}
+main{max-width:980px;margin:0 auto;padding:32px 20px 64px}
+h1,h2,h3{font-family:Lora,serif;margin:0;line-height:1.2}
+h1{font-size:clamp(30px,5vw,44px)}
+h2{font-size:clamp(24px,3.4vw,30px)}
+h3{font-size:19px}
+.sub{color:#5C463A;font-size:17px;margin:10px 0 0}
+.indice{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 8px}
+.indice a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;background:#FFFBF6;border:1px solid #E6D5C3;color:#3B2A20;font-weight:700;font-size:14px;text-decoration:none}
+section.bloco{margin-top:40px;scroll-margin-top:16px}
+.cartao{background:#FFFBF6;border:1px solid #E6D5C3;border-radius:20px;padding:22px;margin-top:14px}
+.tag{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:5px 10px;border-radius:999px;background:#E7EDDD;color:#3E5228}
+.fonte{font-size:13px;color:#6E5A4D;margin-top:12px}
+.pesquisa{background:#EFE3D3;border-radius:14px;padding:12px 14px;font-size:15px;margin-top:12px}
+ul.lista{margin:10px 0 0;padding-left:20px}
+ul.lista li{margin:4px 0}
+.grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.check label{display:flex;gap:10px;align-items:flex-start;padding:7px 0;cursor:pointer}
+.check input{width:20px;height:20px;margin-top:2px;accent-color:#556B3A;flex:none}
+.calc{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:12px}
+.calc label{display:flex;flex-direction:column;gap:6px;font-weight:700;font-size:15px}
+.calc input{min-height:48px;border:2px solid #D9C3AE;border-radius:12px;padding:0 12px;font-size:17px;background:#fff;color:#3B2A20}
+.resultado{margin-top:14px;padding:14px 16px;border-radius:14px;background:#E7EDDD;color:#2F4220;font-weight:700}
+.itens{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;margin-top:14px}
+.item{background:#FFFBF6;border:1px solid #E6D5C3;border-radius:18px;padding:14px;display:flex;flex-direction:column;gap:8px}
+.item img{width:100%;aspect-ratio:1;object-fit:contain;background:#fff;border-radius:12px}
+.item b{font-size:16px}
+.item .preco{font-family:Lora,serif;font-size:24px;font-weight:700}
+.item .meta{font-size:13px;color:#6E5A4D}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 18px;border-radius:999px;background:#8A4E2C;color:#FFF8F0;font-weight:800;text-decoration:none;font-size:15px}
+.prio{align-self:flex-start;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:4px 9px;border-radius:999px}
+.prio.essencial{background:#3B2A20;color:#F5EDE3}
+.prio.organizar{background:#E2B48C;color:#3B2A20}
+.prio.esperar{background:#EDE3D8;color:#6E5A4D}
+.prio.filhos{background:#ECE7F1;color:#4F3F67}
+table{width:100%;border-collapse:collapse;margin-top:10px;font-size:15px}
+th,td{text-align:left;padding:9px 8px;border-bottom:1px solid #E6D5C3;vertical-align:top}
+th{font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:#6E5A4D}
+footer{background:#3B2A20;color:#D9C3AE;font-size:14px}
+footer div{max-width:980px;margin:0 auto;padding:24px 20px}
+</style>
+</head>
+<body>
+<header>
+  <div class="topo">
+    <a class="marca" href="./">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#E2B48C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10z"></path></svg>
+      <span>Maternidade Prática</span>
+    </a>
+    <nav aria-label="Principal">
+      <a href="./">Início</a>
+      <a href="comparador.html">Comparador</a>
+      <a href="vip.html">Entrar</a>
+      <a href="./#planos" style="color:#E2B48C">Planos</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <span class="tag">Casa e rotina</span>
+  <h1 style="margin-top:12px">Respostas práticas para a sua casa e a sua rotina</h1>
+  <p class="sub">Montamos esta página a partir da pesquisa que fizemos com as seguidoras: as dúvidas que mais apareceram, respondidas com fontes confiáveis, e os itens da casa com o menor preço do dia.</p>
+
+  <nav class="indice" aria-label="Nesta página">
+    <a href="#itens">Itens com menor preço</a>
+    <a href="#casa-nova">O que comprar primeiro</a>
+    <a href="#limpeza">Cronograma de limpeza</a>
+    <a href="#trabalhando-fora">Casa trabalhando fora</a>
+    <a href="#contas">Dividir as contas</a>
+    <a href="#mercado">Gasto de mercado</a>
+    <a href="#cardapio">Cardápio da semana</a>
+    <a href="#criancas">Filhos ajudando em casa</a>
+    <a href="#lancheira">Lancheira</a>
+  </nav>
+
+  <!-- Itens -->
+  <section class="bloco" id="itens">
+    <h2>Itens para casa com o menor preço do dia</h2>
+    <p class="sub">Só entram anúncios <b>bem avaliados</b> (nota 4,7 ou mais e com vendas) e, entre eles, o mais barato. Na pesquisa, "escolher produtos bons, que duram" foi a maior preocupação de quem está montando a casa.</p>
+    <div class="indice" id="filtros" role="group" aria-label="Filtrar itens"></div>
+    <div class="itens" id="lista-itens"><p class="meta">Carregando os preços…</p></div>
+    <p class="fonte" id="atualizado"></p>
+  </section>
+
+  <!-- Casa nova -->
+  <section class="bloco" id="casa-nova">
+    <h2>Casa nova: o que comprar primeiro e o que pode esperar</h2>
+    <div class="grade">
+      <div class="cartao">
+        <h3>Compre primeiro</h3>
+        <ul class="lista">
+          <li><b>Cama:</b> protetor de colchão, travesseiros, lençóis e, por último, o edredom ou a colcha.</li>
+          <li><b>Banho:</b> jogos de toalhas de banho e rosto; depois o tapete da saída do box.</li>
+          <li><b>Cozinha:</b> panelas, talheres, potes e panos de prato.</li>
+          <li><b>Limpeza:</b> mop ou rodo, panos e escova sanitária.</li>
+        </ul>
+      </div>
+      <div class="cartao">
+        <h3>Quantidade certa</h3>
+        <ul class="lista">
+          <li><b>Lençóis:</b> 2 jogos por cama (um em uso, outro limpo). Na cama do casal, um 3º jogo ajuda.</li>
+          <li><b>Toalhas:</b> 2 de banho e 2 de rosto por pessoa, e um jogo extra se recebe visitas.</li>
+          <li><b>Travesseiros:</b> 1 por pessoa, sempre com protetor.</li>
+        </ul>
+      </div>
+      <div class="cartao">
+        <h3>Pode esperar</h3>
+        <ul class="lista">
+          <li>Toalha de lavabo para visitas.</li>
+          <li>Mantas, almofadas e peseira.</li>
+          <li>Itens de decoração: compre depois de conhecer a luz e as cores de cada cômodo.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="pesquisa"><b>Da nossa pesquisa:</b> para quem está montando a casa, a <b>panela elétrica de arroz</b> foi vista como gasto extra por todas. Já a <b>air fryer</b>, a <b>toalha de mesa</b> e o <b>jogo de taças</b> foram vistos como uso certo pela maioria.</div>
+    <p class="fonte">Fonte: <a href="https://jornaldebrasilia.com.br/brasil-7/como-montar-um-enxoval-para-a-casa-nova-o-que-priorizar-em-cama-mesa-e-banho/" target="_blank" rel="noopener">Jornal de Brasília, "Como montar um enxoval para a casa nova"</a>. Pesquisa Maternidade Prática, dez/2026.</p>
+  </section>
+
+  <!-- Limpeza -->
+  <section class="bloco" id="limpeza">
+    <h2>Cronograma de limpeza simples</h2>
+    <p class="sub">A ideia é separar o que é diário, semanal e mensal, para não acumular tudo numa faxina pesada no fim de semana. Marque o que já fez: fica salvo neste aparelho.</p>
+    <div class="grade check" id="cronograma">
+      <div class="cartao"><h3>Todo dia (uns 20 minutos)</h3>
+        <label><input type="checkbox" data-k="d1">Lavar a louça</label>
+        <label><input type="checkbox" data-k="d2">Arrumar as camas</label>
+        <label><input type="checkbox" data-k="d3">Limpar a bancada e o fogão</label>
+        <label><input type="checkbox" data-k="d4">Esvaziar as lixeiras</label>
+        <label><input type="checkbox" data-k="d5">Guardar o que ficou fora do lugar</label>
+      </div>
+      <div class="cartao"><h3>Uma vez por semana</h3>
+        <label><input type="checkbox" data-k="s1">Limpar o banheiro</label>
+        <label><input type="checkbox" data-k="s2">Trocar lençóis e toalhas</label>
+        <label><input type="checkbox" data-k="s3">Tirar o pó</label>
+        <label><input type="checkbox" data-k="s4">Passar pano no chão</label>
+        <label><input type="checkbox" data-k="s5">Lavar e guardar as roupas</label>
+      </div>
+      <div class="cartao"><h3>Uma vez por mês</h3>
+        <label><input type="checkbox" data-k="m1">Limpar janelas e vidros</label>
+        <label><input type="checkbox" data-k="m2">Higienizar a geladeira por dentro</label>
+        <label><input type="checkbox" data-k="m3">Organizar os armários</label>
+        <label><input type="checkbox" data-k="m4">Limpar a máquina de lavar roupa</label>
+      </div>
+    </div>
+    <button type="button" class="btn" id="limpar-check" style="margin-top:14px;background:transparent;color:#3B2A20;border:2px solid #3B2A20">Começar a semana de novo</button>
+    <p class="fonte">Fontes: <a href="https://www.uai.com.br/?p=78678" target="_blank" rel="noopener">UAI, "Crie um cronograma simples de limpeza doméstica"</a>; <a href="https://www.folhabv.com.br/?p=87433" target="_blank" rel="noopener">Folha BV (faxina mensal)</a>; <a href="https://www.em.com.br/emfoco/?p=15451" target="_blank" rel="noopener">Estado de Minas (20 minutos por dia)</a>.</p>
+  </section>
+
+  <!-- Trabalhando fora -->
+  <section class="bloco" id="trabalhando-fora">
+    <h2>Como organizar a casa trabalhando fora</h2>
+    <div class="cartao">
+      <ul class="lista">
+        <li><b>Use as pontas do dia:</b> manutenção rápida de manhã cedo e à noite, em vez de deixar tudo para o sábado.</li>
+        <li><b>Distribua as tarefas pelos dias da semana</b> e deixe um dia só para a faxina mais detalhada.</li>
+        <li><b>Alterne os cômodos</b> ao longo da semana e inclua folgas, para não se esgotar.</li>
+        <li><b>Divida com quem mora com você.</b> Na pesquisa, "fazer tudo sozinha" foi o que mais pesa no dia a dia.</li>
+      </ul>
+      <p class="fonte">Fontes: <a href="https://www.agazeta.com.br/imoveis/como-deixar-a-casa-organizada-durante-a-semana-veja-passo-a-passo-0522" target="_blank" rel="noopener">A Gazeta, com personal organizer</a>; <a href="https://www.uai.com.br/?p=53337" target="_blank" rel="noopener">UAI</a>.</p>
+    </div>
+  </section>
+
+  <!-- Contas -->
+  <section class="bloco" id="contas">
+    <h2>Como dividir as contas do casal</h2>
+    <div class="cartao">
+      <p style="margin:0">Quando a renda dos dois é diferente, dividir meio a meio pesa mais para quem ganha menos. Por isso, a divisão <b>proporcional à renda</b> costuma ser a mais justa. O mais importante é que o combinado fique claro para os dois e seja revisto quando a renda mudar.</p>
+      <div class="calc">
+        <label>Renda líquida de quem 1 (R$)<input id="r1" inputmode="decimal" placeholder="4000"></label>
+        <label>Renda líquida de quem 2 (R$)<input id="r2" inputmode="decimal" placeholder="3000"></label>
+        <label>Contas da casa no mês (R$)<input id="total" inputmode="decimal" placeholder="3500"></label>
+      </div>
+      <div class="resultado" id="divisao" aria-live="polite">Preencha os três valores para ver quanto cada um paga.</div>
+      <p class="fonte">Fontes: <a href="https://www.serasa.com.br/blog/financas-de-casal-com-disparidade-de-salarios/" target="_blank" rel="noopener">Serasa, finanças de casal com salários diferentes</a>; <a href="https://blog.pagbank.com.br/como-dividir-as-contas-do-casal" target="_blank" rel="noopener">PagBank</a>; <a href="https://www.serasa.com.br/blog/gestao-financeira-conjunta/" target="_blank" rel="noopener">Serasa, gestão financeira conjunta</a>.</p>
+    </div>
+  </section>
+
+  <!-- Mercado -->
+  <section class="bloco" id="mercado">
+    <h2>Quanto um casal gasta de mercado por mês?</h2>
+    <div class="cartao">
+      <p style="margin:0">Uma boa referência é a <b>cesta básica do DIEESE</b>: 13 alimentos básicos na quantidade para <b>uma pessoa adulta passar um mês</b>. Em Florianópolis, a mais próxima de nós, ela custou <b>R$ 927,82 em outubro de 2026</b>, alta de 12,52% em 12 meses.</p>
+      <p>Para um casal, isso dá cerca de <b>R$ 1.850 só de alimentos básicos</b> (duas cestas). Produtos de limpeza, higiene e o que não está na cesta vêm por fora. Por isso vale anotar o gasto real da casa por 2 ou 3 meses antes de fixar um valor.</p>
+      <p class="fonte">Fonte: <a href="https://www.dieese.org.br/analisecestabasica/2026/202610cestabasica/15.html" target="_blank" rel="noopener">DIEESE, Pesquisa Nacional da Cesta Básica, Florianópolis, outubro de 2026</a>. A conta para o casal é uma estimativa nossa.</p>
+    </div>
+  </section>
+
+  <!-- Cardápio -->
+  <section class="bloco" id="cardapio">
+    <h2>Cardápio da semana sem estresse</h2>
+    <div class="cartao">
+      <ul class="lista">
+        <li><b>Antes de comprar, olhe a geladeira e a despensa.</b> Planejar não é só cozinhar muito de uma vez.</li>
+        <li><b>Monte o cardápio da semana</b> e, a partir dele, a lista de compras.</li>
+        <li><b>Marque na agenda</b> o dia de fazer a lista, ir ao mercado ou à feira e separar as marmitas.</li>
+        <li><b>Prefira alimentos in natura ou pouco processados</b> como base das refeições.</li>
+        <li><b>Divida as tarefas</b> da cozinha com quem mora com você: escolher, comprar, preparar.</li>
+        <li>O cardápio é um guia, não uma regra: nos dias corridos, ajuste sem culpa.</li>
+      </ul>
+      <p class="fonte">Fontes: <a href="https://idec.org.br/node/21934" target="_blank" rel="noopener">Idec, 10 passos do Guia Alimentar do Ministério da Saúde</a>; <a href="https://idec.org.br/ta-na-mesa/arquivo?edicao=2025-09-24" target="_blank" rel="noopener">Idec, Tá na Mesa</a>; <a href="https://www.ufrgs.br/das/wp-content/uploads/2026/09/Cartilha-Alimentacao.pdf" target="_blank" rel="noopener">UFRGS, cartilha de alimentação</a>.</p>
+    </div>
+  </section>
+
+  <!-- Crianças -->
+  <section class="bloco" id="criancas">
+    <h2>Como fazer os filhos ajudarem em casa</h2>
+    <div class="cartao">
+      <table>
+        <thead><tr><th>Idade</th><th>Tarefas que já dá para pedir</th></tr></thead>
+        <tbody>
+          <tr><td><b>5 a 7 anos</b></td><td>Arrumar a cama, pôr e tirar a mesa, guardar brinquedos, colocar a roupa suja no cesto, tirar o pó, regar plantas, esvaziar lixeiras.</td></tr>
+          <tr><td><b>8 a 10 anos</b></td><td>Tudo acima, mais passar aspirador, ajudar no jantar, preparar o próprio lanche, guardar as próprias roupas e as compras.</td></tr>
+          <tr><td><b>11 a 12 anos</b></td><td>Tudo acima, mais limpar a cozinha, trocar lençóis, lavar e dobrar roupa, limpar o banheiro e fazer uma refeição simples com supervisão.</td></tr>
+        </tbody>
+      </table>
+      <ul class="lista" style="margin-top:12px">
+        <li>Uma tarefa nova de cada vez, explicando bem o que espera.</li>
+        <li>Elogie o esforço, não só o resultado.</li>
+        <li>Use um quadro de tarefas e um horário fixo todo dia.</li>
+        <li>Evite bronca constante; combine consequências antes.</li>
+      </ul>
+      <div class="pesquisa"><b>Da nossa pesquisa:</b> uma das respostas foi "tirar minha filha adolescente do quarto e fazer ela arrumar o quarto dela". Para adolescentes, vale combinar as tarefas juntos e deixar ela escolher parte delas.</div>
+      <p class="fonte">Fonte: <a href="https://www.healthychildren.org/Spanish/family-life/family-dynamics/communication-discipline/Paginas/Chores-and-Responsibility.aspx" target="_blank" rel="noopener">Academia Americana de Pediatria (HealthyChildren.org), tarefas e responsabilidade</a>.</p>
+    </div>
+  </section>
+
+  <!-- Lancheira -->
+  <section class="bloco" id="lancheira">
+    <h2>O que mandar na lancheira</h2>
+    <div class="grade">
+      <div class="cartao">
+        <h3>A conta simples da SBP</h3>
+        <ul class="lista">
+          <li><b>1 bebida:</b> de preferência água.</li>
+          <li><b>1 fruta ou vegetal.</b></li>
+          <li><b>1 complemento:</b> iogurte natural, pão ou bolo caseiro, tapioca, panqueca, cuscuz ou pipoca de panela.</li>
+        </ul>
+      </div>
+      <div class="cartao">
+        <h3>O que deixar de fora</h3>
+        <ul class="lista">
+          <li>Salgadinho de pacote e biscoito recheado ou "maria".</li>
+          <li>Refrigerante, suco de caixinha e achocolatado.</li>
+          <li>Balas, bolos prontos e iogurte com sabor artificial.</li>
+        </ul>
+        <p class="meta" style="margin:10px 0 0">Dica: congele preparações caseiras em porções pequenas para os dias corridos.</p>
+      </div>
+    </div>
+    <p class="fonte">Fonte: <a href="https://www.sbp.com.br/pediatria-para-familias/nutricao/alimentacao-da-crianca-em-idade-escolar-cuidados-e-dicas-praticas/" target="_blank" rel="noopener">Sociedade Brasileira de Pediatria, alimentação da criança em idade escolar</a>.</p>
+  </section>
+
+  <div class="cartao" style="margin-top:40px;background:#3B2A20;color:#F5EDE3;border:0">
+    <h2 style="color:#F5EDE3">Quer isso tudo pronto para usar?</h2>
+    <p style="margin:8px 0 16px;color:#E8DCCE">No VIP você recebe os cupons de desconto, o aviso quando o preço baixar e as ferramentas de organização da casa. Teste 7 dias grátis.</p>
+    <a class="btn" href="./#planos" style="background:#E2B48C;color:#3B2A20">Ver os planos</a>
+  </div>
+</main>
+
+<footer><div>
+  Esta página tem links de afiliada da Shopee: se você comprar por eles, o Maternidade Prática recebe uma comissão, sem custo a mais para você. Os preços mudam ao longo do dia; confira o valor final na loja. As informações aqui são gerais e não substituem a orientação de profissionais.
+</div></footer>
+
+<script>
+(function () {
+  // ---- itens com preço ----
+  const NOMES = { essencial: "Compre primeiro", organizar: "Organização", esperar: "Pode esperar", filhos: "Para os filhos" };
+  const lista = document.getElementById("lista-itens"), filtros = document.getElementById("filtros");
+  const brl = (v) => v.toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
+  const seguro = (u) => (typeof u === "string" && /^https:\/\//.test(u) ? u : null);
+  let itens = [], ativo = "todos";
+
+  function el(tag, cls, txt) { const e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; }
+
+  function desenhar() {
+    lista.textContent = "";
+    const vis = itens.filter((i) => i.oferta && (ativo === "todos" || i.prioridade === ativo));
+    if (!vis.length) { lista.appendChild(el("p", "meta", "Os preços dos itens para casa aparecem aqui assim que o robô terminar a busca de hoje.")); return; }
+    vis.forEach((i) => {
+      const o = i.oferta, card = el("div", "item");
+      card.appendChild(el("span", "prio " + i.prioridade, NOMES[i.prioridade] || i.grupo));
+      const img = seguro(o.imagem);
+      if (img) { const im = document.createElement("img"); im.src = img; im.alt = ""; im.loading = "lazy"; card.appendChild(im); }
+      card.appendChild(el("b", null, i.item));
+      card.appendChild(el("span", "preco", brl(o.preco)));
+      card.appendChild(el("span", "meta", "Nota " + String(o.nota).replace(".", ",") + " · " + o.vendas.toLocaleString("pt-BR") + " vendidos · Shopee"));
+      const link = seguro(o.link);
+      if (link) { const a = el("a", "btn", "Ver na loja"); a.href = link; a.target = "_blank"; a.rel = "sponsored noopener"; card.appendChild(a); }
+      lista.appendChild(card);
+    });
+  }
+
+  function botoes() {
+    filtros.textContent = "";
+    [["todos", "Todos"], ["essencial", "Compre primeiro"], ["organizar", "Organização"], ["esperar", "Pode esperar"], ["filhos", "Para os filhos"]].forEach(([k, t]) => {
+      const a = el("a", null, t); a.href = "#itens"; a.setAttribute("role", "button"); a.setAttribute("aria-pressed", k === ativo ? "true" : "false");
+      if (k === ativo) { a.style.background = "#3B2A20"; a.style.color = "#F5EDE3"; }
+      a.addEventListener("click", (e) => { e.preventDefault(); ativo = k; botoes(); desenhar(); });
+      filtros.appendChild(a);
+    });
+  }
+
+  fetch("data/casa.json", { cache: "no-store" })
+    .then((r) => (r.ok ? r.json() : Promise.reject()))
+    .then((d) => { itens = d.itens || []; document.getElementById("atualizado").textContent = "Preços atualizados em " + (d.atualizado_em || "") + "."; botoes(); desenhar(); })
+    .catch(() => { botoes(); desenhar(); });
+
+  // ---- cronograma ----
+  const CH = "mp_cronograma";
+  let marcados = {};
+  try { marcados = JSON.parse(localStorage.getItem(CH) || "{}"); } catch (e) {}
+  document.querySelectorAll("#cronograma input").forEach((c) => {
+    c.checked = !!marcados[c.dataset.k];
+    c.addEventListener("change", () => { marcados[c.dataset.k] = c.checked; try { localStorage.setItem(CH, JSON.stringify(marcados)); } catch (e) {} });
+  });
+  document.getElementById("limpar-check").addEventListener("click", () => {
+    marcados = {}; try { localStorage.removeItem(CH); } catch (e) {}
+    document.querySelectorAll("#cronograma input").forEach((c) => (c.checked = false));
+  });
+
+  // ---- divisão das contas ----
+  const n = (id) => parseFloat((document.getElementById(id).value || "").replace(/\./g, "").replace(",", ".")) || 0;
+  function dividir() {
+    const r1 = n("r1"), r2 = n("r2"), t = n("total"), out = document.getElementById("divisao");
+    if (!(r1 > 0 && r2 > 0 && t > 0)) { out.textContent = "Preencha os três valores para ver quanto cada um paga."; return; }
+    const p1 = r1 / (r1 + r2);
+    out.textContent = "Quem 1 paga " + brl(t * p1) + " (" + Math.round(p1 * 100) + "%) e quem 2 paga " + brl(t * (1 - p1)) + " (" + Math.round((1 - p1) * 100) + "%). Assim, cada um compromete a mesma parte da renda: " + Math.round((t / (r1 + r2)) * 100) + "%.";
+  }
+  ["r1", "r2", "total"].forEach((id) => document.getElementById(id).addEventListener("input", dividir));
+})();
+</script>
+</body>
+</html>

@@ -25,12 +25,12 @@ ITENS = [
     # Casa nova: o que comprar primeiro
     ("Cama e banho", "Protetor de colchão casal impermeável", "protetor de colchao casal impermeavel",
      ["protetor", "colchao"], ["berco", "solteiro", "bebe"], "essencial"),
-    ("Cama e banho", "Travesseiro", "travesseiro", ["travesseiro"], ["fronha", "capa", "bebe", "infantil", "kit 4"], "essencial"),
+    ("Cama e banho", "Travesseiro", "travesseiro", ["travesseiro"], ["fronha", "capa", "bebe", "infantil", "kit 4", "magnet", "infravermelho", "cervical", "terapeut"], "essencial"),
     ("Cama e banho", "Jogo de lençol casal", "jogo de lencol casal", ["lencol|lencois", "casal"], ["solteiro", "berco", "king"], "essencial"),
-    ("Cama e banho", "Jogo de toalhas banho e rosto", "jogo de toalhas banho rosto", ["toalha"], ["praia", "bebe", "capuz", "mesa"], "essencial"),
+    ("Cama e banho", "Jogo de toalhas banho e rosto", "jogo de toalhas banho rosto", ["toalha", "banho"], ["praia", "bebe", "capuz", "mesa", "piscina"], "essencial"),
     ("Cama e banho", "Tapete de banheiro antiderrapante", "tapete banheiro antiderrapante", ["tapete", "banheiro"], ["kit 3", "box"], "essencial"),
     ("Cozinha", "Jogo de panelas antiaderente", "jogo de panelas antiaderente", ["panela"], ["pressao", "eletrica", "infantil", "brinquedo"], "essencial"),
-    ("Cozinha", "Faqueiro / jogo de talheres inox", "jogo de talheres inox", ["talher"], ["infantil", "bebe", "descartavel", "madeira"], "essencial"),
+    ("Cozinha", "Faqueiro / jogo de talheres inox", "faqueiro inox 24 pecas", ["faqueiro|talher"], ["infantil", "bebe", "descartavel", "madeira", "estojo", "viagem", "3 pecas"], "essencial"),
     ("Cozinha", "Potes herméticos de vidro", "potes hermeticos vidro", ["pote", "vidro"], ["tempero"], "essencial"),
     ("Cozinha", "Panos de prato", "kit pano de prato", ["pano", "prato|copa"], ["toalha de mesa"], "essencial"),
     ("Limpeza", "Mop giratório", "mop giratorio balde", ["mop"], ["refil"], "essencial"),
@@ -43,8 +43,8 @@ ITENS = [
     ("Organização", "Cesto de roupa suja", "cesto roupa suja", ["cesto"], ["infantil"], "organizar"),
     ("Organização", "Organizador de geladeira", "organizador de geladeira", ["organizador", "geladeira"], ["adesivo"], "organizar"),
     # Pode esperar (na pesquisa, uso certo para a maioria)
-    ("Pode esperar", "Air fryer", "air fryer", ["fryer"], ["forma", "papel", "cesto", "acessorio", "tapete", "capa"], "esperar"),
-    ("Pode esperar", "Toalha de mesa", "toalha de mesa", ["toalha", "mesa"], ["banho", "rosto"], "esperar"),
+    ("Pode esperar", "Air fryer", "air fryer", ["fryer"], ["forma", "forminha", "papel", "cesto", "acessorio", "tapete", "capa", "silicone", "kit", "grelha"], "esperar"),
+    ("Pode esperar", "Toalha de mesa", "toalha de mesa", ["toalha", "mesa"], ["banho", "rosto", "pvc", "plastico", "transparente"], "esperar"),
     ("Pode esperar", "Jogo de taças", "jogo de tacas vidro", ["taca"], ["plastico", "acrilico", "descartavel"], "esperar"),
     # Para os filhos
     ("Para os filhos", "Lancheira térmica infantil", "lancheira termica infantil", ["lancheira"], ["adulto", "marmita eletrica"], "filhos"),
