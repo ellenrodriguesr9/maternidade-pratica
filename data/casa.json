@@ -1,5 +1,5 @@
 {
- "atualizado_em": "26/12/2026 às 14:48",
+ "atualizado_em": "26/12/2026 às 15:42",
  "itens": [
   {
    "grupo": "Cama e banho",
@@ -57,6 +57,7 @@
     "nota": 4.7,
     "vendas": 378,
     "loja": "Laune Home",
+    "oficial": false,
     "anuncio": "Jogo de Toalhas com 02 ou 04 Peças Banho e Rosto Paris 100% Algodão Alta Absorção Grande Laune Haus"
    }
   },
@@ -146,6 +147,7 @@
     "nota": 4.7,
     "vendas": 115,
     "loja": "Pegasus_Store",
+    "oficial": false,
     "anuncio": "Mop Giratório 360 com Balde Centrífuga e 2 Refis Microfibra"
    }
   },
@@ -205,6 +207,7 @@
     "nota": 4.9,
     "vendas": 704,
     "loja": "OnShopComercio",
+    "oficial": false,
     "anuncio": "Caixa Organizadora Dobrável Multiuso Com Tampa Feita em TNT Resistente E Ecológico"
    }
   },
@@ -234,6 +237,7 @@
     "nota": 4.9,
     "vendas": 4186,
     "loja": "ES Official Shop",
+    "oficial": false,
     "anuncio": "Cesto De Roupa 40x70 30x50Cm Caixa Dobrável Brinquedos Cesto Diversa Organizador Cozinha Quarto Casa"
    }
   },
@@ -321,8 +325,9 @@
     "link": "https://s.shopee.com.br/8AYfr19lkj",
     "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf1fhmjrsfete1",
     "nota": 4.9,
-    "vendas": 1197,
+    "vendas": 1165,
     "loja": "Facil Store",
+    "oficial": false,
     "anuncio": "Garrafa De Alce Água Infantil Criança Portátil Com Canudo Desenho Fantasia Para Meninas ou Meninos 600ML"
    }
   },
@@ -337,6 +342,7 @@
     "nota": 4.9,
     "vendas": 125,
     "loja": "Toyscombr",
+    "oficial": false,
     "anuncio": "Marmita Hermética 630 Ml Infantil Pote Com Divisória E Travas Para Lanches - Plasútil"
    }
   },
