@@ -1,20 +1,23 @@
-"""Diagnóstico rápido da API do Mercado Livre (3 produtos). Não grava nada no site."""
-import json, os, requests
-
-cid, sec, ref = os.getenv("ML_CLIENT_ID"), os.getenv("ML_CLIENT_SECRET"), os.getenv("ML_REFRESH_TOKEN")
-import sys
-sys.path.insert(0, os.path.dirname(__file__))
-from atualizar import ml_token  # renova e guarda o refresh token novo
-
-tok = ml_token()
-h = {"Authorization": f"Bearer {tok}", "User-Agent": "Mozilla/5.0"}
-for cat in ["MLB17335903", "MLB18392518", "MLB70413607"]:
-    r = requests.get(f"https://api.mercadolibre.com/products/{cat}", headers=h, timeout=30)
-    d = r.json()
-    print(cat, r.status_code, "chaves:", sorted(d.keys()))
-    print("  buy_box_winner:", json.dumps(d.get("buy_box_winner"))[:400])
-    print("  price_range:", json.dumps(d.get("buy_box_winner_price_range"))[:300])
-    for url in [f"https://api.mercadolibre.com/sites/MLB/search?product_id={cat}",
-                f"https://api.mercadolibre.com/products/{cat}/items?limit=5"]:
-        r2 = requests.get(url, headers=h, timeout=30)
-        print("  ", url.split(".com")[1][:50], r2.status_code, r2.text[:250].replace("\n", " "))
+import json,sys,os,re,collections
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+import atualizar as b, casa
+def p(*a): print("RESULT",*a)
+d=b.shopee_chamar('query{__type(name:\\"ProductOfferV2\\"){fields{name description}}}'.replace('\\\\"','"').replace('\\"','"'))
+for f in ((d or {}).get("__type") or {}).get("fields") or []: p("campo",f["name"],"|",(f.get("description") or "")[:160])
+d=b.shopee_chamar('query{__type(name:"Query"){fields{name args{name description}}}}')
+for f in ((d or {}).get("__type") or {}).get("fields") or []: p("query",f["name"],[(a["name"],(a.get("description") or "")[:90]) for a in f["args"]])
+pre=collections.Counter()
+for g,i,q,o,pr,*_ in casa.ITENS[::3]:
+    d=b.shopee_chamar('query{productOfferV2(keyword:"%s",sortType:2,page:1,limit:50){nodes{itemId productName priceMin imageUrl ratingStar sales shopName shopType shopId productLink}}}'%q)
+    for n in ((d or {}).get("productOfferV2") or {}).get("nodes") or []:
+        k=n["imageUrl"].split("/file/")[-1].split("-")[0] if "-" in n["imageUrl"] else "antigo";pre[k]+=1
+        if k in("cn","sg") and pre[k]<14: p(k,n["itemId"],n["shopId"],n["shopType"],n["shopName"],"|",n["productName"][:60],n["priceMin"],n["ratingStar"],n["sales"])
+p("prefixos",dict(pre))
+c=collections.Counter()
+for x in json.load(open("data/produtos.json"))["produtos"]:
+    if not any(l["loja"]=="Shopee" and l.get("preco") for l in x["lojas"]): continue
+    o=b.shopee_melhor_oferta(x["marca"],x["linha"],x["tamanho"],x["quantidade"])
+    if o:
+        n=float(o["nota"] or 0); c["boa" if n>=4.7 else "4.5-4.7" if n>=4.5 else "sem nota" if n==0 else "baixa"]+=1
+        if n<4.7: p("fralda",x["id"],o["preco"],n,o.get("vendas"),o.get("loja"))
+p("fraldas",dict(c))
