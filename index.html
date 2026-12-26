@@ -126,6 +126,22 @@ h1,h2,h3,h4{font-weight:900!important}h1 *,h2 *,h3 *{font-style:inherit}button,.
 .barra a{font-size:14px!important}
 .cats a,.cats button{font-size:16px}.conta a,.pilula,.busca button,.titulo .ver{font-size:17px}.filtros button,.respostas a{font-size:16.5px}.vipbox .acao a{font-size:18px}.heroi h1{font-size:46px}.titulo h2{font-size:29px}
 @media (max-width:760px){.cats a,.cats button{font-size:14.5px}.heroi h1{font-size:28px}.titulo h2{font-size:24px}}
+.carrossel{position:relative;min-width:0;border-radius:20px;overflow:hidden;background:#3B2A20}
+.trilho{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.trilho::-webkit-scrollbar{display:none}
+.heroi{flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always;flex-direction:row!important;align-items:center;justify-content:space-between!important;gap:20px!important;border-radius:0!important;padding-bottom:64px!important;min-width:0}
+.h-txt{display:flex;flex-direction:column;gap:10px;min-width:0;flex:1}
+.heroi .h-tit{font-size:42px;line-height:1.1;font-family:Overlock,sans-serif;font-style:italic}
+.heroi .pilula{border:0}
+.h-foto{flex:none;width:190px;height:190px;border-radius:18px;background:#FFF;overflow:hidden}
+.h-foto img{width:100%;height:100%;object-fit:contain;display:block}
+.h-nav{position:absolute;left:0;right:0;bottom:6px;display:flex;align-items:center;justify-content:center;gap:2px;color:#FFF8F0}
+.h-nav button{width:44px;height:44px;border:0;background:none;color:inherit;display:flex;align-items:center;justify-content:center;padding:0}
+#h-pontos{display:flex}
+#h-pontos button{width:24px}
+#h-pontos button::before{content:"";width:9px;height:9px;border-radius:9px;background:#FFF8F0;opacity:.5;transition:width .2s}
+#h-pontos button[aria-current=true]::before{width:20px;opacity:1}
+@media (max-width:760px){.heroi .h-tit{font-size:26px}.h-foto{width:104px;height:104px;border-radius:14px}.heroi{gap:12px!important;padding-bottom:56px!important}.heroi .pilula{padding:0 16px}.h-txt{gap:8px}.carrossel{border-radius:18px}}
 </style>
 </head>
 <body>
@@ -153,11 +169,64 @@ h1,h2,h3,h4{font-weight:900!important}h1 *,h2 *,h3 *{font-style:inherit}button,.
 
   <div id="inicio-blocos" style="display:flex;flex-direction:column;gap:inherit">
     <div class="herois">
-      <div class="heroi">
-        <span class="sobre" id="comparado">Comparado todo dia</span>
-        <h1 id="heroi-titulo">Fraldas pelo menor preço do dia</h1>
-        <p>Preços das lojas num lugar só. Toque e compre direto na loja.</p>
-        <a class="pilula" href="comparador.html">Ver as fraldas <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+      <div class="carrossel" role="region" aria-roledescription="carrossel" aria-label="Ofertas por categoria">
+      <div class="trilho" id="trilho" tabindex="0">
+        <div class="heroi" data-slide="fraldas" style="background:#8A4E2C">
+          <div class="h-txt"><span class="sobre" id="comparado">Comparado todo dia</span>
+          <h1 class="h-tit" id="heroi-titulo">Fraldas pelo menor preço do dia</h1>
+          <p>Preços das lojas num lugar só. Toque e compre direto na loja.</p>
+          <a class="pilula" style="color:#3B2A20" href="comparador.html">Ver as fraldas <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a></div>
+          <div class="h-foto" hidden></div>
+        </div>
+        <div class="heroi" data-slide="casa" style="background:#4D6134">
+          <div class="h-txt"><span class="sobre">Casa nova</span>
+          <h2 class="h-tit">Cama e banho para a casa nova</h2>
+          <p>O que comprar primeiro, com nota alta e preço baixo.</p>
+          <button type="button" class="pilula" style="color:#3B2A20" data-ir="essencial">Ver casa nova <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
+          <div class="h-foto" hidden></div>
+        </div>
+        <div class="heroi" data-slide="limpeza" style="background:#2F5E73">
+          <div class="h-txt"><span class="sobre">Limpeza</span>
+          <h2 class="h-tit">Itens de limpeza</h2>
+          <p>Para deixar a faxina mais rápida.</p>
+          <button type="button" class="pilula" style="color:#3B2A20" data-ir="limpeza">Ver limpeza <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
+          <div class="h-foto" hidden></div>
+        </div>
+        <div class="heroi" data-slide="organizar" style="background:#7A3E2A">
+          <div class="h-txt"><span class="sobre">Organização</span>
+          <h2 class="h-tit">Tudo no lugar</h2>
+          <p>Caixas, cabides e organizadores bem avaliados.</p>
+          <button type="button" class="pilula" style="color:#3B2A20" data-ir="organizar">Ver organização <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
+          <div class="h-foto" hidden></div>
+        </div>
+        <div class="heroi" data-slide="cozinha" style="background:#7D5110">
+          <div class="h-txt"><span class="sobre">Cozinha</span>
+          <h2 class="h-tit">Itens de cozinha</h2>
+          <p>Panelas, potes, talheres e mais.</p>
+          <button type="button" class="pilula" style="color:#3B2A20" data-ir="cozinha">Ver cozinha <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
+          <div class="h-foto" hidden></div>
+        </div>
+        <div class="heroi" data-slide="filhos" style="background:#5B4578">
+          <div class="h-txt"><span class="sobre">Filhos</span>
+          <h2 class="h-tit">Para a rotina dos filhos</h2>
+          <p>Lancheira, garrafinha e quadro de tarefas.</p>
+          <button type="button" class="pilula" style="color:#3B2A20" data-ir="filhos">Ver itens dos filhos <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button></div>
+          <div class="h-foto" hidden></div>
+        </div>
+        <div class="heroi" data-slide="vip" style="background:#3B2A20">
+          <div class="h-txt"><span class="sobre">Área VIP</span>
+          <h2 class="h-tit">Cupons de desconto para copiar</h2>
+          <p>7 dias grátis para testar. Depois, R$ 9,90 por mês.</p>
+          <a class="pilula" style="color:#3B2A20" href="planos.html">Conhecer a Área VIP <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a></div>
+          <div class="h-foto" style="background:#E2B48C;color:#3B2A20;display:flex;align-items:center;justify-content:center"><svg width="60%" height="60%" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8a2 2 0 0 0 0 4v4h18v-4a2 2 0 0 1 0-4V4H3z"/><path d="M13 4v12" stroke-dasharray="2 2"/></svg></div>
+        </div>
+      </div>
+      <div class="h-nav">
+        <button type="button" id="h-ant" aria-label="Oferta anterior"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+        <div id="h-pontos"></div>
+        <button type="button" id="h-prox" aria-label="Próxima oferta"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+        <button type="button" id="h-pausa" aria-label="Pausar"></button>
+      </div>
       </div>
       <div class="lado">
         <a class="v" href="planos.html"><span class="sobre">Área VIP</span><strong>Cupons de desconto para copiar</strong><span>7 dias grátis, depois R$ 9,90/mês</span></a>
@@ -223,7 +292,7 @@ if (/^#(planos|vip)$/.test(location.hash)) location.replace("planos.html" + loca
 const mini = (u) => /vteximg/.test(u) ? u.replace(/(\/arquivos\/ids\/\d+)(?=\/)/, "$1-320-320") : /cf\.shopee/.test(u) ? u.split("?")[0] + "_tn" : u;
 function foto(im, u) { let vez = 0; im.decoding = "async"; im.addEventListener("error", () => { if (vez++ === 0) im.src = u; else im.remove(); }); im.src = mini(u); return im; }
 const $ = (id) => document.getElementById(id);
-const brl = (v) => "R$ " + v.toFixed(2).replace(".", ",");
+const brl = (v) => "R$\u00a0" + v.toFixed(2).replace(".", ",");
 const https = (u) => (typeof u === "string" && /^https:\/\//.test(u) ? u : null);
 const limpo = (s) => String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 function el(tag, cls, txt) { const e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; }
@@ -274,12 +343,14 @@ function ofertas() {
   const hoje = deHoje();
   $("ofertas").replaceChildren(...sel.map((f) => card({ ...f, selo: hoje ? "Menor preço hoje" : "Menor preço" })));
   $("sec-ofertas").hidden = !sel.length;
-  if (sel.length) $("heroi-titulo").textContent = "Fralda a partir de " + brl(sel[0].un) + " cada";
+  if (sel.length) slideOferta("fraldas", "Fralda a partir de " + brl(sel[0].un) + " cada", sel[0].imagem);
   if (quando) $("comparado").textContent = "Comparado em " + quando.replace(" às ", " · ");
 }
 
 function itensCasa() {
   const vis = casa.filter((i) => grupo === "todos" || (grupo === "cozinha" ? limpo(i.grupo) === "cozinha" : grupo === "limpeza" ? limpo(i.grupo) === "limpeza" : i.prioridade === grupo));
+  const sl = (k, g, texto) => { const v = casa.filter((i) => limpo(i.grupo) === g || i.prioridade === g).sort((a, b) => a.preco - b.preco)[0]; if (v) slideOferta(k, texto + brl(v.preco), v.imagem); };
+  sl("casa", "cama e banho", "Cama e banho a partir de "); sl("limpeza", "limpeza", "Itens de limpeza a partir de "); sl("organizar", "organizar", "Organizadores a partir de "); sl("cozinha", "cozinha", "Itens de cozinha a partir de "); sl("filhos", "filhos", "Para os filhos a partir de ");
   const curto = grupo === "todos" ? window.innerWidth <= 760 ? 6 : 12 : 24;
   $("casa-itens").replaceChildren(...vis.slice(0, curto).map(card));
   $("sec-casa").hidden = !casa.length;
@@ -303,6 +374,37 @@ $("q").addEventListener("input", buscar);
 $("form-busca").addEventListener("submit", (e) => { e.preventDefault(); buscar(); $("q").blur(); });
 document.querySelectorAll(".filtros button").forEach((b) => b.addEventListener("click", () => { grupo = b.dataset.g; itensCasa(); }));
 document.querySelectorAll("[data-ir]").forEach((b) => b.addEventListener("click", () => { grupo = b.dataset.ir; itensCasa(); $("sec-casa").scrollIntoView(); }));
+
+// Carrossel do topo: passa sozinho; para quando a pessoa toca, usa os botões ou pede menos movimento
+function slideOferta(k, titulo, imagem) {
+  const s = document.querySelector('[data-slide="' + k + '"]'), q = s.querySelector(".h-foto");
+  s.querySelector(".h-tit").textContent = titulo;
+  if (!https(imagem) || q.dataset.u === imagem) return;
+  q.dataset.u = imagem; q.hidden = false;
+  const im = el("img"); im.alt = ""; q.replaceChildren(foto(im, imagem));
+}
+(function () {
+  const tr = $("trilho"), sl = [...tr.children], pts = $("h-pontos"), pausa = $("h-pausa");
+  const menos = matchMedia("(prefers-reduced-motion: reduce)");
+  const IC = { pausar: '<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>', tocar: '<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg>' };
+  let parado = menos.matches, sobre = false;
+  const atual = () => Math.round(tr.scrollLeft / tr.clientWidth);
+  const ir = (i) => tr.scrollTo({ left: ((i + sl.length) % sl.length) * tr.clientWidth, behavior: menos.matches ? "auto" : "smooth" });
+  const parar = (v) => { parado = v; pausa.innerHTML = v ? IC.tocar : IC.pausar; pausa.setAttribute("aria-label", v ? "Passar sozinho" : "Pausar"); };
+  sl.forEach((s, i) => { const b = el("button"); b.type = "button"; b.setAttribute("aria-label", "Ver oferta " + (i + 1) + " de " + sl.length); b.onclick = () => { parar(true); ir(i); }; pts.appendChild(b); });
+  const marcar = () => { const n = atual(); [...pts.children].forEach((b, i) => b.setAttribute("aria-current", String(i === n))); sl.forEach((s, i) => { s.inert = i !== n; }); };
+  tr.addEventListener("scroll", marcar, { passive: true });
+  tr.addEventListener("touchstart", () => parar(true), { passive: true });
+  tr.addEventListener("focusin", () => { sobre = true; }); tr.addEventListener("focusout", () => { sobre = false; });
+  tr.parentElement.addEventListener("mouseenter", () => { sobre = true; }); tr.parentElement.addEventListener("mouseleave", () => { sobre = false; });
+  $("h-ant").onclick = () => { parar(true); ir(atual() - 1); }; $("h-prox").onclick = () => { parar(true); ir(atual() + 1); };
+  pausa.onclick = () => parar(!parado);
+  let larg = tr.clientWidth, i0 = 0;
+  setInterval(() => { i0 = atual(); }, 1000);
+  addEventListener("resize", () => { if (tr.clientWidth !== larg) { larg = tr.clientWidth; tr.scrollTo({ left: i0 * larg, behavior: "auto" }); } });
+  parar(parado); marcar();
+  setInterval(() => { if (!parado && !sobre && !document.hidden) ir(atual() + 1); }, 5000);
+})();
 
 // Contagem até a próxima comparação do robô (todo dia por volta das 7h30 de Brasília)
 function relogio() {
