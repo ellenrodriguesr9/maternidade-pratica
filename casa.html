@@ -291,6 +291,9 @@ footer div{max-width:980px;margin:0 auto;padding:24px 20px}
 </div></footer>
 
 <script>
+// Fotos leves: pede a versão pequena para a loja; se falhar, usa a original
+const mini = (u) => /vteximg/.test(u) ? u.replace(/(\/arquivos\/ids\/\d+)(?=\/)/, "$1-320-320") : /cf\.shopee/.test(u) ? u.split("?")[0] + "_tn" : u;
+function foto(im, u) { let vez = 0; im.decoding = "async"; im.addEventListener("error", () => { if (vez++ === 0) im.src = u; else im.remove(); }); im.src = mini(u); return im; }
 (function () {
   // ---- itens com preço ----
   const NOMES = { essencial: "Compre primeiro", organizar: "Organização", esperar: "Pode esperar", filhos: "Para os filhos" };
@@ -309,7 +312,7 @@ footer div{max-width:980px;margin:0 auto;padding:24px 20px}
       const o = i.oferta, card = el("div", "item");
       card.appendChild(el("span", "prio " + i.prioridade, NOMES[i.prioridade] || i.grupo));
       const img = seguro(o.imagem);
-      if (img) { const im = document.createElement("img"); im.src = img; im.alt = ""; im.loading = "lazy"; card.appendChild(im); }
+      if (img) { const im = document.createElement("img"); im.alt = ""; im.loading = "lazy"; card.appendChild(foto(im, img)); }
       card.appendChild(el("b", null, i.item));
       card.appendChild(el("span", "preco", brl(o.preco)));
       card.appendChild(el("span", "meta", "Nota " + String(o.nota).replace(".", ",") + " · " + o.vendas.toLocaleString("pt-BR") + " vendidos · Shopee"));

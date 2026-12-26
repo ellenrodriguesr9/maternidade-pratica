@@ -173,6 +173,9 @@ const el = (tag, attrs = {}, ...filhos) => {
 };
 const seta = () => { const s = el("span", { class: "seta", "aria-hidden": "true" }); s.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>'; return s; };
 
+// Fotos leves: pede a versão pequena para a loja; se falhar, usa a original
+const mini = (u) => /vteximg/.test(u) ? u.replace(/(\/arquivos\/ids\/\d+)(?=\/)/, "$1-320-320") : /cf\.shopee/.test(u) ? u.split("?")[0] + "_tn" : u;
+function foto(im, u) { let vez = 0; im.decoding = "async"; im.addEventListener("error", () => { if (vez++ === 0) im.src = u; else im.remove(); }); im.src = mini(u); return im; }
 let produtos = [];
 let estado = { tipo: lembrar("mp-tipo") || "Todos", marca: lembrar("mp-marca") || "Todas", linha: lembrar("mp-linha") || "Todas", tamanho: lembrar("mp-tamanho") || "M" };
 
@@ -226,7 +229,7 @@ function render() {
     const info = el("div", {}, el("h3", {}, c.nome),
       el("div", { class: "sub" }, "Tamanho " + estado.tamanho + " · " + c.pacotes.length + (c.pacotes.length > 1 ? " pacotes" : " pacote")),
       c.esgotado ? el("span", { class: "esgotado-tag" }, "Esgotado no momento") : null);
-    const topo = el("div", { class: "card-topo" }, c.foto ? el("img", { src: c.foto, alt: c.nome, loading: "lazy" }) : null, info);
+    const topo = el("div", { class: "card-topo" }, c.foto ? foto(el("img", { alt: c.nome, loading: "lazy" }), c.foto) : null, info);
     const card = el("article", { class: "card" + (c.esgotado ? " esgotado" : "") }, topo);
     if (c.melhor) {
       card.append(el("div", { class: "melhor" },
@@ -236,7 +239,7 @@ function render() {
     for (const p of c.pacotes) {
       const sem = !temLink(p);
       const bloco = el("div", { class: "pacote" + (sem ? " esgotado" : "") },
-        el("div", { class: "pacote-titulo" }, p.imagem ? el("img", { src: p.imagem, alt: "", loading: "lazy" }) : null,
+        el("div", { class: "pacote-titulo" }, p.imagem ? foto(el("img", { alt: "", loading: "lazy" }), p.imagem) : null,
           el("span", {}, "Pacote com " + p.quantidade + " fraldas"), sem ? el("span", { class: "esgotado-tag" }, "Esgotado") : null));
       const lojas = [...p.lojas].filter(l => l.link).sort((a, b) => (a.por_unidade || 99) - (b.por_unidade || 99));
       for (const l of lojas) {

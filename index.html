@@ -213,6 +213,9 @@ if (/[?&]code=TG-/.test(location.search)) location.replace("comparador.html" + l
 // Links antigos (#planos, #vip) agora ficam na página de planos
 if (/^#(planos|vip)$/.test(location.hash)) location.replace("planos.html" + location.hash);
 
+// Fotos leves: pede a versão pequena para a loja; se falhar, usa a original
+const mini = (u) => /vteximg/.test(u) ? u.replace(/(\/arquivos\/ids\/\d+)(?=\/)/, "$1-320-320") : /cf\.shopee/.test(u) ? u.split("?")[0] + "_tn" : u;
+function foto(im, u) { let vez = 0; im.decoding = "async"; im.addEventListener("error", () => { if (vez++ === 0) im.src = u; else im.remove(); }); im.src = mini(u); return im; }
 const $ = (id) => document.getElementById(id);
 const brl = (v) => "R$ " + v.toFixed(2).replace(".", ",");
 const https = (u) => (typeof u === "string" && /^https:\/\//.test(u) ? u : null);
@@ -223,14 +226,14 @@ let fraldas = [], casa = [], grupo = "todos", quando = "";
 function card(o) {
   const a = el("a", "card" + (o.urgente ? " urgente" : ""));
   a.href = o.link; a.target = "_blank"; a.rel = "sponsored noopener";
-  const foto = el("div", "foto");
-  if (https(o.imagem)) { const im = el("img"); im.src = o.imagem; im.alt = ""; im.loading = "lazy"; im.onerror = () => im.remove(); foto.appendChild(im); }
+  const quadro = el("div", "foto");
+  if (https(o.imagem)) { const im = el("img"); im.alt = ""; im.loading = "lazy"; quadro.appendChild(foto(im, o.imagem)); }
   const t = el("div", "txt");
   t.appendChild(el("span", "selo" + (o.urgente ? "" : " verde"), o.selo));
   t.appendChild(el("span", "nome", o.nome));
   t.appendChild(el("span", "preco", brl(o.preco)));
   t.appendChild(el("span", "info", o.info));
-  a.append(foto, t);
+  a.append(quadro, t);
   return a;
 }
 const deHoje = () => quando.startsWith(new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sao_Paulo" }));
