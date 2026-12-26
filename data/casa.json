@@ -1,5 +1,5 @@
 {
- "atualizado_em": "26/12/2026 às 07:15",
+ "atualizado_em": "26/12/2026 às 14:48",
  "itens": [
   {
    "grupo": "Cama e banho",
@@ -12,6 +12,7 @@
     "nota": 4.7,
     "vendas": 3698,
     "loja": "CasaLauraEnxovais",
+    "oficial": false,
     "anuncio": "Capa de Colchão Impermeável Vários Tamanhos Cama Box Protetor Impermeável"
    }
   },
@@ -26,6 +27,7 @@
     "nota": 4.7,
     "vendas": 8150,
     "loja": "Bennetex",
+    "oficial": false,
     "anuncio": "Kit C/2 e Kit C/4 Travesseiro Pluma de Ganso Confortavel e Macio Antiacaro 50x70cm"
    }
   },
@@ -34,13 +36,14 @@
    "item": "Jogo de lençol casal",
    "prioridade": "essencial",
    "oferta": {
-    "preco": 26.9,
-    "link": "https://s.shopee.com.br/3qPggthVNG",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-820l9-mu9p3mfgfqir92",
-    "nota": 4.7,
-    "vendas": 2041,
-    "loja": "Lucas Enxovais",
-    "anuncio": "Kit Jogo de Lençol Casal 3 peças Com Elástico Microfibra Macio Confortável Toque Suave Cama Casal Premium"
+    "preco": 24.48,
+    "link": "https://s.shopee.com.br/115VJgsI7T",
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820lj-ms1prz6iw5xhfc",
+    "nota": 4.8,
+    "vendas": 1402,
+    "loja": "São Jose Cama Mesa e Banho",
+    "oficial": false,
+    "anuncio": "jogo de Lençol Casal 3 Peças com Fronhas – Microfibra 120 Fios Floral"
    }
   },
   {
@@ -68,6 +71,7 @@
     "nota": 4.8,
     "vendas": 1746,
     "loja": "tangshop_brasil",
+    "oficial": false,
     "anuncio": "Tapete Banheiro Absorvente Antiderrapante Secagem Rápida Cozinha Lavável"
    }
   },
@@ -82,6 +86,7 @@
     "nota": 4.7,
     "vendas": 744,
     "loja": "D O R A",
+    "oficial": false,
     "anuncio": "Jogo de Panelas 8 Peças Prime Marf, Antiaderente, Tampa de Vidro, Cores Variadas, Escolha a sua"
    }
   },
@@ -96,6 +101,7 @@
     "nota": 4.8,
     "vendas": 245,
     "loja": "SHOPP SALDÃO",
+    "oficial": false,
     "anuncio": "Jogo de Talhares Inox Colheres de Sopa e Garfos de Mesa Talheres Faqueiro Kit 12, 24, 36 ou 48 Peças"
    }
   },
@@ -110,6 +116,7 @@
     "nota": 4.9,
     "vendas": 145,
     "loja": "Bela\"casa story\"",
+    "oficial": false,
     "anuncio": "Pote Hermético Retangular Vidro 370ml Transparente Borracha Vedação Azul OLINDA"
    }
   },
@@ -118,13 +125,14 @@
    "item": "Panos de prato",
    "prioridade": "essencial",
    "oferta": {
-    "preco": 18.87,
-    "link": "https://s.shopee.com.br/7fcPGO8wEw",
-    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhudrqkmp9ty0c",
-    "nota": 4.7,
-    "vendas": 1431,
-    "loja": "CP2 Imports",
-    "anuncio": "Kit até 20 Pano de Prato Copa Felpudo Atoalhado P/ Pia Louça Estampado Algodão e Poliéster Estampado"
+    "preco": 19.8,
+    "link": "https://s.shopee.com.br/9V43Rl1xWT",
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-820l7-mrrly15z356uc9",
+    "nota": 4.8,
+    "vendas": 503,
+    "loja": "Thaig Ecommerce",
+    "oficial": false,
+    "anuncio": "Kit 5 Panos de Prato Copa Jacquard 100 % Algodão 40 × 65 cm – Alta Absorção Qualidade"
    }
   },
   {
@@ -152,6 +160,7 @@
     "nota": 4.7,
     "vendas": 613,
     "loja": "luminadeluxo",
+    "oficial": false,
     "anuncio": "Kit com Panos de Microfibra 30x30 Multiuso Alta Absorção Limpeza Automotiva e Doméstica"
    }
   },
@@ -166,6 +175,7 @@
     "nota": 4.7,
     "vendas": 542,
     "loja": "ZS.Mix",
+    "oficial": false,
     "anuncio": "Escova Sanitária Pequena Para Limpeza de Vaso Sanitário com Suporte de Plástico"
    }
   },
@@ -180,6 +190,7 @@
     "nota": 4.9,
     "vendas": 1102,
     "loja": "Organizamais",
+    "oficial": false,
     "anuncio": "Colmeia organizadora de gavetas Para Calcinhas/Camisetas/Roupas bebê P, M,G,GG - Organizamais"
    }
   },
@@ -208,6 +219,7 @@
     "nota": 4.9,
     "vendas": 723,
     "loja": "URSOKRON",
+    "oficial": true,
     "anuncio": "Cabide de Veludo Atacado Kit 10 20 30 50 Unidades Antideslizante Gancho Giratório 360º Ultra Fino Economiza Espaço"
    }
   },
@@ -236,6 +248,7 @@
     "nota": 4.7,
     "vendas": 1304,
     "loja": "MOLDPET",
+    "oficial": false,
     "anuncio": "Porta ovos 4 andares em plastico para geladeira Organizador 30 ovo sistema rolante automatico"
    }
   },
@@ -250,6 +263,7 @@
     "nota": 4.9,
     "vendas": 103,
     "loja": "Belmicro Oficial",
+    "oficial": true,
     "anuncio": "Fritadeira Sem Óleo AirFryer HQ 4,8 litros Preto HQ-AF4.8LMP"
    }
   },
@@ -264,6 +278,7 @@
     "nota": 4.9,
     "vendas": 3857,
     "loja": "Utilimax Decor SP-RJ",
+    "oficial": false,
     "anuncio": "Kit 5 a 25 Toalhas de Mesa Cobre Manchas Quadrada 70x70cm Aniversário Festa Eventos Cores"
    }
   },
@@ -278,6 +293,7 @@
     "nota": 4.8,
     "vendas": 244,
     "loja": "ShopJJ",
+    "oficial": false,
     "anuncio": "Jogo de 1,2,4 e 6 Taças Grande 360ml Vidro Diamond Bico Abacaxi Jaca Conjunto Taça Para Água Vinho Tinto Suco Diamante"
    }
   },
@@ -292,6 +308,7 @@
     "nota": 4.7,
     "vendas": 87,
     "loja": "ANNE ACESSORIOS",
+    "oficial": false,
     "anuncio": "Promcao Marmita Lancheira Térmica Escolar Infantil Portátil Comida Lunch Bento Box Pote Aço Inox Garfinho"
    }
   },
@@ -328,13 +345,14 @@
    "item": "Quadro de rotina e tarefas infantil",
    "prioridade": "filhos",
    "oferta": {
-    "preco": 16.89,
-    "link": "https://s.shopee.com.br/9ARF3zLzXG",
-    "imagem": "https://cf.shopee.com.br/file/cn-11134207-820l4-mstj75iqnyfde7",
+    "preco": 18.9,
+    "link": "https://s.shopee.com.br/7pvrTXR4F8",
+    "imagem": "https://cf.shopee.com.br/file/br-11134207-81z1k-mdz4h8q6uo76db",
     "nota": 4.9,
-    "vendas": 106,
-    "loja": "Qingmu💗",
-    "anuncio": "Quadro de Rotina Diária para criança incentivo infantil de tarefas Checklist+ 10 Folhas"
+    "vendas": 51,
+    "loja": "Meu Presente Personalizado",
+    "oficial": false,
+    "anuncio": "Quadro de Rotina Infantil com Imã Quadro de tarefas diárias Infantil Incentivo Infantil Astronauta"
    }
   }
  ]
