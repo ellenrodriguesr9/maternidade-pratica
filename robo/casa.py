@@ -67,10 +67,10 @@ def combina(nome, obrig, proib):
     return not any(sem_acento(p) in n for p in proib)
 
 
-def melhor(busca, obrig, proib, minimo=0):
+def melhor(busca, obrig, proib, minimo=0, oficial=False, vendas_min=50):
     consulta = (
         'query{productOfferV2(keyword:"%s",sortType:2,page:1,limit:50){nodes{'
-        "itemId productName priceMin offerLink imageUrl ratingStar sales shopName}}}" % busca.replace('"', "")
+        "itemId productName priceMin offerLink imageUrl ratingStar sales shopName shopType}}}" % busca.replace('"', "")
     )
     dados = base.shopee_chamar(consulta)
     if dados is None:
@@ -84,7 +84,9 @@ def melhor(busca, obrig, proib, minimo=0):
             vendas = int(nd.get("sales") or 0)
         except (TypeError, ValueError):
             continue
-        if preco <= minimo or nota < 4.7 or vendas < 50:
+        if preco <= minimo or nota < 4.7 or vendas < vendas_min:
+            continue
+        if base.parece_internacional(nd) or (oficial and 1 not in (nd.get("shopType") or [])):
             continue
         if not combina(nd.get("productName", ""), obrig, proib):
             continue
@@ -94,8 +96,53 @@ def melhor(busca, obrig, proib, minimo=0):
     preco, nota, vendas, nd = min(bons, key=lambda x: x[0])
     return {
         "preco": round(preco, 2), "link": nd.get("offerLink"), "imagem": nd.get("imageUrl"),
-        "nota": round(nota, 1), "vendas": vendas, "loja": nd.get("shopName"), "anuncio": nd.get("productName"),
+        "nota": round(nota, 1), "vendas": vendas, "loja": nd.get("shopName"), "oficial": 1 in (nd.get("shopType") or []), "anuncio": nd.get("productName"),
     }, False
+
+
+# Verão: praia, calor e viagem (o site mostra só na estação). True = só loja oficial da Shopee.
+VERAO = [
+    ("Praia", "Toalha de praia", "toalha de praia", ["toalha", "praia"], ["infantil capuz", "mesa", "suporte", "clip", "prendedor", "bolsa"], 0, False),
+    ("Praia", "Canga de praia", "canga de praia", ["canga"], ["tecido por metro", "atacado", "suporte"], 0, False),
+    ("Praia", "Biquíni", "biquini feminino", ["biquini"], ["infantil", "bojo avulso", "atacado", "so calcinha", "calcinha avulsa"], 15, False),
+    ("Praia", "Maiô ou biquíni infantil", "maio infantil praia", ["maio|biquini", "infantil"], ["adulto", "ballet", "bale"], 0, False),
+    ("Praia", "Brinquedos de praia", "brinquedo de praia balde areia infantil", ["praia|areia", "balde|brinquedo|kit"], ["cinetica", "magica", "gato", "pet", "massinha"], 0, False),
+    ("Praia", "Cadeira de praia", "cadeira de praia", ["cadeira", "praia"], ["capa", "tecido", "bolsa para", "suporte", "infantil", "boneca", "refil", "lona"], 40, False),
+    ("Praia", "Guarda-sol", "guarda sol praia", ["guarda sol|guarda-sol"], ["suporte", "saca areia", "base", "capa", "mini", "tecido", "ponteira", "bebe"], 40, False),
+    ("Praia", "Bolsa de praia", "bolsa de praia grande", ["bolsa", "praia"], ["termica", "infantil", "chaveiro"], 0, False),
+    ("Calor", "Ventilador", "ventilador de mesa 40cm", ["ventilador"], ["mini", "portatil", "usb", "helice", "capa", "grade", "motor", "suporte", "pescoco", "peca", "controle"], 80, True),
+    ("Calor", "Climatizador de ar", "climatizador de ar", ["climatizador"], ["mini", "portatil usb", "usb", "filtro", "bomba", "capa", "controle", "gelo", "peca"], 200, True),
+    ("Calor", "Ar-condicionado portátil", "ar condicionado portatil 9000 btus", ["ar condicionado|ar-condicionado", "btu"], ["mini", "usb", "capa", "suporte", "controle", "mangueira", "filtro", "kit", "vedacao"], 900, True),
+    ("Calor", "Garrafa térmica", "garrafa termica inox", ["garrafa", "termica"], ["tampa", "capa", "escova", "borracha", "infantil"], 20, True),
+    ("Calor", "Bolsa térmica", "bolsa termica cooler praia", ["termica|cooler", "bolsa|cooler"], ["gel", "compressa", "colica", "adesivo", "computador", "notebook"], 0, False),
+    ("Viagem", "Mala de bordo", "mala de bordo 10kg", ["mala"], ["capa", "roda", "cadeado", "maternidade", "etiqueta", "infantil", "boneca", "balanca"], 80, False),
+    ("Viagem", "Organizador de mala", "organizador de mala kit", ["organizador", "mala"], ["porta malas", "porta-malas", "carro"], 0, False),
+    ("Viagem", "Necessaire de viagem", "necessaire de viagem", ["necessaire"], ["infantil", "escolar"], 0, False),
+    ("Viagem", "Almofada de pescoço", "almofada de pescoco viagem", ["almofada|travesseiro", "pescoco"], ["capa", "eletrica", "massage", "cervical"], 0, False),
+    ("Viagem", "Mochila de viagem", "mochila de viagem grande", ["mochila", "viagem"], ["infantil", "capa", "tatica"], 40, False),
+]
+
+
+def verao():
+    saida = os.path.join(RAIZ, "data", "verao.json")
+    anterior = {}
+    if os.path.exists(saida):
+        try:
+            anterior = {i["item"]: i.get("oferta") for i in json.load(open(saida, encoding="utf-8")).get("itens", [])}
+        except Exception:
+            pass
+    itens = []
+    for grupo, item, busca, obrig, proib, minimo, oficial in VERAO:
+        oferta, falhou = melhor(busca, obrig, proib, minimo, oficial, 20 if oficial else 50)
+        if oferta is None and falhou:
+            oferta = anterior.get(item)
+        itens.append({"grupo": grupo, "item": item, "prioridade": sem_acento(grupo), "oferta": oferta})
+        print("Verão:", item, "->", (oferta["preco"], oferta["nota"], oferta["vendas"], oferta["loja"], oferta["anuncio"][:80]) if oferta else "sem oferta")
+    if not any(i["oferta"] for i in itens):
+        print("Verão: nenhuma oferta hoje; mantendo o arquivo anterior.")
+        return
+    agora = datetime.now(base.BRT).strftime("%d/%m/%Y às %H:%M")
+    json.dump({"atualizado_em": agora, "itens": itens}, open(saida, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 
 def main():
@@ -125,3 +172,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+    verao()

@@ -283,6 +283,16 @@ def shopee_combina(nome, marca, linha, tamanho, qtd):
     return any(t == q or t in (q + "un", q + "u", q + "unidades") for t in toks)
 
 
+NOTA_MINIMA = 4.7
+
+
+def parece_internacional(nd):
+    """A API da Shopee não informa de onde o produto sai. Estes sinais costumam indicar vendedor
+    de fora do Brasil; na dúvida, o anúncio não entra nas listas nacionais."""
+    foto = (nd.get("imageUrl") or "").split("/file/")[-1]
+    return foto.startswith("cn-") or (nd.get("shopName") or "").strip().lower().endswith(".br")
+
+
 def shopee_melhor_oferta(marca, linha, tamanho, qtd):
     busca = f"{marca} {linha} {tamanho} {qtd}".replace('"', "").replace("&", "e")
     consulta = (
@@ -293,18 +303,29 @@ def shopee_melhor_oferta(marca, linha, tamanho, qtd):
     if not dados:
         return None
     nodes = ((dados.get("productOfferV2") or {}).get("nodes")) or []
-    bons = []
+    avaliados, sem_nota = [], []
     for nd in nodes:
         try:
             preco = float(nd.get("priceMin") or 0)
-        except ValueError:
+            nota = float(nd.get("ratingStar") or 0)  # nota do PRODUTO (não da loja); 0 = produto sem avaliação
+        except (TypeError, ValueError):
             continue
-        if preco > 0 and shopee_combina(nd.get("productName", ""), marca, linha, tamanho, qtd):
-            bons.append((preco, nd))
+        if preco <= 0 or parece_internacional(nd):
+            continue
+        if not shopee_combina(nd.get("productName", ""), marca, linha, tamanho, qtd):
+            continue
+        if nota >= NOTA_MINIMA:
+            avaliados.append((preco, nd))
+        elif nota == 0:
+            sem_nota.append((preco, nd))
+        # nota baixa fica de fora
+    # produto bem avaliado vem primeiro; sem avaliação só entra se não houver outro, e o site avisa
+    bons = avaliados or sem_nota
     if not bons:
         return None
     preco, nd = min(bons, key=lambda x: x[0])
-    return {"preco": preco, "link": nd.get("offerLink"), "imagem": nd.get("imageUrl"), "nota": nd.get("ratingStar"),
+    return {"preco": preco, "link": nd.get("offerLink"), "imagem": nd.get("imageUrl"),
+            "nota": round(float(nd.get("ratingStar") or 0), 1), "vendas": int(nd.get("sales") or 0),
             "loja": nd.get("shopName"), "anuncio": nd.get("productName")}
 
 
@@ -386,11 +407,13 @@ def montar():
         link_sp = campo(l, "Link Shopee")
         oferta = shopee_melhor_oferta(campo(l, "Marca") or "Pampers", linha_nome, tamanho, int(qtd))
         if oferta and oferta.get("link"):
-            lojas.append({"loja": "Shopee", "link": oferta["link"], "preco": oferta["preco"], "anuncio": oferta.get("anuncio")})
+            lojas.append({"loja": "Shopee", "link": oferta["link"], "preco": oferta["preco"], "anuncio": oferta.get("anuncio"),
+                          "nota": oferta.get("nota"), "vendas": oferta.get("vendas")})
         elif SHOPEE_FALHOU and pid in anterior and any(x["loja"] == "Shopee" for x in anterior[pid]["lojas"]):
             # a API falhou hoje: mantém a oferta de ontem em vez de sumir com ela
             antigo = next(x for x in anterior[pid]["lojas"] if x["loja"] == "Shopee")
-            lojas.append({"loja": "Shopee", "link": antigo["link"], "preco": antigo.get("preco"), "anuncio": antigo.get("anuncio")})
+            lojas.append({"loja": "Shopee", "link": antigo["link"], "preco": antigo.get("preco"), "anuncio": antigo.get("anuncio"),
+                          "nota": antigo.get("nota"), "vendas": antigo.get("vendas")})
         elif link_sp:
             lojas.append({"loja": "Shopee", "link": link_sp, "preco": None})
         oferta_pm = pague_menos_melhor_oferta(campo(l, "Marca") or "Pampers", linha_nome, tamanho, int(qtd))
