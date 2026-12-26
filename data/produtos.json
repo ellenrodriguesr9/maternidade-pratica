@@ -1,5 +1,5 @@
 {
- "atualizado_em": "25/12/2026 às 07:22",
+ "atualizado_em": "26/12/2026 às 07:12",
  "produtos": [
   {
    "id": "pampers-confort-sec-p-50",
@@ -541,7 +541,7 @@
     },
     {
      "loja": "Shopee",
-     "link": "https://s.shopee.com.br/4B2XUG7L8R",
+     "link": "https://s.shopee.com.br/5Av7r9MizW",
      "preco": 65.99,
      "anuncio": "Fralda Pampers Premium Care P 40 Unidades",
      "por_unidade": 1.6497
@@ -1247,7 +1247,7 @@
     },
     {
      "loja": "Shopee",
-     "link": "https://s.shopee.com.br/6fjsT5ehWJ",
+     "link": "https://s.shopee.com.br/70Mm2hxd9M",
      "preco": 35.99,
      "anuncio": "Fralda Descartável Infantil Supersec P 42 Unidades Pampers",
      "por_unidade": 0.8569
@@ -1960,7 +1960,7 @@
     },
     {
      "loja": "Shopee",
-     "link": "https://s.shopee.com.br/AAJkdmGNMM",
+     "link": "https://s.shopee.com.br/40jATNQC3t",
      "preco": 30.99,
      "anuncio": "Fralda Babysec Ultrasec Mega M com 38 unidades - 5 a 9,5kg",
      "por_unidade": 0.8155
@@ -4037,7 +4037,7 @@
    "linha": "Baby",
    "tamanho": "M",
    "quantidade": 50,
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258h-mx52bog3ap05d4",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259s-mx6hh10h493pc2",
    "esgotado": false,
    "lojas": [
     {
@@ -4327,7 +4327,7 @@
     },
     {
      "loja": "Shopee",
-     "link": "https://s.shopee.com.br/9Kkc3mD8xe",
+     "link": "https://s.shopee.com.br/50beUpve8v",
      "preco": 29.49,
      "anuncio": "Fralda Pampers Premium Care Recém Nascido RN+ (Até 6kg) 20 Unidades",
      "por_unidade": 1.4745
@@ -4655,7 +4655,7 @@
    "linha": "Shortinho",
    "tamanho": "XXG",
    "quantidade": 20,
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b3-mwkg86unp79q1d",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258t-ms0m7tdojqbs0b",
    "esgotado": false,
    "lojas": [
     {
@@ -4666,10 +4666,10 @@
     },
     {
      "loja": "Shopee",
-     "link": "https://s.shopee.com.br/9pgvqlI2w3",
-     "preco": 29.99,
-     "anuncio": "Fralda Babysec Ultrasec Shortinho Mega Tamanho XXG 20 Unidades Descartáveis",
-     "por_unidade": 1.4995
+     "link": "https://s.shopee.com.br/8fUyScMUIq",
+     "preco": 41.9,
+     "anuncio": "Fralda Babysec Ultrasec Shortinho XXG 20 Unidades",
+     "por_unidade": 2.095
     }
    ]
   },
@@ -4778,7 +4778,7 @@
    "linha": "Natural Care Pants",
    "tamanho": "XG",
    "quantidade": 22,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lv-mr61yojucl5181",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820la-mr61yojub6klfc",
    "esgotado": false,
    "lojas": [
     {
@@ -4808,10 +4808,10 @@
     },
     {
      "loja": "Shopee",
-     "link": "https://s.shopee.com.br/1gLCXCUvwC",
-     "preco": 120.0,
-     "anuncio": "Huggies Natural Care Pants XG 56",
-     "por_unidade": 2.1429
+     "link": "https://s.shopee.com.br/3g6GusNJse",
+     "preco": 109.9,
+     "anuncio": "Fralda Huggies Pants Premium Natural Care Xg Com 56 Unidades",
+     "por_unidade": 1.9625
     },
     {
      "loja": "Pague Menos",
@@ -5222,7 +5222,7 @@
    "linha": "Premium Care Pants",
    "tamanho": "P",
    "quantidade": 40,
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258m-ms58h2s0qakia5",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258o-mwtxrker9y507a",
    "esgotado": false,
    "lojas": [
     {
@@ -5230,6 +5230,13 @@
      "link": "https://meli.la/2upsVJs",
      "preco": null,
      "por_unidade": null
+    },
+    {
+     "loja": "Shopee",
+     "link": "https://s.shopee.com.br/4VfR3vPGLK",
+     "preco": 106.13,
+     "anuncio": "Fralda Pampers Premium Care Pants Tamanho P 40 Unidades",
+     "por_unidade": 2.6532
     }
    ]
   },
