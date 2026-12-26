@@ -25,507 +25,289 @@
 <style>
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:#F5EDE3;-webkit-font-smoothing:antialiased}
+body{margin:0;background:#F5EDE3;color:#3B2A20;font-family:'Nunito Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 a{color:#8A4E2C}a:hover{color:#5E3219}
-button{font-family:inherit;cursor:pointer}
-button:focus-visible,a:focus-visible{outline:3px solid #8A4E2C;outline-offset:2px}
-.chip{min-height:44px;padding:0 16px;border-radius:999px;font-size:15px;font-weight:700;border:2px solid #D9C3AE;background:#FFFFFF;color:#3B2A20}
-.chip[aria-pressed="true"]{border-color:#8A4E2C;background:#8A4E2C;color:#FFF8F0}
-.so-celular{display:none}
+button,input{font-family:inherit}button{cursor:pointer}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #B9774F;outline-offset:2px}
+h1,h2{font-family:Lora,serif;margin:0}
+[hidden]{display:none!important}
+.w{max-width:1180px;margin:0 auto;padding-left:24px;padding-right:24px}
+header{background:#3B2A20;color:#F5EDE3}
+.topo{display:grid;grid-template-columns:auto 1fr auto;grid-template-areas:"marca busca conta";gap:14px 24px;align-items:center;padding-top:16px;padding-bottom:16px}
+.marca{grid-area:marca;display:flex;align-items:center;gap:10px;color:#F5EDE3;text-decoration:none;font:700 22px Lora,serif}
+.marca i{width:38px;height:38px;flex:none;border-radius:11px;background:#E2B48C;color:#3B2A20;display:flex;align-items:center;justify-content:center;font:800 15px 'Nunito Sans',sans-serif}
+.busca{grid-area:busca;display:flex;align-items:center;gap:10px;background:#FFF;border-radius:12px;padding:0 6px 0 14px;height:52px;color:#8C7667;min-width:0}
+.busca input{flex:1;min-width:0;border:0;outline:0;background:transparent;font-size:16px;color:#3B2A20}
+.busca button{height:42px;padding:0 20px;border:0;border-radius:9px;background:#8A4E2C;color:#FFF8F0;font-weight:800;font-size:15px}
+.conta{grid-area:conta;display:flex;gap:8px}
+.conta a{display:flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;color:#F5EDE3;text-decoration:none;font-weight:800}
+.conta a.cheio{background:#E2B48C;color:#3B2A20}
+main{display:flex;flex-direction:column;gap:22px;padding-top:20px;padding-bottom:40px}
+.herois{display:grid;grid-template-columns:2fr 1fr;gap:14px}
+.heroi{background:#8A4E2C;color:#FFF8F0;border-radius:20px;padding:32px 36px;display:flex;flex-direction:column;justify-content:center;gap:10px;min-height:220px}
+.sobre{font-size:12.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+.heroi h1{font-size:40px;line-height:1.12}
+.heroi p{margin:0;font-size:16px;color:#F9EADD}
+.pilula{align-self:flex-start;margin-top:6px;display:inline-flex;align-items:center;gap:6px;min-height:46px;padding:0 20px;border-radius:999px;background:#FFF8F0;color:#8A4E2C;font-weight:800;text-decoration:none}
+.lado{display:grid;grid-template-rows:1fr 1fr;gap:14px}
+.lado a{border-radius:20px;padding:18px 20px;text-decoration:none;display:flex;flex-direction:column;justify-content:center;gap:4px}
+.lado strong{font:700 20px/1.25 Lora,serif}
+.lado .v{background:#3B2A20;color:#F5EDE3}.lado .v .sobre{color:#E2B48C}
+.lado .c{background:#E7EDDD;color:#2F4220}
+.caixa{background:#FFFBF6;border:1px solid #E6D5C3;border-radius:20px;padding:20px 24px 24px}
+.cats{display:grid;grid-template-columns:repeat(8,1fr);gap:16px 8px}
+.cats a,.cats button{display:flex;flex-direction:column;align-items:center;gap:7px;border:0;background:none;padding:0;color:#3B2A20;text-decoration:none;font-weight:700;font-size:13.5px;line-height:1.2;text-align:center}
+.cats span{width:68px;height:68px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.titulo{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px}
+.titulo h2{font-size:26px}
+.titulo .ver{margin-left:auto;font-weight:800;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.titulo h2.urg{display:flex;align-items:center;gap:8px;font:800 22px 'Nunito Sans',sans-serif;text-transform:uppercase;color:#B23A12}
+.relogio{display:inline-flex;align-items:center;gap:4px;font-weight:800}
+.relogio b{background:#3B2A20;color:#FFF;border-radius:6px;padding:4px 7px;font-size:16px;font-variant-numeric:tabular-nums;min-width:34px;text-align:center}
+.nota{margin:4px 0 12px;font-size:13.5px;color:#6E5A4D}
+.faixa{display:grid;grid-auto-flow:column;grid-auto-columns:200px;gap:12px;overflow-x:auto;padding-bottom:6px;scroll-snap-type:x proximity}
+.grade{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+.card{background:#FFF;border:1px solid #E6D5C3;border-radius:14px;overflow:hidden;display:flex;flex-direction:column;color:#3B2A20;text-decoration:none;scroll-snap-align:start;min-width:0}
+.card:hover{color:#3B2A20;border-color:#8A4E2C}
+.card .foto{aspect-ratio:1/1;background:#FFF;display:flex;align-items:center;justify-content:center;color:#C9B19B}
+.card .foto img{width:100%;height:100%;object-fit:contain}
+.card .txt{padding:8px 10px 12px;display:flex;flex-direction:column;gap:4px;background:#FFFBF6;flex:1}
+.selo{align-self:flex-start;font-size:10.5px;font-weight:800;border-radius:6px;padding:2px 6px;background:#B23A12;color:#FFF}
+.selo.verde{background:#E7EDDD;color:#3E5228}
+.nome{font-size:13px;line-height:1.3;height:34px;overflow:hidden}
+.preco{font:700 20px Lora,serif}
+.urgente .preco{color:#B23A12}
+.info{font-size:12px;color:#6E5A4D}
+.filtros{display:flex;gap:8px;overflow-x:auto;margin:10px 0 14px;padding:2px}
+.filtros button{flex:none;min-height:42px;padding:0 16px;border-radius:999px;border:1px solid #D9C3AE;background:#FFFBF6;color:#3B2A20;font-weight:700;font-size:14px}
+.filtros button[aria-pressed=true]{background:#3B2A20;border-color:#3B2A20;color:#F5EDE3}
+.respostas{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.respostas a{display:flex;align-items:center;gap:12px;background:#FFFBF6;border:1px solid #E6D5C3;border-radius:14px;padding:12px 14px;min-height:64px;text-decoration:none;color:#3B2A20;font-weight:700;font-size:15px;line-height:1.3}
+.respostas a span{flex:none;width:40px;height:40px;border-radius:10px;background:#EFE3D3;color:#8A4E2C;display:flex;align-items:center;justify-content:center}
+.respostas a em{font-style:normal;flex:1}
+.vipbox{background:#3B2A20;color:#F5EDE3;border-radius:20px;padding:24px;display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between}
+.vipbox h2{font-size:24px;max-width:560px}
+.vipbox ul{margin:10px 0 0;padding-left:18px;line-height:1.7;font-size:15px;color:#EADFD2}
+.vipbox .acao{display:flex;flex-direction:column;gap:8px;align-items:center}
+.vipbox .acao a{display:flex;align-items:center;justify-content:center;min-height:52px;padding:0 32px;border-radius:14px;background:#E2B48C;color:#3B2A20;font-weight:800;text-decoration:none}
+.publi{margin:0;font-size:12.5px;line-height:1.55;color:#6E5A4D}
+@media (max-width:980px){.grade{grid-template-columns:repeat(3,1fr)}.herois{grid-template-columns:1fr}.lado{grid-template-rows:none;grid-template-columns:1fr 1fr}}
 @media (max-width:760px){
-  .so-celular{display:inline-flex}
-  .topo-marca span{font-size:19px!important}
-  .nav-principal{display:none!important;width:100%;grid-template-columns:1fr 1fr;gap:8px!important;padding:6px 0 4px}
-  .nav-principal.aberto{display:grid!important}
-  .nav-principal a{display:flex!important;align-items:center;justify-content:center;text-align:center;min-height:50px;padding:8px 10px!important;border-radius:14px!important;background:#4A372B;color:#F5EDE3!important;font-size:15px}
-  .nav-principal a.nav-vip{background:#E2B48C;color:#3B2A20!important}
-  .nav-principal a.nav-planos{background:#8A4E2C!important;color:#FFF8F0!important}
+  .w{padding-left:14px;padding-right:14px}
+  .topo{grid-template-columns:1fr;grid-template-areas:"marca" "busca";gap:12px;padding-top:14px;padding-bottom:14px}
+  .conta{display:none}
+  .marca{font-size:19px}
+  .busca button{display:none}
+  main{gap:18px;padding-top:14px}
+  .heroi{padding:20px;min-height:0;border-radius:18px}
+  .heroi h1{font-size:25px;line-height:1.2}
+  .heroi p{font-size:14px}
+  .lado{display:none}
+  .caixa{padding:16px 14px;border-radius:18px}
+  .cats{grid-template-columns:repeat(4,1fr);gap:16px 4px}
+  .cats span{width:58px;height:58px}
+  .cats a,.cats button{font-size:12.5px}
+  .titulo h2{font-size:21px}
+  .titulo h2.urg{font-size:17px}
+  .faixa{grid-auto-columns:148px;gap:10px}
+  .grade{grid-template-columns:1fr 1fr;gap:10px}
+  .respostas{grid-template-columns:1fr}
+  .vipbox{padding:18px}.vipbox h2{font-size:21px}.vipbox .acao{width:100%}.vipbox .acao a{width:100%}
+}
+.barra{display:none}
+@media (max-width:760px){
+  .barra{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:#FFF;border-top:1px solid #E6D5C3;padding-bottom:env(safe-area-inset-bottom)}
+  .barra a{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;padding:8px 0 9px;font-size:12px;font-weight:800;color:#6E5A4D;text-decoration:none}
+  .barra a[aria-current]{color:#8A4E2C}
+  body{padding-bottom:calc(66px + env(safe-area-inset-bottom))}
 }
 </style>
 </head>
 <body>
-<div style="min-height: 100vh; background: #F5EDE3; color: #3B2A20; font-family: 'Nunito Sans', system-ui, sans-serif">
 
-  <header style="background: #3B2A20; color: #F5EDE3">
-    <div style="max-width: 1180px; margin: 0 auto; padding: 14px 24px; display: flex; flex-wrap: wrap; gap: 14px; align-items: center; justify-content: space-between">
-      <div class="topo-marca" style="display: flex; align-items: center; gap: 10px">
-        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#E2B48C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10z"></path></svg>
-        <span style="font-family: Lora, serif; font-size: 22px; font-weight: 700">Maternidade Prática</span>
-      </div>
-      <div class="so-celular" style="align-items: center; gap: 8px">
-        <a href="#vip" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 999px; background: #E2B48C; color: #3B2A20; font-weight: 800; font-size: 15px; text-decoration: none">Área VIP</a>
-        <button type="button" id="btn-menu" aria-expanded="false" aria-controls="menu-principal" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px; border-radius: 999px; border: 2px solid #E2B48C; background: transparent; color: #F5EDE3; font-weight: 800; font-size: 15px"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menu</button>
-      </div>
-      <nav id="menu-principal" class="nav-principal" aria-label="Principal" style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 15px; font-weight: 700">
-        <a href="#para-voce" style="color: #F5EDE3; text-decoration: none; padding: 10px 12px">Para você</a>
-        <a href="#maternidade" style="color: #F5EDE3; text-decoration: none; padding: 10px 12px">Maternidade</a>
-        <a href="#casa" style="color: #F5EDE3; text-decoration: none; padding: 10px 12px">Casa e rotina</a>
-        <a href="comparador.html" style="color: #F5EDE3; text-decoration: none; padding: 10px 12px">Comparador de preços</a>
-        <a href="#cuidar" style="color: #F5EDE3; text-decoration: none; padding: 10px 12px">Cuidar de você</a>
-        <a href="#vip" class="nav-vip" style="color: #E2B48C; text-decoration: none; padding: 10px 12px">Área VIP</a>
-        <a href="vip.html" style="color: #F5EDE3; text-decoration: none; padding: 10px 12px">Entrar</a>
-        <a href="#planos" class="nav-planos" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; background: #E2B48C; color: #3B2A20; text-decoration: none">Planos</a>
-      </nav>
-    </div>
-  </header>
-
-  <section style="max-width: 1180px; margin: 0 auto; padding: 48px 24px 32px; display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-start">
-    <div style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 16px; padding-top: 12px">
-      <h1 style="font-family: Lora, serif; font-size: clamp(34px, 4.6vw, 52px); line-height: 1.1; margin: 0; color: #3B2A20">Dicas, conselhos e os melhores preços para cada fase da sua maternidade.</h1>
-      <p style="font-size: 18px; line-height: 1.55; color: #5C463A; margin: 0">Da gestação à rotina da casa: conteúdo prático para mães que trabalham, cuidam do lar e querem facilitar o dia a dia. Conte quem você é e o site mostra primeiro o que faz sentido para você.</p>
-      <div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px">
-        <a href="#perfil" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 999px; background: #8A4E2C; color: #FFF8F0; font-weight: 800; text-decoration: none">Montar meu perfil</a>
-        <a href="comparador.html" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 999px; border: 2px solid #3B2A20; color: #3B2A20; font-weight: 800; text-decoration: none">Comparar preços de fraldas</a>
-      </div>
-    </div>
-
-    <form id="perfil" aria-label="Quem é você" style="flex: 1 1 460px; min-width: 0; background: #FFFBF6; border: 1px solid #D9C3AE; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 20px">
-      <div style="display: flex; flex-direction: column; gap: 4px">
-        <h2 style="font-family: Lora, serif; font-size: 24px; margin: 0">Conte quem você é</h2>
-        <p style="margin: 0; font-size: 14px; color: #6E5A4D">Leva 30 segundos. Você pode mudar quando quiser.</p>
-      </div>
-
-      <fieldset style="border: 0; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px">
-        <legend style="font-size: 13px; font-weight: 800; color: #6E5A4D; text-transform: uppercase; letter-spacing: 0.05em; padding: 0; margin-bottom: 10px">1. Em que fase você está?</legend>
-        <div style="display: flex; flex-wrap: wrap; gap: 8px">
-          <span data-chips="fase" style="display:contents"></span>
-        </div>
-      </fieldset>
-
-      <fieldset style="border: 0; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px">
-        <legend style="font-size: 13px; font-weight: 800; color: #6E5A4D; text-transform: uppercase; letter-spacing: 0.05em; padding: 0; margin-bottom: 10px">2. Como é a sua rotina? <span style="text-transform: none; font-weight: 600">(pode marcar mais de uma)</span></legend>
-        <div style="display: flex; flex-wrap: wrap; gap: 8px">
-          <span data-chips="rotinas" style="display:contents"></span>
-        </div>
-      </fieldset>
-
-      <fieldset style="border: 0; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px">
-        <legend style="font-size: 13px; font-weight: 800; color: #6E5A4D; text-transform: uppercase; letter-spacing: 0.05em; padding: 0; margin-bottom: 10px">3. O que te interessa? <span style="text-transform: none; font-weight: 600">(pode marcar mais de uma)</span></legend>
-        <div style="display: flex; flex-wrap: wrap; gap: 8px">
-          <span data-chips="interesses" style="display:contents"></span>
-        </div>
-      </fieldset>
-
-      <a href="#para-voce" style="display: flex; align-items: center; justify-content: center; min-height: 50px; border-radius: 14px; background: #3B2A20; color: #F5EDE3; font-weight: 800; font-size: 16px; text-decoration: none">Ver o que é para mim</a>
-      <p style="margin: 0; font-size: 13px; color: #6E5A4D">Na Área VIP, essas respostas também escolhem quais avisos de preço e achadinhos você recebe.</p>
+<header>
+  <div class="w topo">
+    <a class="marca" href="./"><i>MP</i>Maternidade Prática</a>
+    <form class="busca" id="form-busca" role="search">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      <input id="q" type="search" placeholder="O que você procura? Ex.: fralda M" aria-label="Buscar produto" autocomplete="off" enterkeyhint="search">
+      <button type="submit">Buscar</button>
     </form>
+    <nav class="conta" aria-label="Conta">
+      <a href="planos.html">Área VIP</a>
+      <a class="cheio" href="vip.html">Entrar</a>
+    </nav>
+  </div>
+</header>
+
+<main class="w">
+  <section id="sec-busca" hidden>
+    <p class="nota" id="busca-titulo" aria-live="polite" style="font-size:16px;font-weight:700"></p>
+    <div class="grade" id="resultados"></div>
   </section>
 
-  <section id="para-voce" style="background: #EFE3D6">
-    <div style="max-width: 1180px; margin: 0 auto; padding: 40px 24px; display: flex; flex-direction: column; gap: 20px">
-      <div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 10px">
-        <h2 style="font-family: Lora, serif; font-size: 32px; margin: 0">Para você</h2>
-        <span style="font-size: 14px; font-weight: 700; color: #6E3F22; background: #FFFBF6; border: 1px solid #D9C3AE; border-radius: 999px; padding: 8px 14px"><span id="resumo-perfil"></span></span>
+  <div id="inicio-blocos" style="display:flex;flex-direction:column;gap:inherit">
+    <div class="herois">
+      <div class="heroi">
+        <span class="sobre" id="comparado">Comparado todo dia</span>
+        <h1 id="heroi-titulo">Fraldas pelo menor preço do dia</h1>
+        <p>Preços das lojas num lugar só. Toque e compre direto na loja.</p>
+        <a class="pilula" href="comparador.html">Ver as fraldas <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
       </div>
-      <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px">
-        <span id="recomendados" style="display:contents"></span>
-      </div>
-    </div>
-  </section>
-
-  <section id="maternidade" style="max-width: 1180px; margin: 0 auto; padding: 48px 24px 24px; display: flex; flex-direction: column; gap: 20px">
-    <div style="display: flex; flex-direction: column; gap: 6px">
-      <h2 style="font-family: Lora, serif; font-size: 32px; margin: 0">Maternidade</h2>
-      <p style="margin: 0; font-size: 16px; color: #5C463A">Dicas e conselhos para cada fase, do positivo ao primeiro ano do bebê. <strong style="color: #6E3F22">Liberado por 7 dias no cadastro; depois, no VIP.</strong></p>
-    </div>
-    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 16px">
-      <div style="color: #3B2A20; background: #FFFBF6; border: 1px solid #D9C3AE; border-radius: 18px; padding: 22px; display: flex; flex-direction: column; gap: 10px">
-        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#8A4E2C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="2.5"></circle><path d="M9 21v-6c-1.5-.5-2-2-2-3.5C7 9 9 8 12 8s4.5 2 5 4c.6 2.6-1 5-3 5h-1v4"></path></svg>
-        <h3 style="font-family: Lora, serif; font-size: 22px; margin: 0">Gestação</h3>
-        <p style="margin: 0; font-size: 15px; line-height: 1.5; color: #5C463A">Semana a semana, exames, enxoval e preparo para o parto.</p>
-        <span style="font-weight: 800; color: #8A4E2C">Em breve</span>
-      </div>
-      <div style="color: #3B2A20; background: #FFFBF6; border: 1px solid #D9C3AE; border-radius: 18px; padding: 22px; display: flex; flex-direction: column; gap: 10px">
-        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#8A4E2C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10z"></path><path d="M9.5 12.5l1.8 1.8 3.4-3.6"></path></svg>
-        <h3 style="font-family: Lora, serif; font-size: 22px; margin: 0">Puerpério</h3>
-        <p style="margin: 0; font-size: 15px; line-height: 1.5; color: #5C463A">Recuperação, emoções, rede de apoio e os primeiros dias em casa.</p>
-        <span style="font-weight: 800; color: #8A4E2C">Em breve</span>
-      </div>
-      <div style="color: #3B2A20; background: #FFFBF6; border: 1px solid #D9C3AE; border-radius: 18px; padding: 22px; display: flex; flex-direction: column; gap: 10px">
-        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#8A4E2C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3h8l-1 4H9z"></path><path d="M9 7c-1.5 1.5-2 3-2 5v7a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2v-7c0-2-.5-3.5-2-5"></path><path d="M7 13h10"></path></svg>
-        <h3 style="font-family: Lora, serif; font-size: 22px; margin: 0">Amamentação</h3>
-        <p style="margin: 0; font-size: 15px; line-height: 1.5; color: #5C463A">Pega, livre demanda, ordenha, volta ao trabalho e introdução alimentar.</p>
-        <span style="font-weight: 800; color: #8A4E2C">Em breve</span>
-      </div>
-      <div style="color: #3B2A20; background: #FFFBF6; border: 1px solid #D9C3AE; border-radius: 18px; padding: 22px; display: flex; flex-direction: column; gap: 10px">
-        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#8A4E2C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="5"></circle><path d="M10 9h.01M14 9h.01M10.5 11.2c.9.6 2.1.6 3 0"></path><path d="M6 21c.8-3 3.2-5 6-5s5.2 2 6 5"></path></svg>
-        <h3 style="font-family: Lora, serif; font-size: 22px; margin: 0">Cuidados com o bebê</h3>
-        <p style="margin: 0; font-size: 15px; line-height: 1.5; color: #5C463A">Banho, sono, cólicas, vacinas, saltos de desenvolvimento e brincadeiras.</p>
-        <span style="font-weight: 800; color: #8A4E2C">Em breve</span>
-      </div>
-    </div>
-  </section>
-
-  <section id="casa" style="max-width: 1180px; margin: 0 auto; padding: 32px 24px 24px; display: flex; flex-direction: column; gap: 20px">
-    <div style="display: flex; flex-direction: column; gap: 6px">
-      <h2 style="font-family: Lora, serif; font-size: 32px; margin: 0">Casa e rotina</h2>
-      <p style="margin: 0; font-size: 16px; color: #5C463A">Para a mãe que trabalha, cuida da casa e quer um dia a dia mais leve. <strong style="color: #6E3F22">Liberado por 7 dias no cadastro; depois, no VIP.</strong></p>
-    </div>
-    <a href="casa.html" style="display: flex; flex-wrap: wrap; gap: 14px; align-items: center; justify-content: space-between; background: #3B2A20; color: #F5EDE3; border-radius: 18px; padding: 20px 22px; text-decoration: none">
-      <span style="display: flex; flex-direction: column; gap: 4px; max-width: 640px">
-        <span style="font-size: 12px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: #E2B48C">Grátis · feito com a nossa pesquisa</span>
-        <span style="font-family: Lora, serif; font-size: 22px; font-weight: 700">O que comprar primeiro, cronograma de limpeza, dividir as contas e mais</span>
-        <span style="font-size: 15px; color: #E8DCCE">Respostas com fontes confiáveis e os itens da casa com o menor preço do dia.</span>
-      </span>
-      <span style="display: inline-flex; align-items: center; min-height: 46px; padding: 0 18px; border-radius: 999px; background: #E2B48C; color: #3B2A20; font-weight: 800">Ver respostas e preços</span>
-    </a>
-    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 16px">
-      <div style="color: #3B2A20; background: #E7EDDD; border: 1px solid #C9D4B8; border-radius: 18px; padding: 22px; display: flex; flex-direction: column; gap: 10px">
-        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#556B3A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"></rect><path d="M8 8h8M8 12h8M8 16h5"></path></svg>
-        <h3 style="font-family: Lora, serif; font-size: 22px; margin: 0">Organização</h3>
-        <p style="margin: 0; font-size: 15px; line-height: 1.5; color: #4A5638">Cronogramas, armários, quarto do bebê e a casa sem bagunça acumulada.</p>
-        <span style="font-weight: 800; color: #556B3A">Em breve</span>
-      </div>
-      <div style="color: #3B2A20; background: #E7EDDD; border: 1px solid #C9D4B8; border-radius: 18px; padding: 22px; display: flex; flex-direction: column; gap: 10px">
-        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#556B3A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6v4H9z"></path><path d="M8 7h8l1 14H7z"></path><path d="M10 12h4"></path></svg>
-        <h3 style="font-family: Lora, serif; font-size: 22px; margin: 0">Limpeza</h3>
-        <p style="margin: 0; font-size: 15px; line-height: 1.5; color: #4A5638">Faxina rápida, produtos que valem a pena e limpeza segura com bebê em casa.</p>
-        <span style="font-weight: 800; color: #556B3A">Em breve</span>
-      </div>
-      <div style="color: #3B2A20; background: #E7EDDD; border: 1px solid #C9D4B8; border-radius: 18px; padding: 22px; display: flex; flex-direction: column; gap: 10px">
-        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#556B3A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>
-        <h3 style="font-family: Lora, serif; font-size: 22px; margin: 0">Rotina da mãe que trabalha</h3>
-        <p style="margin: 0; font-size: 15px; line-height: 1.5; color: #4A5638">Planejamento da semana, marmitas, divisão de tarefas e tempo para você.</p>
-        <span style="font-weight: 800; color: #556B3A">Em breve</span>
-      </div>
-      <div style="color: #3B2A20; background: #E7EDDD; border: 1px solid #C9D4B8; border-radius: 18px; padding: 22px; display: flex; flex-direction: column; gap: 10px">
-        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#556B3A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"></path><path d="M5 10v10h14V10"></path><path d="M10 20v-5h4v5"></path></svg>
-        <h3 style="font-family: Lora, serif; font-size: 22px; margin: 0">Decoração</h3>
-        <p style="margin: 0; font-size: 15px; line-height: 1.5; color: #4A5638">Ideias simples e baratas para deixar a casa e o quarto do bebê aconchegantes.</p>
-        <span style="font-weight: 800; color: #556B3A">Em breve</span>
-      </div>
-    </div>
-  </section>
-
-  
-
-  <section id="comparador" style="max-width: 1180px; margin: 0 auto; padding: 32px 24px">
-    <div style="background: #3B2A20; color: #F5EDE3; border-radius: 24px; padding: 32px; display: flex; flex-direction: column; gap: 18px">
-      <div style="display: flex; flex-direction: column; gap: 6px">
-        <h2 style="font-family: Lora, serif; font-size: 32px; margin: 0">Comparador de preços</h2>
-        <p style="margin: 0; font-size: 16px; color: #E8D8C8">Todo dia comparo Shopee, Mercado Livre, Amazon e Pague Menos e mostro onde está mais barato.</p>
-      </div>
-      <div style="display: flex; flex-wrap: wrap; gap: 10px">
-        <a href="comparador.html" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border-radius: 999px; background: #E2B48C; color: #3B2A20; font-weight: 800; text-decoration: none">Fraldas</a>
-        <span style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; border: 2px dashed #8C7262; color: #D9C3AE; font-weight: 700">Lenços e higiene · em breve</span>
-        <span style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; border: 2px dashed #8C7262; color: #D9C3AE; font-weight: 700">Enxoval · em breve</span>
-        <span style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; border: 2px dashed #8C7262; color: #D9C3AE; font-weight: 700">Banho · em breve</span>
-        <span style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; border: 2px dashed #8C7262; color: #D9C3AE; font-weight: 700">Móveis do bebê · em breve</span>
-        <span style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; border: 2px dashed #8C7262; color: #D9C3AE; font-weight: 700">Limpeza · em breve</span>
-        <span style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; border: 2px dashed #8C7262; color: #D9C3AE; font-weight: 700">Organização · em breve</span>
-        <span style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 999px; border: 2px dashed #8C7262; color: #D9C3AE; font-weight: 700">Decoração · em breve</span>
-      </div>
-      <a href="comparador.html" style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 14px; background: #F5EDE3; color: #3B2A20; font-weight: 800; text-decoration: none">Comparar fraldas agora</a>
-    </div>
-  </section>
-
-  <section id="cuidar" style="background: #ECE7F1">
-    <div style="max-width: 1180px; margin: 0 auto; padding: 48px 24px; display: flex; flex-direction: column; gap: 24px">
-      <div style="display: flex; flex-direction: column; gap: 6px">
-        <h2 style="font-family: Lora, serif; font-size: 32px; margin: 0; color: #3A2F4A">Cuidar de você</h2>
-        <p style="margin: 0; font-size: 16px; color: #574A68">A mãe também precisa de cuidado. Uma mensagem por dia, pensada para a sua fase.</p>
-      </div>
-
-      <div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
-
-        <article style="flex: 1 1 340px; min-width: 0; background: #5B4B7A; color: #F7F3FB; border-radius: 22px; padding: 26px; display: flex; flex-direction: column; gap: 14px">
-          <div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: space-between">
-            <span style="font-size: 12px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: #3A2F4A; background: #E2B48C; border-radius: 999px; padding: 5px 10px">VIP · Mensagem do dia</span>
-            <span style="font-size: 13px; font-weight: 700; color: #D8CDE6">Para: <span id="nome-fase"></span></span>
-          </div>
-          <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#E2B48C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h4v4c0 3-2 5-4 6M15 7h4v4c0 3-2 5-4 6"></path></svg>
-          <p style="margin: 0; font-family: Lora, serif; font-size: 22px; line-height: 1.45"><span id="mensagem-dia"></span></p>
-          <p style="margin: 0; font-size: 14px; color: #D8CDE6">Ellen · Maternidade Prática</p>
-          <p style="margin: 0; font-size: 13px; color: #CFC3DE; border-top: 1px solid #7A6A98; padding-top: 12px">Uma mensagem nova por dia, escolhida pela fase do seu perfil. Volte amanhã para a próxima.</p>
-          <p style="margin: 0; font-size: 13px; color: #E9E1F2">Se precisar de ajuda agora, ligue <strong>188</strong> (CVV, 24 horas, gratuito).</p>
-        </article>
-
-      </div>
-    </div>
-  </section>
-
-  <section id="vip" style="max-width: 1180px; margin: 0 auto; padding: 32px 24px 48px">
-    <div style="background: #FFFBF6; border: 2px solid #E2B48C; border-radius: 24px; padding: 32px; display: flex; flex-wrap: wrap; gap: 28px; align-items: center">
-      <div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
-        <span style="align-self: flex-start; font-size: 12px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: #6E3F22; background: #F3E2CF; border-radius: 999px; padding: 6px 12px">Área VIP</span>
-        <h2 style="font-family: Lora, serif; font-size: 30px; margin: 0">Avisos só do que interessa para a sua fase</h2>
-        <p style="margin: 0; font-size: 16px; line-height: 1.55; color: #5C463A">No plano grátis você vê o menor preço. No VIP você vê o menor preço e ainda recebe os cupons de desconto das lojas, com avisos só do que interessa para a sua fase.</p>
-      </div>
-      <ul style="flex: 1 1 320px; min-width: 0; margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 12px; font-size: 16px">
-        <li style="display: flex; gap: 10px; align-items: flex-start"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#556B3A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg>Alerta de preço do que você escolher</li>
-        <li style="display: flex; gap: 10px; align-items: flex-start"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#556B3A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg>"Hora de estocar" quando o preço está no menor nível</li>
-        <li style="display: flex; gap: 10px; align-items: flex-start"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#556B3A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg>Cupons e achadinhos revisados por mim</li>
-        <li style="display: flex; gap: 10px; align-items: flex-start"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#556B3A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg>Mensagem do dia para a sua fase</li>
-        <li style="display: flex; gap: 10px; align-items: flex-start"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#556B3A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg>Notificações no celular, pelo app</li>
-        <li style="margin-top: 6px"><a href="#planos" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 14px; background: #8A4E2C; color: #FFF8F0; font-weight: 800; text-decoration: none">Conhecer os planos</a></li>
-        <li style="font-size: 14px; color: #6E5A4D">Depois, apenas R$ 9,90 por mês. Cancele quando quiser.</li>
-      </ul>
-    </div>
-
-    <div style="margin-top: 28px; background: #8A4E2C; color: #FFF8F0; border-radius: 24px; padding: 28px; display: flex; flex-wrap: wrap; gap: 24px; align-items: center">
-      <div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
-        <span style="align-self: flex-start; font-size: 12px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: #3B2A20; background: #E2B48C; border-radius: 999px; padding: 6px 12px">Teste grátis</span>
-        <h3 style="font-family: Lora, serif; font-size: 30px; margin: 0; line-height: 1.2">Teste o VIP por 7 dias. Depois, apenas R$ 9,90 por mês.</h3>
-        <p style="margin: 0; font-size: 16px; line-height: 1.5; color: #F3E2CF">Acesso a todas as ferramentas, por menos do que um pacote de fraldas.</p>
-        <a href="#planos" style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 50px; padding: 0 26px; border-radius: 14px; background: #FFF8F0; color: #3B2A20; font-weight: 800; text-decoration: none">Escolher meu plano</a>
-        <span style="font-size: 13px; color: #E8D8C8">Cancele quando quiser.</span>
-      </div>
-      <ul style="flex: 1 1 380px; min-width: 0; margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 10px 16px; font-size: 15px; font-weight: 700">
-        <li>✓ Cupons de desconto</li>
-        <li>✓ Alerta de preço</li>
-        <li>✓ Hora de estocar</li>
-        <li>✓ Alerta de troca de tamanho</li>
-        <li>✓ Calculadora de fraldas</li>
-        <li>✓ Economia estimada</li>
-        <li>✓ Achadinhos revisados</li>
-        <li>✓ Dicas por fase</li>
-        <li>✓ Marcos do desenvolvimento</li>
-        <li>✓ Diário do bebê</li>
-        <li>✓ Mensagem do dia</li>
-        <li>✓ Cronograma de limpeza</li>
-        <li>✓ Cardápio com lista de compras</li>
-        <li>✓ Planner da mãe</li>
-      </ul>
-    </div>
-
-    <div id="planos" style="margin-top: 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px">
-      <article style="background: #FFFBF6; border: 2px solid #D9C3AE; border-radius: 22px; padding: 26px; display: flex; flex-direction: column; gap: 12px">
-        <span style="font-size: 13px; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase; color: #6E5A4D">Plano mensal</span>
-        <div style="display: flex; align-items: baseline; gap: 6px"><span style="font-family: Lora, serif; font-size: 44px; font-weight: 700">R$ 9,90</span><span style="font-size: 16px; color: #6E5A4D; font-weight: 700">/mês</span></div>
-        <p style="margin: 0; font-size: 15px; line-height: 1.5; color: #5C463A">7 dias grátis para testar. Depois, cobrado todo mês. Cancele quando quiser.</p>
-        <ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 6px; font-size: 15px">
-          <li>Todas as ferramentas VIP</li>
-          <li>Sem fidelidade</li>
-        </ul>
-        <a href="https://pay.hotmart.com/I109138344O?off=ytke5ffr&amp;checkoutMode=10" target="_blank" rel="noopener" data-plano="mensal" style="margin-top: auto; display: flex; align-items: center; justify-content: center; min-height: 50px; border-radius: 14px; border: 2px solid #8A4E2C; color: #8A4E2C; font-weight: 800; text-decoration: none">Testar 7 dias grátis</a>
-      </article>
-      <article style="position: relative; background: #FFFBF6; border: 3px solid #8A4E2C; border-radius: 22px; padding: 26px; display: flex; flex-direction: column; gap: 12px">
-        <span style="position: absolute; top: -14px; right: 20px; font-size: 12px; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase; color: #FFF8F0; background: #556B3A; border-radius: 999px; padding: 6px 12px">Mais vantajoso</span>
-        <span style="font-size: 13px; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase; color: #6E3F22">Plano anual</span>
-        <div style="display: flex; align-items: baseline; gap: 6px"><span style="font-family: Lora, serif; font-size: 44px; font-weight: 700">R$ 89,90</span><span style="font-size: 16px; color: #6E5A4D; font-weight: 700">/ano</span></div>
-        <p style="margin: 0; font-size: 15px; line-height: 1.5; color: #5C463A">Equivale a <strong>R$ 7,49 por mês</strong>. Você economiza R$ 28,90 em relação ao mensal. Também com 7 dias grátis.</p>
-        <ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 6px; font-size: 15px">
-          <li>Todas as ferramentas VIP</li>
-          <li>Um pagamento por ano, sem se preocupar</li>
-        </ul>
-        <a href="https://pay.hotmart.com/I109138344O?off=fkj2wpl9&amp;checkoutMode=10" target="_blank" rel="noopener" data-plano="anual" style="margin-top: auto; display: flex; align-items: center; justify-content: center; min-height: 50px; border-radius: 14px; background: #8A4E2C; color: #FFF8F0; font-weight: 800; text-decoration: none">Testar 7 dias grátis</a>
-      </article>
-    </div>
-
-    <h3 style="font-family: Lora, serif; font-size: 26px; margin: 36px 0 16px">Grátis ou VIP?</h3>
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px">
-<article style="background:#FFFBF6;border:1px solid #D9C3AE;border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:12px">
-  <div><span style="font-size:13px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:#6E5A4D">Grátis</span><div style="font-size:14px;color:#6E5A4D;margin-top:4px">Para sempre</div></div>
-  <ul style="margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:15px;line-height:1.4"><li style="display:flex;gap:8px;align-items:flex-start"><span style="font-weight:800;color:#556B3A">✓</span><span style="">Comparador com o menor preço e todos os links</span></li><li style="display:flex;gap:8px;align-items:flex-start"><span style="font-weight:800;color:#556B3A">✓</span><span style="">Perfil por fase e rotina</span></li><li style="display:flex;gap:8px;align-items:flex-start"><span style="font-weight:800;color:#B9A491">–</span><span style="color:#8C7262">Dicas de maternidade, casa e rotina</span></li><li style="display:flex;gap:8px;align-items:flex-start"><span style="font-weight:800;color:#556B3A">✓</span><span style="">Aviso de cupom (sem o código)</span></li><li style="display:flex;gap:8px;align-items:flex-start"><span style="font-weight:800;color:#B9A491">–</span><span style="color:#8C7262">Alertas de preço, hora de estocar e troca de tamanho</span></li><li style="display:flex;gap:8px;align-items:flex-start"><span style="font-weight:800;color:#B9A491">–</span><span style="color:#8C7262">Calculadora, economia estimada, marcos e diário do bebê</span></li><li style="display:flex;gap:8px;align-items:flex-start"><span style="font-weight:800;color:#B9A491">–</span><span style="color:#8C7262">Mensagem do dia, cronogramas, cardápio e planner</span></li></ul>
-</article>
-<article style="background:#FFFBF6;border:2px solid #C9D4B8;border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:12px">
-  <div><span style="font-size:13px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:#556B3A">Primeiros 7 dias</span><div style="font-size:14px;color:#6E5A4D;margin-top:4px">Tudo do VIP liberado para testar</div></div>
-  <ul style="margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:15px;line-height:1.4"><li style="display:flex;gap:8px;align-items:flex-start"><span style="font-weight:800;color:#556B3A">✓</span><span style="">Comparador com o menor preço e todos os links</span></li><li style="display:flex;gap:8px;align-items:flex-start"><span style="font-weight:800;color:#556B3A">✓</span><span style="">Perfil por fase e rotina</span></li><li style="display:flex;gap:8px;align-items:flex-start"><span style="font-weight:800;color:#556B3A">✓</span><span style="">Dicas de maternidade, casa e rotina</span></li><li style="display:flex;gap:8px;align-items:flex-start"><span style="font-weight:800;color:#556B3A">✓</span><span style="">Cupons com código para copiar</span></li><li style="display:flex;gap:8px;align-items:flex-start"><span style="font-weight:800;color:#556B3A">✓</span><span style="">Alertas de preço, hora de estocar e troca de tamanho</span></li><li style="display:flex;gap:8px;align-items:flex-start"><span style="font-weight:800;color:#556B3A">✓</span><span style="">Calculadora, economia estimada, marcos e diário do bebê</span></li><li style="display:flex;gap:8px;align-items:flex-start"><span style="font-weight:800;color:#556B3A">✓</span><span style="">Mensagem do dia, cronogramas, cardápio e planner</span></li></ul>
-</article>
-<article style="background:#FFFBF6;border:3px solid #8A4E2C;border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:12px">
-  <div><span style="font-size:13px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:#6E3F22">VIP</span><div style="font-size:14px;color:#6E5A4D;margin-top:4px">R$ 9,90/mês ou R$ 89,90/ano</div></div>
-  <ul style="margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:15px;line-height:1.4"><li style="display:flex;gap:8px;align-items:flex-start"><span style="font-weight:800;color:#556B3A">✓</span><span style="">Comparador com o menor preço e todos os links</span></li><li style="display:flex;gap:8px;align-items:flex-start"><span style="font-weight:800;color:#556B3A">✓</span><span style="">Perfil por fase e rotina</span></li><li style="display:flex;gap:8px;align-items:flex-start"><span style="font-weight:800;color:#556B3A">✓</span><span style="">Dicas de maternidade, casa e rotina</span></li><li style="display:flex;gap:8px;align-items:flex-start"><span style="font-weight:800;color:#556B3A">✓</span><span style="">Cupons com código para copiar</span></li><li style="display:flex;gap:8px;align-items:flex-start"><span style="font-weight:800;color:#556B3A">✓</span><span style="">Alertas de preço, hora de estocar e troca de tamanho</span></li><li style="display:flex;gap:8px;align-items:flex-start"><span style="font-weight:800;color:#556B3A">✓</span><span style="">Calculadora, economia estimada, marcos e diário do bebê</span></li><li style="display:flex;gap:8px;align-items:flex-start"><span style="font-weight:800;color:#556B3A">✓</span><span style="">Mensagem do dia, cronogramas, cardápio e planner</span></li></ul>
-</article>
-</div>
-
-    <h3 style="font-family: Lora, serif; font-size: 26px; margin: 36px 0 16px">Tudo o que a assinatura inclui</h3>
-    <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px">
-      <div style="background: #FFFBF6; border: 1px solid #D9C3AE; border-radius: 18px; padding: 20px; display: flex; flex-direction: column; gap: 10px">
-        <span style="align-self: flex-start; font-size: 12px; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase; color: #FFF8F0; background: #6E3F22; border-radius: 999px; padding: 5px 10px">Economia</span>
-        <ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 8px; font-size: 15px; line-height: 1.4">
-          <li><strong>Alerta de preço</strong> do que você usa</li>
-          <li><strong>Hora de estocar</strong> quando o preço está no menor nível</li>
-          <li><strong>Cupons de desconto das lojas</strong>, com o código para copiar</li>
-          <li><strong>Achadinhos</strong> revisados por mim</li>
-          <li><strong>Calculadora de fraldas</strong>: quanto você vai usar e gastar</li>
-          <li><strong>Alerta de troca de tamanho</strong> antes da fralda apertar</li>
-          <li><strong>Sua economia estimada</strong> no mês e desde que assinou</li>
-        </ul>
-      </div>
-      <div style="background: #FFFBF6; border: 1px solid #D9C3AE; border-radius: 18px; padding: 20px; display: flex; flex-direction: column; gap: 10px">
-        <span style="align-self: flex-start; font-size: 12px; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase; color: #FFF8F0; background: #8A4E2C; border-radius: 999px; padding: 5px 10px">Bebê</span>
-        <ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 8px; font-size: 15px; line-height: 1.4">
-          <li><strong>Marcos do desenvolvimento</strong> mês a mês, com o que esperar e brincadeiras</li>
-          <li><strong>Diário do bebê</strong> para guardar as primeiras vezes, com foto e data</li>
-        </ul>
-      </div>
-      <div style="background: #E7EDDD; border: 1px solid #C9D4B8; border-radius: 18px; padding: 20px; display: flex; flex-direction: column; gap: 10px">
-        <span style="align-self: flex-start; font-size: 12px; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase; color: #FFFFFF; background: #556B3A; border-radius: 999px; padding: 5px 10px">Casa e rotina</span>
-        <ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 8px; font-size: 15px; line-height: 1.4; color: #3B2A20">
-          <li><strong>Cronograma de limpeza</strong> do mês para imprimir</li>
-          <li><strong>Cardápio da semana</strong> com lista de compras</li>
-          <li><strong>Planner da mãe</strong>: rotina, consultas e contas</li>
-        </ul>
-      </div>
-      <div style="background: #ECE7F1; border: 1px solid #D6CCE2; border-radius: 18px; padding: 20px; display: flex; flex-direction: column; gap: 10px">
-        <span style="align-self: flex-start; font-size: 12px; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase; color: #FFFFFF; background: #5B4B7A; border-radius: 999px; padding: 5px 10px">Para você</span>
-        <ul style="margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 8px; font-size: 15px; line-height: 1.4; color: #3A2F4A">
-          <li><strong>Mensagem do dia</strong> para a sua fase</li>
-          <li><strong>Biblioteca VIP</strong> com meus ebooks e planilhas <span style="color: #6A5D7A">(em breve)</span></li>
-        </ul>
+      <div class="lado">
+        <a class="v" href="planos.html"><span class="sobre">Área VIP</span><strong>Cupons de desconto para copiar</strong><span>7 dias grátis, depois R$ 9,90/mês</span></a>
+        <a class="c" href="casa.html"><span class="sobre">Grátis · Casa e rotina</span><strong>O que comprar primeiro na casa nova</strong><span>Com fontes e os menores preços</span></a>
       </div>
     </div>
 
-    <div style="margin-top: 24px; background: #ECE7F1; border: 1px solid #D6CCE2; border-radius: 22px; padding: 24px; display: flex; flex-wrap: wrap; gap: 18px; align-items: center; justify-content: space-between">
-      <div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 6px">
-        <span style="align-self: flex-start; font-size: 12px; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase; color: #FFFFFF; background: #5B4B7A; border-radius: 999px; padding: 5px 10px">Parceria · Publicidade</span>
-        <h4 style="font-family: Lora, serif; font-size: 22px; margin: 6px 0 0; color: #3A2F4A">Frutaê Derm: Sérum Vitamina C + Ácido Hialurônico</h4>
-        <p style="margin: 0; font-size: 15px; line-height: 1.5; color: #574A68">Um cuidado com a pele para a rotina corrida de mãe. Indicação da Ellen, marca parceira.</p>
+    <section class="caixa" aria-label="Categorias"><div class="cats"><a href="comparador.html"><span style="background:#F3E2CF;color:#8A4E2C"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16v3a8 8 0 0 1-16 0z"/><path d="M8 7v2M16 7v2"/></svg></span>Fraldas</a><a href="casa.html#casa-nova"><span style="background:#E7EDDD;color:#556B3A"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></span>Casa nova</a><a href="casa.html#limpeza"><span style="background:#E3EDF2;color:#2F5E73"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 21h10"/><path d="M9 21V11h6v10"/><path d="M10 11V6l4-3v8"/></svg></span>Limpeza</a><button type="button" data-ir="organizar"><span style="background:#F6E9E1;color:#8A4E2C"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="6" rx="1"/><rect x="3" y="14" width="18" height="6" rx="1"/><path d="M10 7h4M10 17h4"/></svg></span>Organização</button><button type="button" data-ir="cozinha"><span style="background:#F8EEDB;color:#8A5A12"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11h16v2a6 6 0 0 1-6 6h-4a6 6 0 0 1-6-6z"/><path d="M8 7c0-1.5 1-1.5 1-3M12 7c0-1.5 1-1.5 1-3M16 7c0-1.5 1-1.5 1-3"/></svg></span>Cozinha</button><button type="button" data-ir="filhos"><span style="background:#ECE7F1;color:#5B4578"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="7" r="3"/><path d="M6 21v-2a6 6 0 0 1 12 0v2"/></svg></span>Filhos</button><a href="vip.html"><span style="background:#F7E1DA;color:#B23A12"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8a2 2 0 0 0 0 4v4h18v-4a2 2 0 0 1 0-4V4H3z"/><path d="M13 4v16" stroke-dasharray="2 2"/></svg></span>Cupons VIP</a><a href="para-voce.html"><span style="background:#EFE6DA;color:#3B2A20"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10z"/></svg></span>Para você</a></div></section>
+
+    <section class="caixa" id="sec-ofertas">
+      <div class="titulo">
+        <h2 class="urg"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> Ofertas do dia</h2>
+        <span class="relogio" role="timer" aria-label="Tempo até a próxima comparação de preços"><b id="h">--</b>:<b id="m">--</b>:<b id="s">--</b></span>
+        <a class="ver" href="comparador.html">Ver tudo</a>
       </div>
-      <a href="https://b4.app/a0gP0JiX" target="_blank" rel="sponsored noopener" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 14px; background: #5B4B7A; color: #FFFFFF; font-weight: 800; text-decoration: none">Conhecer o sérum</a>
-    </div>
+      <p class="nota">Tempo até a próxima comparação de preços.</p>
+      <div class="faixa" id="ofertas"></div>
+    </section>
 
-    <div style="display: flex; flex-wrap: wrap; gap: 20px; margin-top: 24px; align-items: flex-start">
-      <div style="flex: 1.2 1 420px; min-width: 0; background: #FFFBF6; border: 2px solid #E2B48C; border-radius: 22px; padding: 24px; display: flex; flex-direction: column; gap: 16px">
-        <div style="display: flex; flex-direction: column; gap: 4px">
-          <span style="align-self: flex-start; font-size: 12px; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase; color: #6E3F22; background: #F3E2CF; border-radius: 999px; padding: 5px 10px">Prévia VIP</span>
-          <h4 style="font-family: Lora, serif; font-size: 22px; margin: 6px 0 0">Calculadora de fraldas</h4>
-          <p style="margin: 0; font-size: 14px; color: #6E5A4D">Qual a idade do seu bebê?</p>
-        </div>
-        <div style="display: flex; flex-wrap: wrap; gap: 8px">
-          <span data-chips="idade" style="display:contents"></span>
-        </div>
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 12px">
-          <div style="background: #F5EDE3; border-radius: 14px; padding: 14px"><div style="font-size: 13px; color: #6E5A4D; font-weight: 700">Trocas por dia</div><div style="font-family: Lora, serif; font-size: 28px; font-weight: 700"><span id="calc-trocas"></span></div></div>
-          <div style="background: #F5EDE3; border-radius: 14px; padding: 14px"><div style="font-size: 13px; color: #6E5A4D; font-weight: 700">Fraldas por mês</div><div style="font-family: Lora, serif; font-size: 28px; font-weight: 700"><span id="calc-mes"></span></div></div>
-          <div style="background: #F5EDE3; border-radius: 14px; padding: 14px"><div style="font-size: 13px; color: #6E5A4D; font-weight: 700">Tamanho mais comum</div><div style="font-family: Lora, serif; font-size: 28px; font-weight: 700"><span id="calc-tam"></span></div></div>
-        </div>
-        <p style="margin: 0; font-size: 14px; line-height: 1.5; color: #5C463A">Na versão completa, a calculadora usa o menor preço de hoje do comparador e mostra quanto você vai gastar no mês e quanto economizou. As quantidades são uma média; o tamanho certo depende do peso do bebê e da marca.</p>
+    <section id="sec-casa" style="scroll-margin-top:12px">
+      <div class="titulo"><h2>Para a sua casa</h2><a class="ver" href="casa.html#itens">Ver tudo</a></div>
+      <div class="filtros" role="group" aria-label="Filtrar">
+        <button type="button" data-g="todos" aria-pressed="true">Todos</button>
+        <button type="button" data-g="essencial" aria-pressed="false">Compre primeiro</button>
+        <button type="button" data-g="organizar" aria-pressed="false">Organização</button>
+        <button type="button" data-g="cozinha" aria-pressed="false">Cozinha</button>
+        <button type="button" data-g="limpeza" aria-pressed="false">Limpeza</button>
+        <button type="button" data-g="filhos" aria-pressed="false">Filhos</button>
       </div>
+      <div class="grade" id="casa-itens"></div>
+    </section>
 
-      <div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
-        <div style="background: #3B2A20; color: #F5EDE3; border-radius: 16px; padding: 18px; display: flex; flex-direction: column; gap: 4px">
-          <span style="font-size: 13px; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase; color: #E2B48C">Sua economia estimada em dezembro</span>
-          <span style="font-family: Lora, serif; font-size: 34px; font-weight: 700">R$ 47,20</span>
-          <span style="font-size: 14px; color: #E8D8C8">em 4 compras pelo site, comparando com a média das outras lojas. Desde que assinou: R$ 186,90.</span>
-          <span style="font-size: 12px; color: #BFA894">Valores de exemplo. A estimativa considera os cliques no comparador.</span>
-        </div>
-        <span style="font-size: 13px; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase; color: #6E5A4D">Exemplos de avisos no celular</span>
-        <div style="background: #FFFFFF; border: 1px solid #D9C3AE; border-radius: 16px; padding: 16px; display: flex; gap: 12px; align-items: flex-start">
-          <div style="flex: none; width: 40px; height: 40px; border-radius: 12px; background: #6E3F22; color: #FFF8F0; display: flex; align-items: center; justify-content: center; font-weight: 800">MP</div>
-          <div style="display: flex; flex-direction: column; gap: 4px"><strong style="font-size: 15px">Hora de trocar de tamanho</strong><span style="font-size: 14px; line-height: 1.45; color: #5C463A">Seu bebê está perto do limite de peso do M. O G da marca que você usa está no menor preço do mês.</span></div>
-        </div>
-        <div style="background: #FFFFFF; border: 1px solid #D9C3AE; border-radius: 16px; padding: 16px; display: flex; gap: 12px; align-items: flex-start">
-          <div style="flex: none; width: 40px; height: 40px; border-radius: 12px; background: #8A4E2C; color: #FFF8F0; display: flex; align-items: center; justify-content: center; font-weight: 800">MP</div>
-          <div style="display: flex; flex-direction: column; gap: 4px"><strong style="font-size: 15px">Seu bebê fez 4 meses</strong><span style="font-size: 14px; line-height: 1.45; color: #5C463A">Veja o que costuma acontecer nessa fase e brincadeiras para fazer juntos. Cada bebê tem seu tempo; dúvidas, fale com o pediatra.</span></div>
-        </div>
-        <div style="background: #FFFFFF; border: 1px solid #D9C3AE; border-radius: 16px; padding: 16px; display: flex; gap: 12px; align-items: flex-start">
-          <div style="flex: none; width: 40px; height: 40px; border-radius: 12px; background: #556B3A; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-weight: 800">MP</div>
-          <div style="display: flex; flex-direction: column; gap: 4px"><strong style="font-size: 15px">Diário do bebê</strong><span style="font-size: 14px; line-height: 1.45; color: #5C463A">Já registrou o primeiro sorriso? Guarde a foto e a data no diário.</span></div>
-        </div>
-        <div style="background: #FFFFFF; border: 1px solid #D9C3AE; border-radius: 16px; padding: 16px; display: flex; gap: 12px; align-items: flex-start">
-          <div style="flex: none; width: 40px; height: 40px; border-radius: 12px; background: #5B4B7A; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-weight: 800">MP</div>
-          <div style="display: flex; flex-direction: column; gap: 4px"><strong style="font-size: 15px">Cronograma de dezembro</strong><span style="font-size: 14px; line-height: 1.45; color: #5C463A">O cronograma de limpeza do mês já está disponível para imprimir.</span></div>
-        </div>
+    <section>
+      <h2 style="font-size:24px">Respostas rápidas</h2>
+      <p class="nota">As dúvidas que mais apareceram na nossa pesquisa.</p>
+      <div class="respostas"><a href="casa.html#casa-nova"><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></span><em>O que comprar primeiro na casa nova</em><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><a href="casa.html#limpeza"><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 21h10"/><path d="M9 21V11h6v10"/><path d="M10 11V6l4-3v8"/></svg></span><em>Cronograma de limpeza para quem trabalha fora</em><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><a href="casa.html#contas"><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8a2 2 0 0 0 0 4v4h18v-4a2 2 0 0 1 0-4V4H3z"/><path d="M13 4v16" stroke-dasharray="2 2"/></svg></span><em>Como dividir as contas do casal</em><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><a href="casa.html#criancas"><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="7" r="3"/><path d="M6 21v-2a6 6 0 0 1 12 0v2"/></svg></span><em>Tarefas que os filhos já podem fazer</em><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a></div>
+    </section>
+
+    <section class="vipbox">
+      <div>
+        <span class="sobre" style="color:#E2B48C">Área VIP</span>
+        <h2>Economize com cupons de desconto</h2>
+        <ul><li>Cupons das lojas com o código para copiar</li><li>Alertas de preço e de tamanho (em breve)</li><li>Planner, marcos e diário do bebê (em breve)</li></ul>
       </div>
-    </div>
-  </section>
+      <div class="acao">
+        <a href="planos.html#planos">Testar 7 dias grátis</a>
+        <span style="font-size:13px;color:#D9C3AE">Depois, R$ 9,90 por mês. Cancele quando quiser.</span>
+      </div>
+    </section>
+  </div>
 
-  <footer style="background: #3B2A20; color: #D9C3AE">
-    <div style="max-width: 1180px; margin: 0 auto; padding: 24px; font-size: 14px; line-height: 1.6">
-      <strong style="color: #F5EDE3">Publicidade:</strong> esta página contém links de afiliado da Shopee, do Mercado Livre, da Amazon e da Pague Menos, além de links de marcas parceiras, como a Frutaê. Como associada Amazon, recebo por compras qualificadas. Os preços podem mudar a qualquer momento.
-    </div>
-  </footer>
-</div>
-
+  <p class="publi">Publicidade: este site tem links de afiliada da Shopee, do Mercado Livre, da Amazon e da Pague Menos. Se você comprar por eles, o site recebe uma comissão, sem custo a mais para você. Como associada Amazon, recebo por compras qualificadas. Os preços podem mudar a qualquer momento; confira o valor final na loja.</p>
+</main>
+<nav class="barra" aria-label="Menu"><a href="./" aria-current="page"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9H3z"/></svg>Início</a><a href="comparador.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16v3a8 8 0 0 1-16 0z"/><path d="M8 7v2M16 7v2"/></svg>Fraldas</a><a href="casa.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>Casa</a><a href="planos.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8a2 2 0 0 0 0 4v4h18v-4a2 2 0 0 1 0-4V4H3z"/><path d="M13 4v16" stroke-dasharray="2 2"/></svg>VIP</a><a href="vip.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Entrar</a></nav>
 <script>
-// Menu do celular: abre e fecha a grade de atalhos
-(function () {
-  const b = document.getElementById("btn-menu"), m = document.getElementById("menu-principal");
-  if (!b || !m) return;
-  const fechar = () => { m.classList.remove("aberto"); b.setAttribute("aria-expanded", "false"); };
-  b.addEventListener("click", () => { const a = m.classList.toggle("aberto"); b.setAttribute("aria-expanded", a ? "true" : "false"); });
-  m.querySelectorAll("a").forEach((a) => a.addEventListener("click", fechar));
-})();
 // Volta do login do Mercado Livre (?code=TG-...): o código é mostrado na página do comparador
 if (/[?&]code=TG-/.test(location.search)) location.replace("comparador.html" + location.search);
-(function () {
-  const F = [["gestante","Gestante"],["puerpera","Puérpera (até 3 meses)"],["amamentando","Amamentando"],["bebe","Mãe de bebê (até 2 anos)"],["crianca","Mãe de criança maior"],["nenhuma","Ainda não sou mãe"]];
-  const R = [["trabalha","Trabalho fora"],["homeoffice","Trabalho em casa"],["lar","Cuido da casa"],["empreende","Tenho meu negócio"]];
-  const I = [["gestacao","Gestação"],["posparto","Pós-parto"],["amamentacao","Amamentação"],["bebe","Cuidados com o bebê"],["casa","Organização da casa"],["limpeza","Limpeza"],["decoracao","Decoração"],["ofertas","Ofertas e preços"]];
-  const IC = [["0-1","Até 1 mês",10,"RN / P"],["1-4","1 a 4 meses",9,"P / M"],["4-8","4 a 8 meses",7,"M"],["8-12","8 a 12 meses",6,"G"],["12+","1 a 2 anos",5,"G / XG"]];
-  const M = "#8A4E2C", V = "#556B3A", A = "#6E3F22";
-  const c = (tema, cor, titulo, texto, link) => ({ tema, cor, titulo, texto, link });
-  const porFase = {
-    gestante: [c("Gestação",M,"Checklist do enxoval por trimestre","O que comprar em cada fase, sem gastar com o que não vai usar."), c("Gestação",M,"Mala da maternidade","Lista prática para você, para o bebê e para o acompanhante.")],
-    puerpera: [c("Puerpério",M,"Os primeiros 40 dias","Recuperação, sono possível e como pedir ajuda sem culpa."), c("Puerpério",M,"Rede de apoio na prática","Como dividir tarefas com quem está por perto.")],
-    amamentando: [c("Amamentação",M,"Pega correta e livre demanda","Sinais de que está dando certo e quando procurar ajuda."), c("Amamentação",M,"Ordenha e volta ao trabalho","Como montar o estoque de leite e organizar a rotina.")],
-    bebe: [c("Bebê",M,"Rotina de sono por idade","Janelas de sono e rituais que ajudam a família toda."), c("Bebê",M,"Introdução alimentar sem estresse","Primeiros alimentos, utensílios e o que evitar.")],
-    crianca: [c("Criança",M,"Desfralde no tempo da criança","Sinais de prontidão e como conduzir com calma.")],
-    nenhuma: [c("Planejamento",M,"Preparando a casa e o bolso","O que organizar antes de engravidar.")]
-  };
-  const porRotina = {
-    trabalha: c("Rotina",V,"Planejamento da semana em 20 minutos","Cardápio, roupas e compras resolvidos no domingo."),
-    homeoffice: c("Rotina",V,"Trabalhar em casa com criança","Blocos de foco e combinados que funcionam."),
-    lar: c("Rotina",V,"Rotina leve para quem cuida da casa","Tarefas fixas e flexíveis para não se sobrecarregar."),
-    empreende: c("Rotina",V,"Mãe empreendedora","Como encaixar o negócio na rotina com os filhos.")
-  };
-  const porInteresse = {
-    casa: c("Organização",V,"Cronograma semanal da casa","Um pouco por dia para a casa não virar uma faxina gigante no sábado."),
-    limpeza: c("Limpeza",V,"Faxina de 15 minutos","Roteiro rápido para os dias corridos."),
-    decoracao: c("Decoração",V,"Quarto do bebê gastando pouco","Ideias simples que fazem diferença."),
-    ofertas: c("Ofertas",A,"Menor preço de fraldas hoje","Compare Shopee, Mercado Livre, Amazon e Pague Menos no seu tamanho.","comparador.html")
-  };
-  const msgs = {
-    gestante: "Você não precisa ter tudo pronto para ser uma boa mãe. Hoje, separe cinco minutos só para respirar e sentir o seu bebê.",
-    puerpera: "Chorar nestes dias não é fraqueza: seu corpo e sua vida estão mudando ao mesmo tempo. Peça ajuda com uma tarefa hoje.",
-    amamentando: "Cada mamada é cuidado, mesmo quando é difícil. Se doer ou cansar demais, procurar ajuda também é amor.",
-    bebe: "Não existe rotina perfeita. Existe a rotina possível de hoje, e ela é suficiente.",
-    crianca: "Seu filho não precisa de uma mãe perfeita, precisa de uma mãe presente. Escolha um momento hoje para estar inteira com ele.",
-    nenhuma: "Cuidar de você agora também é preparar o futuro. O que te faria bem hoje?"
-  };
+// Links antigos (#planos, #vip) agora ficam na página de planos
+if (/^#(planos|vip)$/.test(location.hash)) location.replace("planos.html" + location.hash);
 
-  // O perfil fica guardado só neste celular (localStorage). Com o login VIP, passa para a conta.
-  const CHAVE = "mp_perfil";
-  let s = { fase: "gestante", rotinas: [], interesses: ["ofertas"], idade: "1-4" };
-  try { s = Object.assign(s, JSON.parse(localStorage.getItem(CHAVE) || "{}")); } catch (e) {}
-  const salvar = () => { try { localStorage.setItem(CHAVE, JSON.stringify(s)); } catch (e) {} };
+const $ = (id) => document.getElementById(id);
+const brl = (v) => "R$ " + v.toFixed(2).replace(".", ",");
+const https = (u) => (typeof u === "string" && /^https:\/\//.test(u) ? u : null);
+const limpo = (s) => String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+function el(tag, cls, txt) { const e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; }
+let fraldas = [], casa = [], grupo = "todos", quando = "";
 
-  function el(tag, attrs, ...filhos) {
-    const n = document.createElement(tag);
-    for (const [k, v] of Object.entries(attrs || {})) {
-      if (k === "style") n.style.cssText = v; else if (k.startsWith("on")) n.addEventListener(k.slice(2), v); else n.setAttribute(k, v);
-    }
-    for (const f of filhos) if (f != null) n.append(f);
-    return n;
+function card(o) {
+  const a = el("a", "card" + (o.urgente ? " urgente" : ""));
+  a.href = o.link; a.target = "_blank"; a.rel = "sponsored noopener";
+  const foto = el("div", "foto");
+  if (https(o.imagem)) { const im = el("img"); im.src = o.imagem; im.alt = ""; im.loading = "lazy"; im.onerror = () => im.remove(); foto.appendChild(im); }
+  const t = el("div", "txt");
+  t.appendChild(el("span", "selo" + (o.urgente ? "" : " verde"), o.selo));
+  t.appendChild(el("span", "nome", o.nome));
+  t.appendChild(el("span", "preco", brl(o.preco)));
+  t.appendChild(el("span", "info", o.info));
+  a.append(foto, t);
+  return a;
+}
+const deHoje = () => quando.startsWith(new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sao_Paulo" }));
+
+function prepararFraldas(lista) {
+  const out = [];
+  for (const p of lista) {
+    if ((p.categoria || "Fraldas") !== "Fraldas" || !p.quantidade) continue;
+    const m = (p.lojas || []).filter((l) => l.preco && https(l.link)).sort((a, b) => a.preco - b.preco)[0];
+    if (!m) continue;
+    const un = m.preco / p.quantidade;
+    out.push({ marca: p.marca, tipo: p.tipo || "Fita", tam: p.tamanho, un, link: m.link, imagem: p.imagem, preco: m.preco,
+      nome: "Fralda " + p.marca + " " + p.linha + " " + p.tamanho + " · " + p.quantidade + " un",
+      info: brl(un) + " por fralda · " + m.loja, urgente: true });
   }
-  function chips(grupo, lista, ativo, aoClicar) {
-    const alvo = document.querySelector('[data-chips="' + grupo + '"]');
-    alvo.replaceChildren(...lista.map(([id, rotulo]) => el("button", { type: "button", class: "chip", "aria-pressed": String(ativo(id)), onclick: () => aoClicar(id) }, rotulo)));
+  return out.sort((a, b) => a.un - b.un);
+}
+function prepararCasa(lista) {
+  return lista.filter((i) => i.oferta && https(i.oferta.link)).map((i) => ({
+    grupo: i.grupo, prioridade: i.prioridade, nome: i.item, preco: i.oferta.preco, link: i.oferta.link, imagem: i.oferta.imagem,
+    selo: i.prioridade === "essencial" ? "Compre primeiro" : i.prioridade === "organizar" ? "Organização" : i.prioridade === "filhos" ? "Para os filhos" : "Pode esperar",
+    info: "★ " + String(i.oferta.nota).replace(".", ",") + " · " + i.oferta.vendas.toLocaleString("pt-BR") + " vendidos" }));
+}
+
+function ofertas() {
+  const marcas = new Set(), sel = [];
+  for (const f of fraldas) {                      // uma por marca primeiro, sem fralda de praia
+    if (f.tipo === "Praia" || marcas.has(f.marca)) continue;
+    marcas.add(f.marca); sel.push(f); if (sel.length === 10) break;
   }
-  const alternar = (campo, id) => { s[campo] = s[campo].includes(id) ? s[campo].filter(x => x !== id) : s[campo].concat(id); };
+  for (const f of fraldas) { if (sel.length >= 8) break; if (f.tipo !== "Praia" && !sel.includes(f)) sel.push(f); }
+  const hoje = deHoje();
+  $("ofertas").replaceChildren(...sel.map((f) => card({ ...f, selo: hoje ? "Menor preço hoje" : "Menor preço" })));
+  $("sec-ofertas").hidden = !sel.length;
+  if (sel.length) $("heroi-titulo").textContent = "Fralda a partir de " + brl(sel[0].un) + " cada";
+  if (quando) $("comparado").textContent = "Comparado em " + quando.replace(" às ", " · ");
+}
 
-  function render() {
-    chips("fase", F, id => s.fase === id, id => { s.fase = id; salvar(); render(); });
-    chips("rotinas", R, id => s.rotinas.includes(id), id => { alternar("rotinas", id); salvar(); render(); });
-    chips("interesses", I, id => s.interesses.includes(id), id => { alternar("interesses", id); salvar(); render(); });
-    chips("idade", IC.map(x => [x[0], x[1]]), id => s.idade === id, id => { s.idade = id; salvar(); render(); });
+function itensCasa() {
+  const vis = casa.filter((i) => grupo === "todos" || (grupo === "cozinha" ? limpo(i.grupo) === "cozinha" : grupo === "limpeza" ? limpo(i.grupo) === "limpeza" : i.prioridade === grupo));
+  const curto = grupo === "todos" ? window.innerWidth <= 760 ? 6 : 12 : 24;
+  $("casa-itens").replaceChildren(...vis.slice(0, curto).map(card));
+  $("sec-casa").hidden = !casa.length;
+  document.querySelectorAll(".filtros button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.g === grupo)));
+}
 
-    let rec = (porFase[s.fase] || []).slice();
-    s.rotinas.forEach(r => porRotina[r] && rec.push(porRotina[r]));
-    s.interesses.forEach(i => porInteresse[i] && rec.push(porInteresse[i]));
-    rec = rec.slice(0, 8);
-    document.getElementById("recomendados").replaceChildren(...rec.map(r => el("article", { style: "background:#FFFBF6;border:1px solid #D9C3AE;border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:10px" },
-      el("span", { style: "align-self:flex-start;font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:#FFF8F0;background:" + r.cor + ";border-radius:999px;padding:5px 10px" }, r.tema),
-      el("h3", { style: "font-family:Lora,serif;font-size:20px;margin:0;line-height:1.25;color:#3B2A20" }, r.titulo),
-      el("p", { style: "margin:0;font-size:15px;line-height:1.5;color:#5C463A" }, r.texto),
-      r.link ? el("a", { href: r.link, style: "margin-top:auto;font-weight:800;font-size:15px" }, "Abrir comparador")
-             : el("span", { style: "margin-top:auto;font-weight:800;font-size:14px;color:#8C7262" }, "Dica completa em breve")
-    )));
+function buscar() {
+  const termos = limpo($("q").value).split(/\s+/).filter(Boolean);
+  const achou = !termos.length ? null : fraldas.concat(casa).filter((o) => {
+    const palavras = limpo(o.nome + " " + (o.grupo || "")).split(/[^a-z0-9+\/]+/);
+    return termos.every((t) => t.length <= 4 && o.tam && /^(rn\+?|p|m|g|xg|xxg|xxxg)$/.test(t) ? limpo(o.tam).split("/").includes(t) : palavras.some((p) => p.startsWith(t.length > 4 ? t.replace(/s$/, "") : t)));
+  });
+  $("sec-busca").hidden = !achou;
+  $("inicio-blocos").hidden = !!achou;
+  if (!achou) return;
+  $("busca-titulo").textContent = achou.length ? achou.length + (achou.length > 1 ? " resultados" : " resultado") : "Não achei esse produto. Tente “fralda M” ou “mop”.";
+  $("resultados").replaceChildren(...achou.slice(0, 48).map((o) => card(o.tam ? { ...o, selo: "Menor preço" } : o)));
+}
 
-    const nomeFase = (F.find(f => f[0] === s.fase) || [, "Sem fase"])[1];
-    const rots = R.filter(r => s.rotinas.includes(r[0])).map(r => r[1]);
-    document.getElementById("resumo-perfil").textContent = "Seu perfil: " + [nomeFase].concat(rots).join(" · ");
-    document.getElementById("nome-fase").textContent = nomeFase;
-    document.getElementById("mensagem-dia").textContent = msgs[s.fase] || msgs.nenhuma;
+$("q").addEventListener("input", buscar);
+$("form-busca").addEventListener("submit", (e) => { e.preventDefault(); buscar(); $("q").blur(); });
+document.querySelectorAll(".filtros button").forEach((b) => b.addEventListener("click", () => { grupo = b.dataset.g; itensCasa(); }));
+document.querySelectorAll("[data-ir]").forEach((b) => b.addEventListener("click", () => { grupo = b.dataset.ir; itensCasa(); $("sec-casa").scrollIntoView(); }));
 
-    const ic = IC.find(x => x[0] === s.idade) || IC[1];
-    document.getElementById("calc-trocas").textContent = "~" + ic[2];
-    document.getElementById("calc-mes").textContent = "~" + ic[2] * 30;
-    document.getElementById("calc-tam").textContent = ic[3];
-  }
-  render();
-})();
+// Contagem até a próxima comparação do robô (todo dia por volta das 7h30 de Brasília)
+function relogio() {
+  const agora = new Date();
+  const alvo = new Date(Date.UTC(agora.getUTCFullYear(), agora.getUTCMonth(), agora.getUTCDate(), 10, 30));
+  if (alvo <= agora) alvo.setUTCDate(alvo.getUTCDate() + 1);
+  const s = Math.floor((alvo - agora) / 1000), d = (n) => String(n).padStart(2, "0");
+  $("h").textContent = d(Math.floor(s / 3600)); $("m").textContent = d(Math.floor(s / 60) % 60); $("s").textContent = d(s % 60);
+}
+relogio(); setInterval(relogio, 1000);
+
+const ler = (u) => fetch(u, { cache: "no-cache" }).then((r) => (r.ok ? r.json() : Promise.reject()));
+ler("data/produtos.json").then((d) => { quando = d.atualizado_em || ""; fraldas = prepararFraldas(d.produtos || []); ofertas(); buscar(); }).catch(() => { $("sec-ofertas").hidden = true; });
+ler("data/casa.json").then((d) => { casa = prepararCasa(d.itens || []); itensCasa(); buscar(); }).catch(() => {});
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
 </script>
 </body>
