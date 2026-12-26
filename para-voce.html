@@ -21,7 +21,7 @@
 <meta name="apple-mobile-web-app-title" content="Mais Prática">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Overlock:ital,wght@0,700;0,900;1,700;1,900&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -49,6 +49,8 @@ button:focus-visible,a:focus-visible{outline:3px solid #8A4E2C;outline-offset:2p
   .barra a[aria-current]{color:#8A4E2C}
   body{padding-bottom:calc(66px + env(safe-area-inset-bottom))}
 }
+h1,h2,h3,h4{font-weight:900!important}h1 *,h2 *,h3 *{font-style:inherit}button,.btn,.chip,.pilula,.cats,.barra,.conta,.nav-principal,.filtros button,.respostas a,header nav a,.indice a,.ver,a[style*="font-weight: 800"],.vipbox .acao a,.comprar{font-family:Overlock,sans-serif!important}
+.barra a{font-size:14px!important}
 </style>
 </head>
 <body>
@@ -64,7 +66,7 @@ button:focus-visible,a:focus-visible{outline:3px solid #8A4E2C;outline-offset:2p
   <section style="max-width:720px;margin:0 auto;padding:28px 14px;display:flex">
     <form id="perfil" aria-label="Quem é você" style="flex: 1 1 460px; min-width: 0; background: #FFFBF6; border: 1px solid #D9C3AE; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 20px">
       <div style="display: flex; flex-direction: column; gap: 4px">
-        <h2 style="font-family: Lora, serif; font-size: 24px; margin: 0">Conte quem você é</h2>
+        <h2 style="font-family:Overlock,sans-serif;font-style:italic;font-weight:900; font-size: 24px; margin: 0">Conte quem você é</h2>
         <p style="margin: 0; font-size: 14px; color: #6E5A4D">Leva 30 segundos. Você pode mudar quando quiser.</p>
       </div>
 
@@ -96,7 +98,7 @@ button:focus-visible,a:focus-visible{outline:3px solid #8A4E2C;outline-offset:2p
   <section id="para-voce" style="background: #EFE3D6">
     <div style="max-width: 1180px; margin: 0 auto; padding: 40px 24px; display: flex; flex-direction: column; gap: 20px">
       <div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 10px">
-        <h2 style="font-family: Lora, serif; font-size: 32px; margin: 0">Para você</h2>
+        <h2 style="font-family:Overlock,sans-serif;font-style:italic;font-weight:900; font-size: 32px; margin: 0">Para você</h2>
         <span style="font-size: 14px; font-weight: 700; color: #6E3F22; background: #FFFBF6; border: 1px solid #D9C3AE; border-radius: 999px; padding: 8px 14px"><span id="resumo-perfil"></span></span>
       </div>
       <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px">
@@ -107,31 +109,31 @@ button:focus-visible,a:focus-visible{outline:3px solid #8A4E2C;outline-offset:2p
 
   <section id="maternidade" style="max-width: 1180px; margin: 0 auto; padding: 48px 24px 24px; display: flex; flex-direction: column; gap: 20px">
     <div style="display: flex; flex-direction: column; gap: 6px">
-      <h2 style="font-family: Lora, serif; font-size: 32px; margin: 0">Maternidade</h2>
+      <h2 style="font-family:Overlock,sans-serif;font-style:italic;font-weight:900; font-size: 32px; margin: 0">Maternidade</h2>
       <p style="margin: 0; font-size: 16px; color: #5C463A">Dicas e conselhos para cada fase, do positivo ao primeiro ano do bebê. <strong style="color: #6E3F22">Liberado por 7 dias no cadastro; depois, no VIP.</strong></p>
     </div>
     <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 16px">
       <div style="color: #3B2A20; background: #FFFBF6; border: 1px solid #D9C3AE; border-radius: 18px; padding: 22px; display: flex; flex-direction: column; gap: 10px">
         <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#8A4E2C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="2.5"></circle><path d="M9 21v-6c-1.5-.5-2-2-2-3.5C7 9 9 8 12 8s4.5 2 5 4c.6 2.6-1 5-3 5h-1v4"></path></svg>
-        <h3 style="font-family: Lora, serif; font-size: 22px; margin: 0">Gestação</h3>
+        <h3 style="font-family:Overlock,sans-serif;font-style:italic;font-weight:900; font-size: 22px; margin: 0">Gestação</h3>
         <p style="margin: 0; font-size: 15px; line-height: 1.5; color: #5C463A">Semana a semana, exames, enxoval e preparo para o parto.</p>
         <span style="font-weight: 800; color: #8A4E2C">Em breve</span>
       </div>
       <div style="color: #3B2A20; background: #FFFBF6; border: 1px solid #D9C3AE; border-radius: 18px; padding: 22px; display: flex; flex-direction: column; gap: 10px">
         <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#8A4E2C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10z"></path><path d="M9.5 12.5l1.8 1.8 3.4-3.6"></path></svg>
-        <h3 style="font-family: Lora, serif; font-size: 22px; margin: 0">Puerpério</h3>
+        <h3 style="font-family:Overlock,sans-serif;font-style:italic;font-weight:900; font-size: 22px; margin: 0">Puerpério</h3>
         <p style="margin: 0; font-size: 15px; line-height: 1.5; color: #5C463A">Recuperação, emoções, rede de apoio e os primeiros dias em casa.</p>
         <span style="font-weight: 800; color: #8A4E2C">Em breve</span>
       </div>
       <div style="color: #3B2A20; background: #FFFBF6; border: 1px solid #D9C3AE; border-radius: 18px; padding: 22px; display: flex; flex-direction: column; gap: 10px">
         <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#8A4E2C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3h8l-1 4H9z"></path><path d="M9 7c-1.5 1.5-2 3-2 5v7a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2v-7c0-2-.5-3.5-2-5"></path><path d="M7 13h10"></path></svg>
-        <h3 style="font-family: Lora, serif; font-size: 22px; margin: 0">Amamentação</h3>
+        <h3 style="font-family:Overlock,sans-serif;font-style:italic;font-weight:900; font-size: 22px; margin: 0">Amamentação</h3>
         <p style="margin: 0; font-size: 15px; line-height: 1.5; color: #5C463A">Pega, livre demanda, ordenha, volta ao trabalho e introdução alimentar.</p>
         <span style="font-weight: 800; color: #8A4E2C">Em breve</span>
       </div>
       <div style="color: #3B2A20; background: #FFFBF6; border: 1px solid #D9C3AE; border-radius: 18px; padding: 22px; display: flex; flex-direction: column; gap: 10px">
         <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#8A4E2C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="5"></circle><path d="M10 9h.01M14 9h.01M10.5 11.2c.9.6 2.1.6 3 0"></path><path d="M6 21c.8-3 3.2-5 6-5s5.2 2 6 5"></path></svg>
-        <h3 style="font-family: Lora, serif; font-size: 22px; margin: 0">Cuidados com o bebê</h3>
+        <h3 style="font-family:Overlock,sans-serif;font-style:italic;font-weight:900; font-size: 22px; margin: 0">Cuidados com o bebê</h3>
         <p style="margin: 0; font-size: 15px; line-height: 1.5; color: #5C463A">Banho, sono, cólicas, vacinas, saltos de desenvolvimento e brincadeiras.</p>
         <span style="font-weight: 800; color: #8A4E2C">Em breve</span>
       </div>
@@ -141,7 +143,7 @@ button:focus-visible,a:focus-visible{outline:3px solid #8A4E2C;outline-offset:2p
   <section id="cuidar" style="background: #ECE7F1">
     <div style="max-width: 1180px; margin: 0 auto; padding: 48px 24px; display: flex; flex-direction: column; gap: 24px">
       <div style="display: flex; flex-direction: column; gap: 6px">
-        <h2 style="font-family: Lora, serif; font-size: 32px; margin: 0; color: #3A2F4A">Cuidar de você</h2>
+        <h2 style="font-family:Overlock,sans-serif;font-style:italic;font-weight:900; font-size: 32px; margin: 0; color: #3A2F4A">Cuidar de você</h2>
         <p style="margin: 0; font-size: 16px; color: #574A68">A mãe também precisa de cuidado. Uma mensagem por dia, pensada para a sua fase.</p>
       </div>
 
@@ -153,7 +155,7 @@ button:focus-visible,a:focus-visible{outline:3px solid #8A4E2C;outline-offset:2p
             <span style="font-size: 13px; font-weight: 700; color: #D8CDE6">Para: <span id="nome-fase"></span></span>
           </div>
           <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#E2B48C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h4v4c0 3-2 5-4 6M15 7h4v4c0 3-2 5-4 6"></path></svg>
-          <p style="margin: 0; font-family: Lora, serif; font-size: 22px; line-height: 1.45"><span id="mensagem-dia"></span></p>
+          <p style="margin: 0; font-family:Overlock,sans-serif;font-style:italic;font-weight:900; font-size: 22px; line-height: 1.45"><span id="mensagem-dia"></span></p>
           <p style="margin: 0; font-size: 14px; color: #D8CDE6">Ellen · Mais Prática</p>
           <p style="margin: 0; font-size: 13px; color: #CFC3DE; border-top: 1px solid #7A6A98; padding-top: 12px">Uma mensagem nova por dia, escolhida pela fase do seu perfil. Volte amanhã para a próxima.</p>
           <p style="margin: 0; font-size: 13px; color: #E9E1F2">Se precisar de ajuda agora, ligue <strong>188</strong> (CVV, 24 horas, gratuito).</p>
@@ -242,7 +244,7 @@ button:focus-visible,a:focus-visible{outline:3px solid #8A4E2C;outline-offset:2p
     rec = rec.slice(0, 8);
     (document.getElementById("recomendados") || el("div")).replaceChildren(...rec.map(r => el("article", { style: "background:#FFFBF6;border:1px solid #D9C3AE;border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:10px" },
       el("span", { style: "align-self:flex-start;font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:#FFF8F0;background:" + r.cor + ";border-radius:999px;padding:5px 10px" }, r.tema),
-      el("h3", { style: "font-family:Lora,serif;font-size:20px;margin:0;line-height:1.25;color:#3B2A20" }, r.titulo),
+      el("h3", { style: "font-family:Overlock,sans-serif;font-style:italic;font-weight:900;font-size:20px;margin:0;line-height:1.25;color:#3B2A20" }, r.titulo),
       el("p", { style: "margin:0;font-size:15px;line-height:1.5;color:#5C463A" }, r.texto),
       r.link ? el("a", { href: r.link, style: "margin-top:auto;font-weight:800;font-size:15px" }, "Abrir comparador")
              : el("span", { style: "margin-top:auto;font-weight:800;font-size:14px;color:#8C7262" }, "Dica completa em breve")
