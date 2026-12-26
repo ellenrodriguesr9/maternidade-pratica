@@ -10,6 +10,7 @@ Se a API falhar num item, mantém a oferta de ontem desse item.
 
 import json
 import os
+import re
 import sys
 import unicodedata
 from datetime import datetime
@@ -67,7 +68,12 @@ def combina(nome, obrig, proib):
     return not any(sem_acento(p) in n for p in proib)
 
 
-def melhor(busca, obrig, proib, minimo=0, oficial=False, vendas_min=50):
+def no_comeco(nome, termos, palavras=5):
+    inicio = " ".join(re.findall(r"[a-z0-9]+", sem_acento(nome))[:palavras])
+    return any(sem_acento(x).replace("-", " ") in inicio for x in termos.split("|"))
+
+
+def melhor(busca, obrig, proib, minimo=0, oficial=False, vendas_min=50, comeco=None):
     consulta = (
         'query{productOfferV2(keyword:"%s",sortType:2,page:1,limit:50){nodes{'
         "itemId productName priceMin offerLink imageUrl ratingStar sales shopName shopType}}}" % busca.replace('"', "")
@@ -90,6 +96,8 @@ def melhor(busca, obrig, proib, minimo=0, oficial=False, vendas_min=50):
             continue
         if not combina(nd.get("productName", ""), obrig, proib):
             continue
+        if comeco and not no_comeco(nd.get("productName", ""), comeco):
+            continue
         bons.append((preco, nota, vendas, nd))
     if not bons:
         return None, False
@@ -102,24 +110,27 @@ def melhor(busca, obrig, proib, minimo=0, oficial=False, vendas_min=50):
 
 # Verão: praia, calor e viagem (o site mostra só na estação). True = só loja oficial da Shopee.
 VERAO = [
-    ("Praia", "Toalha de praia", "toalha de praia", ["toalha", "praia"], ["infantil capuz", "mesa", "suporte", "clip", "prendedor", "bolsa"], 0, False),
-    ("Praia", "Canga de praia", "canga de praia", ["canga"], ["tecido por metro", "atacado", "suporte"], 0, False),
-    ("Praia", "Biquíni", "biquini feminino", ["biquini"], ["infantil", "bojo avulso", "atacado", "so calcinha", "calcinha avulsa"], 15, False),
-    ("Praia", "Maiô ou biquíni infantil", "maio infantil praia", ["maio|biquini", "infantil"], ["adulto", "ballet", "bale"], 0, False),
-    ("Praia", "Brinquedos de praia", "brinquedo de praia balde areia infantil", ["praia|areia", "balde|brinquedo|kit"], ["cinetica", "magica", "gato", "pet", "massinha"], 0, False),
-    ("Praia", "Cadeira de praia", "cadeira de praia", ["cadeira", "praia"], ["capa", "tecido", "bolsa para", "suporte", "infantil", "boneca", "refil", "lona"], 40, False),
-    ("Praia", "Guarda-sol", "guarda sol praia", ["guarda sol|guarda-sol"], ["suporte", "saca areia", "base", "capa", "mini", "tecido", "ponteira", "bebe"], 40, False),
-    ("Praia", "Bolsa de praia", "bolsa de praia grande", ["bolsa", "praia"], ["termica", "infantil", "chaveiro"], 0, False),
-    ("Calor", "Ventilador", "ventilador de mesa 40cm", ["ventilador"], ["mini", "portatil", "usb", "helice", "capa", "grade", "motor", "suporte", "pescoco", "peca", "controle"], 80, True),
-    ("Calor", "Climatizador de ar", "climatizador de ar", ["climatizador"], ["mini", "portatil usb", "usb", "filtro", "bomba", "capa", "controle", "gelo", "peca"], 200, True),
-    ("Calor", "Ar-condicionado portátil", "ar condicionado portatil 9000 btus", ["ar condicionado|ar-condicionado", "btu"], ["mini", "usb", "capa", "suporte", "controle", "mangueira", "filtro", "kit", "vedacao"], 900, True),
-    ("Calor", "Garrafa térmica", "garrafa termica inox", ["garrafa", "termica"], ["tampa", "capa", "escova", "borracha", "infantil"], 20, True),
-    ("Calor", "Bolsa térmica", "bolsa termica cooler praia", ["termica|cooler", "bolsa|cooler"], ["gel", "compressa", "colica", "adesivo", "computador", "notebook"], 0, False),
-    ("Viagem", "Mala de bordo", "mala de bordo 10kg", ["mala"], ["capa", "roda", "cadeado", "maternidade", "etiqueta", "infantil", "boneca", "balanca"], 80, False),
-    ("Viagem", "Organizador de mala", "organizador de mala kit", ["organizador", "mala"], ["porta malas", "porta-malas", "carro"], 0, False),
-    ("Viagem", "Necessaire de viagem", "necessaire de viagem", ["necessaire"], ["infantil", "escolar"], 0, False),
-    ("Viagem", "Almofada de pescoço", "almofada de pescoco viagem", ["almofada|travesseiro", "pescoco"], ["capa", "eletrica", "massage", "cervical"], 0, False),
-    ("Viagem", "Mochila de viagem", "mochila de viagem grande", ["mochila", "viagem"], ["infantil", "capa", "tatica"], 40, False),
+    # grupo, item, busca, obrigatórias, proibidas, preço mínimo, só loja oficial, começo do título
+    ("Praia", "Toalha de praia", "toalha de praia", ["toalha", "praia"], ["mesa", "suporte", "clip", "prendedor"], 12, False, "toalha"),
+    ("Praia", "Canga de praia", "canga de praia", ["canga"], ["short", "atacado", "suporte", "prendedor", "argola", "bolsa"], 10, False, "canga|kit canga"),
+    ("Praia", "Biquíni", "biquini conjunto feminino", ["biquini"], ["infantil", "top concha", "atacado", "calcinha avulsa", "sutia", "bojo", "sex shop", "saida"], 25, False, "biquini"),
+    ("Praia", "Maiô ou biquíni infantil", "maio infantil praia", ["maio|biquini", "infantil"], ["ballet", "bale", "ginastica"], 0, False, "maio|biquini"),
+    ("Praia", "Cadeira de praia", "cadeira de praia", ["cadeira", "praia"], ["capa", "tecido", "suporte", "infantil", "boneca", "refil", "lona"], 40, False, "cadeira"),
+    ("Praia", "Guarda-sol", "guarda sol praia", ["guarda sol|guarda-sol"], ["suporte", "saca", "base", "capa", "mini", "tecido", "ponteira"], 40, False, "guarda sol"),
+    ("Praia", "Bolsa de praia", "bolsa de praia grande", ["bolsa", "praia"], ["infantil", "chaveiro", "lenco"], 15, False, "bolsa|sacola"),
+    ("Brinquedos", "Balde e brinquedos de areia", "brinquedo de praia balde areia infantil", ["praia|areia", "balde|baldinho|brinquedo"], ["cinetica", "magica", "gato", "pet", "massinha"], 0, False, "balde|baldinho|brinquedo|kit"),
+    ("Brinquedos", "Piscina infantil", "piscina inflavel infantil", ["piscina"], ["bomba", "capa", "forro", "cloro", "fralda", "boia", "bolinha", "reparo", "lona"], 30, False, "piscina"),
+    ("Brinquedos", "Lançador de água", "pistola de agua brinquedo infantil", ["agua", "pistola|arminha|lancador|lanca"], ["gel", "orbeez", "lavadora", "jardim", "pressao"], 0, False, "pistola|arminha|lancador|lanca|kit"),
+    ("Calor", "Ventilador", "ventilador de mesa", ["ventilador"], ["mini", "portatil", "usb", "helice", "capa", "grade", "motor", "pescoco", "peca", "controle"], 80, True, "ventilador|kit"),
+    ("Calor", "Climatizador de ar", "climatizador de ar", ["climatizador"], ["mini", "usb", "filtro", "bomba", "capa", "controle", "peca"], 200, True, "climatizador"),
+    ("Calor", "Ar-condicionado", "ar condicionado 9000 btus", ["ar condicionado|ar-condicionado", "btu"], ["mini", "usb", "capa", "suporte", "controle", "mangueira", "filtro", "kit instal", "vedacao", "placa"], 900, True, "ar condicionado"),
+    ("Calor", "Garrafa térmica", "garrafa termica inox", ["garrafa", "termica"], ["tampa para", "capa", "escova", "borracha", "infantil"], 20, True, "garrafa"),
+    ("Calor", "Bolsa térmica", "bolsa termica cooler", ["bolsa", "termica"], ["gel", "compressa", "colica", "computador", "notebook", "agua quente"], 15, False, "bolsa termica"),
+    ("Viagem", "Mala de bordo", "mala de bordo 10kg", ["mala"], ["capa", "cadeado", "maternidade", "etiqueta", "infantil", "balanca"], 80, False, "mala"),
+    ("Viagem", "Organizador de mala", "organizador de mala kit", ["organizador", "mala"], ["porta malas", "porta-malas", "carro", "maternidade"], 0, False, "organizador|kit"),
+    ("Viagem", "Necessaire de viagem", "necessaire viagem feminina", ["necessaire"], ["infantil", "escolar", "sabonete"], 12, False, "necessaire|kit"),
+    ("Viagem", "Almofada de pescoço", "almofada de pescoco viagem", ["almofada|travesseiro", "pescoco"], ["capa", "eletrica", "massage", "cervical"], 0, False, "almofada|travesseiro"),
+    ("Viagem", "Mochila de viagem", "mochila de viagem", ["mochila", "viagem"], ["infantil", "capa", "tatica"], 40, False, "mochila"),
 ]
 
 
@@ -132,8 +143,11 @@ def verao():
         except Exception:
             pass
     itens = []
-    for grupo, item, busca, obrig, proib, minimo, oficial in VERAO:
-        oferta, falhou = melhor(busca, obrig, proib, minimo, oficial, 20 if oficial else 50)
+    for grupo, item, busca, obrig, proib, minimo, oficial, comeco in VERAO:
+        for _ in range(3):  # a API da Shopee falha bastante; tenta de novo antes de desistir
+            oferta, falhou = melhor(busca, obrig, proib, minimo, oficial, 20 if oficial else 50, comeco)
+            if oferta or not falhou:
+                break
         if oferta is None and falhou:
             oferta = anterior.get(item)
         itens.append({"grupo": grupo, "item": item, "prioridade": sem_acento(grupo), "oferta": oferta})
@@ -171,5 +185,6 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    if "so-verao" not in sys.argv:
+        main()
     verao()
