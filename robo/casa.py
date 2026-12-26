@@ -111,8 +111,8 @@ def melhor(busca, obrig, proib, minimo=0, oficial=False, vendas_min=50, comeco=N
 # Verão: praia, calor e viagem (o site mostra só na estação). True = só loja oficial da Shopee.
 VERAO = [
     # grupo, item, busca, obrigatórias, proibidas, preço mínimo, só loja oficial, começo do título
-    ("Praia", "Toalha de praia", "toalha de praia", ["toalha", "praia"], ["mesa", "suporte", "clip", "prendedor"], 12, False, "toalha"),
-    ("Praia", "Canga de praia", "canga de praia", ["canga"], ["short", "atacado", "suporte", "prendedor", "argola", "bolsa"], 10, False, "canga|kit canga"),
+    ("Praia", "Toalha de praia", "toalha de praia", ["toalha", "praia"], ["rosto", "35x", "mao", "cabelo", "mesa", "suporte", "clip", "prendedor"], 12, False, "toalha"),
+    ("Praia", "Canga de praia", "canga de praia", ["canga"], ["short", "curta", "amarracao", "saia", "infantil", "atacado", "suporte", "prendedor", "argola", "bolsa"], 10, False, "canga|kit canga"),
     ("Praia", "Biquíni", "biquini conjunto feminino", ["biquini"], ["infantil", "top concha", "atacado", "calcinha avulsa", "sutia", "bojo", "sex shop", "saida"], 25, False, "biquini"),
     ("Praia", "Maiô ou biquíni infantil", "maio infantil praia", ["maio|biquini", "infantil"], ["ballet", "bale", "ginastica"], 0, False, "maio|biquini"),
     ("Praia", "Cadeira de praia", "cadeira de praia", ["cadeira", "praia"], ["capa", "tecido", "suporte", "infantil", "boneca", "refil", "lona"], 40, False, "cadeira"),
@@ -127,10 +127,10 @@ VERAO = [
     ("Calor", "Garrafa térmica", "garrafa termica inox", ["garrafa", "termica"], ["tampa para", "capa", "escova", "borracha", "infantil"], 20, True, "garrafa"),
     ("Calor", "Bolsa térmica", "bolsa termica cooler", ["bolsa", "termica"], ["gel", "compressa", "colica", "computador", "notebook", "agua quente"], 15, False, "bolsa termica"),
     ("Viagem", "Mala de bordo", "mala de bordo 10kg", ["mala"], ["capa", "cadeado", "maternidade", "etiqueta", "infantil", "balanca"], 80, False, "mala"),
-    ("Viagem", "Organizador de mala", "organizador de mala kit", ["organizador", "mala"], ["porta malas", "porta-malas", "carro", "maternidade"], 0, False, "organizador|kit"),
+    ("Viagem", "Organizador de mala", "organizador de mala kit", ["organizador", "mala"], ["porta malas", "porta-malas", "carro", "maternidade", "vacuo", "edredom", "cinto"], 0, False, "organizador|kit"),
     ("Viagem", "Necessaire de viagem", "necessaire viagem feminina", ["necessaire"], ["infantil", "escolar", "sabonete"], 12, False, "necessaire|kit"),
-    ("Viagem", "Almofada de pescoço", "almofada de pescoco viagem", ["almofada|travesseiro", "pescoco"], ["capa", "eletrica", "massage", "cervical"], 0, False, "almofada|travesseiro"),
-    ("Viagem", "Mochila de viagem", "mochila de viagem", ["mochila", "viagem"], ["infantil", "capa", "tatica"], 40, False, "mochila"),
+    ("Viagem", "Almofada de pescoço", "almofada de pescoco viagem", ["almofada|travesseiro", "pescoco"], ["capa", "eletrica", "massage", "cervical", "bebe", "cadeirinha", "infantil"], 0, False, "almofada|travesseiro"),
+    ("Viagem", "Mochila de viagem", "mochila de viagem", ["mochila", "viagem"], ["infantil", "capa", "tatica", "escolar", "faculdade"], 40, False, "mochila"),
 ]
 
 
