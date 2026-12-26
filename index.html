@@ -246,6 +246,19 @@ h1,h2,h3,h4{font-weight:900!important}h1 *,h2 *,h3 *{font-style:inherit}button,.
       <div class="faixa" id="ofertas"></div>
     </section>
 
+    <section id="sec-verao" hidden style="scroll-margin-top:12px">
+      <div class="titulo"><h2>Especial de verão</h2></div>
+      <p class="nota">Praia, calor e viagem, com produtos bem avaliados. Eletrodomésticos só de loja oficial.</p>
+      <div class="filtros" role="group" aria-label="Filtrar ofertas de verão">
+        <button type="button" data-v="todos">Todos</button>
+        <button type="button" data-v="praia">Praia</button>
+        <button type="button" data-v="brinquedos">Brinquedos</button>
+        <button type="button" data-v="calor">Calor</button>
+        <button type="button" data-v="viagem">Viagem</button>
+      </div>
+      <div class="grade" id="verao-itens"></div>
+    </section>
+
     <section id="sec-casa" style="scroll-margin-top:12px">
       <div class="titulo"><h2>Para a sua casa</h2><a class="ver" href="casa.html#itens">Ver tudo</a></div>
       <div class="filtros" role="group" aria-label="Filtrar">
@@ -291,11 +304,11 @@ if (/^#(planos|vip)$/.test(location.hash)) location.replace("planos.html" + loca
 const mini = (u) => /vteximg/.test(u) ? u.replace(/(\/arquivos\/ids\/\d+)(?=\/)/, "$1-320-320") : /cf\.shopee/.test(u) ? u.split("?")[0] + "_tn" : u;
 function foto(im, u) { let vez = 0; im.decoding = "async"; im.addEventListener("error", () => { if (vez++ === 0) im.src = u; else im.remove(); }); im.src = mini(u); return im; }
 const $ = (id) => document.getElementById(id);
-const brl = (v) => "R$\u00a0" + v.toFixed(2).replace(".", ",");
+const brl = (v) => "R$\u00a0" + v.toFixed(2).replace(".", ",").replace(/\B(?=(\d{3})+,)/g, ".");
 const https = (u) => (typeof u === "string" && /^https:\/\//.test(u) ? u : null);
 const limpo = (s) => String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 function el(tag, cls, txt) { const e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; }
-let fraldas = [], casa = [], grupo = "todos", quando = "";
+let fraldas = [], casa = [], verao = [], gv = "todos", grupo = "todos", quando = "";
 
 function card(o) {
   const a = el("a", "card" + (o.urgente ? " urgente" : ""));
@@ -319,9 +332,10 @@ function prepararFraldas(lista) {
     const m = (p.lojas || []).filter((l) => l.preco && https(l.link)).sort((a, b) => a.preco - b.preco)[0];
     if (!m) continue;
     const un = m.preco / p.quantidade;
-    out.push({ marca: p.marca, tipo: p.tipo || "Fita", tam: p.tamanho, un, link: m.link, imagem: p.imagem, preco: m.preco,
+    const semNota = m.loja === "Shopee" && "nota" in m && !(m.nota >= 4.7);
+    out.push({ semNota, marca: p.marca, tipo: p.tipo || "Fita", tam: p.tamanho, un, link: m.link, imagem: p.imagem, preco: m.preco,
       nome: "Fralda " + p.marca + " " + p.linha + " " + p.tamanho + " · " + p.quantidade + " un",
-      info: brl(un) + " por fralda · " + m.loja, urgente: true });
+      info: brl(un) + " por fralda · " + m.loja + (m.nota >= 4.7 ? " · ★ " + String(m.nota).replace(".", ",") : semNota ? " · produto ainda sem avaliação" : ""), urgente: true });
   }
   return out.sort((a, b) => a.un - b.un);
 }
@@ -335,15 +349,51 @@ function prepararCasa(lista) {
 function ofertas() {
   const marcas = new Set(), sel = [];
   for (const f of fraldas) {                      // uma por marca primeiro, sem fralda de praia
-    if (f.tipo === "Praia" || marcas.has(f.marca)) continue;
+    if (f.semNota || f.tipo === "Praia" || marcas.has(f.marca)) continue;
     marcas.add(f.marca); sel.push(f); if (sel.length === 10) break;
   }
-  for (const f of fraldas) { if (sel.length >= 8) break; if (f.tipo !== "Praia" && !sel.includes(f)) sel.push(f); }
+  for (const f of fraldas) { if (sel.length >= 8) break; if (!f.semNota && f.tipo !== "Praia" && !sel.includes(f)) sel.push(f); }
   const hoje = deHoje();
   $("ofertas").replaceChildren(...sel.map((f) => card({ ...f, selo: hoje ? "Menor preço hoje" : "Menor preço" })));
   $("sec-ofertas").hidden = !sel.length;
   if (sel.length) slideOferta("fraldas", "Fralda a partir de " + brl(sel[0].un) + " cada", sel[0].imagem);
   if (quando) $("comparado").textContent = "Comparado em " + quando.replace(" às ", " · ");
+}
+
+// Verão (21/12 a 20/03): troca os quadros do carrossel e mostra a seção; fora da estação volta ao padrão sozinho.
+// Para ver antes ou depois da época: ?estacao=verao ou ?estacao=padrao
+function ehVerao() {
+  const f = new URLSearchParams(location.search).get("estacao");
+  if (f) return f === "verao";
+  const [d, m] = new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sao_Paulo", day: "2-digit", month: "2-digit" }).split("/").map(Number);
+  return (m === 12 && d >= 21) || m <= 2 || (m === 3 && d <= 20);
+}
+function itensVerao() {
+  $("verao-itens").replaceChildren(...verao.filter((i) => gv === "todos" || i.v === gv).map(card));
+  document.querySelectorAll("#sec-verao .filtros button").forEach((b) => { b.setAttribute("aria-pressed", String(b.dataset.v === gv)); b.hidden = b.dataset.v !== "todos" && !verao.some((i) => i.v === b.dataset.v); });
+  $("sec-verao").hidden = !verao.length;
+}
+function ligarVerao(lista) {
+  const NOMES = { praia: "Praia", brinquedos: "Brinquedos", calor: "Vença o calor", viagem: "Viagem" };
+  verao = lista.filter((i) => i.oferta && https(i.oferta.link)).map((i) => ({ v: i.prioridade, grupo: "verao " + i.grupo, nome: i.item, preco: i.oferta.preco, link: i.oferta.link, imagem: i.oferta.imagem,
+    selo: i.oferta.oficial ? "Loja oficial" : NOMES[i.prioridade] || i.grupo, info: "★ " + String(i.oferta.nota).replace(".", ",") + " · " + i.oferta.vendas.toLocaleString("pt-BR") + " vendidos" }));
+  if (!verao.length) return;
+  const roupa = (i) => /biqu|mai/i.test(i.nome);
+  [["casa", "praia", (i) => !roupa(i), "Praia", "Praia a partir de ", "Toalha, canga, cadeira, guarda-sol e bolsa.", "Ver itens de praia", "#1F6677"],
+   ["limpeza", "praia", roupa, "Moda praia", "Biquínis e maiôs a partir de ", "Para você e para as crianças.", "Ver moda praia", "#9A3557"],
+   ["organizar", "brinquedos", null, "Brinquedos", "Brinquedos de praia a partir de ", "Baldinho, piscina e muita água.", "Ver brinquedos", "#7D5110"],
+   ["cozinha", "calor", null, "Vença o calor", "Para o calor a partir de ", "Bolsa térmica, ventilador, climatizador e mais.", "Ver para o calor", "#A83710"],
+   ["filhos", "viagem", null, "Viagem", "Para viajar a partir de ", "Mala, organizador, necessaire e mochila.", "Ver para viagem", "#4D6134"]
+  ].forEach(([k, g, filtro, sobre, tit, txt, botao, cor]) => {
+    const m = verao.filter((i) => i.v === g && (!filtro || filtro(i))).sort((a, b) => a.preco - b.preco)[0];
+    if (!m) return;
+    const s = document.querySelector('[data-slide="' + k + '"]'), b = s.querySelector(".pilula");
+    s.dataset.verao = "1"; s.style.background = cor;
+    s.querySelector(".sobre").textContent = sobre; s.querySelector("p").textContent = txt;
+    b.firstChild.textContent = botao + " "; b.dataset.irv = g;
+    slideOferta(k, tit + brl(m.preco), m.imagem, true);
+  });
+  itensVerao();
 }
 
 function itensCasa() {
@@ -353,12 +403,12 @@ function itensCasa() {
   const curto = grupo === "todos" ? window.innerWidth <= 760 ? 6 : 12 : 24;
   $("casa-itens").replaceChildren(...vis.slice(0, curto).map(card));
   $("sec-casa").hidden = !casa.length;
-  document.querySelectorAll(".filtros button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.g === grupo)));
+  document.querySelectorAll("#sec-casa .filtros button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.g === grupo)));
 }
 
 function buscar() {
   const termos = limpo($("q").value).split(/\s+/).filter(Boolean);
-  const achou = !termos.length ? null : fraldas.concat(casa).filter((o) => {
+  const achou = !termos.length ? null : fraldas.concat(verao, casa).filter((o) => {
     const palavras = limpo(o.nome + " " + (o.grupo || "")).split(/[^a-z0-9+\/]+/);
     return termos.every((t) => t.length <= 4 && o.tam && /^(rn\+?|p|m|g|xg|xxg|xxxg)$/.test(t) ? limpo(o.tam).split("/").includes(t) : palavras.some((p) => p.startsWith(t.length > 4 ? t.replace(/s$/, "") : t)));
   });
@@ -371,12 +421,14 @@ function buscar() {
 
 $("q").addEventListener("input", buscar);
 $("form-busca").addEventListener("submit", (e) => { e.preventDefault(); buscar(); $("q").blur(); });
-document.querySelectorAll(".filtros button").forEach((b) => b.addEventListener("click", () => { grupo = b.dataset.g; itensCasa(); }));
-document.querySelectorAll("[data-ir]").forEach((b) => b.addEventListener("click", () => { grupo = b.dataset.ir; itensCasa(); $("sec-casa").scrollIntoView(); }));
+document.querySelectorAll("#sec-casa .filtros button").forEach((b) => b.addEventListener("click", () => { grupo = b.dataset.g; itensCasa(); }));
+document.querySelectorAll("#sec-verao .filtros button").forEach((b) => b.addEventListener("click", () => { gv = b.dataset.v; itensVerao(); }));
+document.querySelectorAll("[data-ir]").forEach((b) => b.addEventListener("click", () => { if (b.dataset.irv) { gv = b.dataset.irv; itensVerao(); $("sec-verao").scrollIntoView(); return; } grupo = b.dataset.ir; itensCasa(); $("sec-casa").scrollIntoView(); }));
 
 // Carrossel do topo: passa sozinho; para quando a pessoa toca, usa os botões ou pede menos movimento
-function slideOferta(k, titulo, imagem) {
+function slideOferta(k, titulo, imagem, verao) {
   const s = document.querySelector('[data-slide="' + k + '"]'), q = s.querySelector(".h-foto");
+  if (s.dataset.verao && !verao) return; // no verão, os preços da casa não voltam para o quadro
   s.querySelector(".h-tit").textContent = titulo;
   if (!https(imagem) || q.dataset.u === imagem) return;
   q.dataset.u = imagem; q.hidden = false;
@@ -418,6 +470,7 @@ relogio(); setInterval(relogio, 1000);
 const ler = (u) => fetch(u, { cache: "no-cache" }).then((r) => (r.ok ? r.json() : Promise.reject()));
 ler("data/produtos.json").then((d) => { quando = d.atualizado_em || ""; fraldas = prepararFraldas(d.produtos || []); ofertas(); buscar(); }).catch(() => { $("sec-ofertas").hidden = true; });
 ler("data/casa.json").then((d) => { casa = prepararCasa(d.itens || []); itensCasa(); buscar(); }).catch(() => {});
+if (ehVerao()) ler("data/verao.json").then((d) => { ligarVerao(d.itens || []); buscar(); }).catch(() => {});
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
 </script>
 </body>

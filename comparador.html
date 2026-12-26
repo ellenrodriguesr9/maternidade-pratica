@@ -251,6 +251,7 @@ function render() {
           : el("span", { class: "valor" }, el("small", {}, "ver preço na loja"));
         bloco.append(el("a", { class: "oferta" + (top ? " top" : ""), href: l.link, target: "_blank", rel: "sponsored noopener" },
           el("span", { class: "loja" }, l.loja), top ? el("span", { class: "selo" }, "mais barato") : null,
+          l.loja === "Shopee" && l.nota >= 4.7 ? el("span", { class: "cupom-info" }, "★ " + String(l.nota).replace(".", ",")) : l.loja === "Shopee" && l.preco && l.nota === 0 ? el("span", { class: "cupom-info" }, "sem avaliação") : null,
           temCupom(l.loja) ? el("span", { class: "tag-cupom" }, "cupom VIP") : null, valor, seta()));
       }
       card.append(bloco);
