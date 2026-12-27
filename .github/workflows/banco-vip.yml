@@ -1,0 +1,32 @@
+name: Manter o banco do VIP ativo
+
+# O plano grátis do Supabase pausa o projeto depois de 7 dias com pouco uso.
+# Aqui o robô faz algumas consultas por dia e avisa (falha) se o banco parar de responder.
+on:
+  schedule:
+    - cron: "23 10,16,22 * * *"   # 07:23, 13:23 e 19:23 (horário de Brasília)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  consultar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Consultar o banco
+        run: |
+          # endereço e chave pública, os mesmos que o site já usa em vip.html
+          URL=$(grep -oP 'SUPABASE_URL = "\K[^"]+' vip.html)
+          CHAVE=$(grep -oP 'SUPABASE_ANON = "\K[^"]+' vip.html)
+          ok=0
+          for tabela in vip cupons_vip vip cupons_vip vip; do
+            r=$(curl -sS -m 30 --retry 3 --retry-delay 10 "$URL/rest/v1/$tabela?select=*&limit=1" -H "apikey: $CHAVE" || true)
+            # 42501 = o banco respondeu "sem permissão", que é o certo para quem não fez login
+            if echo "$r" | grep -q '"42501"'; then ok=$((ok+1)); else echo "Resposta inesperada em $tabela: ${r:0:200}"; fi
+            sleep 3
+          done
+          echo "Consultas respondidas pelo banco: $ok de 5"
+          [ "$ok" -ge 1 ] || { echo "::error::O banco do VIP não respondeu. Veja se o projeto foi pausado em supabase.com/dashboard"; exit 1; }
