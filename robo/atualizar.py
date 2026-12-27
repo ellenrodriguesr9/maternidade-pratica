@@ -20,6 +20,7 @@ import csv
 import io
 import json
 import os
+import re
 import sys
 import time
 from datetime import datetime, timezone, timedelta
@@ -264,6 +265,9 @@ def shopee_combina(nome, marca, linha, tamanho, qtd):
     if m == "turma da monica" and "huggies" in n:
         return False
     if "kit" in toks or "combo" in toks:
+        return False
+    # "4 pacotes com 46": o preço é de vários pacotes juntos
+    if re.search(r"\b([2-9]|[1-9]\d)\s*(pacotes|pcts?|pacs|embalagens|caixas)\b", n):
         return False
     if not any(p in n for p in PALAVRAS_LINHA.get(li, [li])):
         return False
