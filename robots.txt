@@ -1,3 +1,4 @@
 User-agent: *
 Disallow: /antigo.html
+Disallow: /previa-inicio.html
 Sitemap: https://maispratica.com.br/sitemap.xml
