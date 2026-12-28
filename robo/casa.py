@@ -146,7 +146,7 @@ def ofertas():
     for setor, item, busca, comeco, obrig, proib, minimo, oficial in CATALOGO:
         pedidos.append((setor, item, False, busca, obrig, proib, minimo, oficial, comeco))
     for grupo, item, busca, obrig, proib, minimo, oficial, comeco in VERAO:
-        pedidos.append((SETOR[grupo], item, False, busca, obrig, proib, minimo, oficial, comeco))
+        pedidos.append((SETOR_ITEM.get(item) or SETOR[grupo], item, False, busca, obrig, proib, minimo, oficial, comeco))
     itens, vistos, total = [], set(), 0
     for setor, item, essencial, busca, obrig, proib, minimo, oficial, comeco in pedidos:
         bons, falhou = buscar_bons(busca, obrig, proib, minimo, oficial, 20 if oficial else 50, comeco)
