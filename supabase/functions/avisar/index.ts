@@ -55,6 +55,7 @@ const resp = (d, status = 200) => new Response(JSON.stringify(d), { status, head
   const lojas = (p) => (p.lojas || []).filter((l) => l.por_unidade && l.por_unidade < 4 && /^https:\/\//.test(l.link)).sort((a, c) => a.por_unidade - c.por_unidade);
   function fralda(P, tipo, tam, marca) { let m = null; for (const p of P) if (p.tipo === tipo && p.tamanho === tam && (!marca || p.marca === marca)) { const l = lojas(p)[0]; if (l && (!m || l.por_unidade < m.l.por_unidade)) m = { p, l }; } return m; }
   function item(O, nome) { const i = O.find((x) => x.item === nome); if (!i) return null; const v = i.ofertas.filter((o) => /^https:\/\//.test(o.l)).sort((a, c) => a.p - c.p)[0]; return v || null; }
+  function achar(O, l) { for (const i of O) for (const o of i.ofertas) if (o.l === l) return o; return null; }
   // compara o preço de hoje com os dias guardados
   function historico(H, tipo, tam, marca) {
     const s = H && H.f && H.f[tipo + "|" + tam + "|" + (marca || "")]; if (!s) return null;
@@ -72,7 +73,13 @@ const resp = (d, status = 200) => new Response(JSON.stringify(d), { status, head
   // lista do que avisar hoje. c identifica o aviso, para o celular não receber o mesmo duas vezes
   function lista(av, b, D, vip) {
     const r = [];
-    for (const a of (av || []).slice(0, vip ? 40 : 1)) {
+    const todos = av || [], favs = todos.filter((a) => a.fav).slice(0, vip ? 60 : 3);
+    for (const f of favs) { // favorito: avisa quando o mesmo anúncio cai 5% ou mais. Queda acima de 60% costuma ser opção trocada
+      const o = achar(D.O, f.l); if (!o || !(o.p <= f.p * 0.95 && o.p >= f.p * 0.4)) continue;
+      const nome = f.n.length > 60 ? f.n.slice(0, 57).trim() + "…" : f.n;
+      r.push({ k: "fav", c: "fav-" + f.l.split("/").pop() + "-" + Math.floor(Math.log(o.p) * 20), t: "Seu favorito baixou", x: nome + ": de " + R(f.p) + " por " + R(o.p) + ".", l: o.l });
+    }
+    for (const a of todos.filter((a) => !a.fav).slice(0, vip ? 40 : 1)) {
       if (a.tipo) {
         const m = fralda(D.P, a.tipo, a.tam, a.marca), h = historico(D.H, a.tipo, a.tam, a.marca);
         if (m && m.l.por_unidade <= a.alvo + 0.0001) r.push({ k: "preco", c: "preco-" + [a.tipo, a.tam, a.marca, a.alvo].join("-"), t: "Baixou: " + nomeF(a), x: m.p.marca + " " + m.p.linha + ", pacote com " + m.p.quantidade + " por " + R(m.l.preco) + " na " + m.l.loja + ". Sai a " + R(m.l.por_unidade) + " cada, e você pediu até " + R(a.alvo) + ".", l: m.l.link });
@@ -118,11 +125,11 @@ async function mandar(sb, c, aparelho, msg) {
     return r.ok;
   } catch (e) { console.log("falha no envio", String(e?.message ?? e).slice(0, 120)); return false; }
 }
-const PAUSA = { preco: 7, estocar: 14, tamanho: 3650, salto: 3650 }; // dias até poder repetir o mesmo aviso
+const PAUSA = { fav: 3650, preco: 7, estocar: 14, tamanho: 3650, salto: 3650 }; // dias até poder repetir o mesmo aviso
 function escolher(dados, D, enviados, agora = Date.now()) {
   const pref = { salto: true, tamanho: true, preco: true, ...(dados.notificar || {}) };
   return lista(dados.avisos || [], dados.bebe || null, D, true).filter((x) => {
-    if (pref[x.k === "estocar" ? "preco" : x.k] === false) return false;
+    if (pref[x.k === "estocar" || x.k === "fav" ? "preco" : x.k] === false) return false;
     const u = enviados.find((e) => e.chave === x.c);
     return !u || agora - +new Date(u.enviado_em) > PAUSA[x.k] * DIA;
   });

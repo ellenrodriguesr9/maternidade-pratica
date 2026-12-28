@@ -60,7 +60,10 @@
         let l = null; try { l = JSON.parse(pega("mpd-" + k)); } catch (e) {}
         const r = data.find((x) => x.chave === k), tr = r ? +new Date(r.atualizado_em) : 0;
         const meu = l && (!l.u || l.u === c.id);
-        if (r && (!meu || tr >= l.t)) poe("mpd-" + k, JSON.stringify({ v: r.valor, t: tr, u: c.id }));
+        if (k === "avisos" && r && l && !l.u && Array.isArray(l.v) && Array.isArray(r.valor)) { // criados sem login: soma com os da conta
+          const id = (a) => a.fav ? a.l : [a.tipo, a.tam, a.marca, a.item].join("|"), ja = new Set(r.valor.map(id)), v = r.valor.concat(l.v.filter((a) => !ja.has(id(a))));
+          poe("mpd-" + k, JSON.stringify({ v, t: Date.now(), u: c.id })); await subir(k);
+        } else if (r && (!meu || tr >= l.t)) poe("mpd-" + k, JSON.stringify({ v: r.valor, t: tr, u: c.id }));
         else if (meu) await subir(k);
         else if (l) { try { localStorage.removeItem("mpd-" + k); } catch (e) {} }
       }

@@ -312,6 +312,7 @@ h1,h2,h3,h4{font-weight:900!important}h1 *,h2 *,h3 *{font-style:inherit}button,.
   <p class="publi">Publicidade: este site tem links de afiliada da Shopee, do Mercado Livre, da Amazon e da Pague Menos, além de marcas parceiras, como a Frutaê. Se você comprar por eles, o site recebe uma comissão, sem custo a mais para você. Como associada Amazon, recebo por compras qualificadas. Os preços podem mudar a qualquer momento; confira o valor final na loja. Foto de Gramado: <a href="https://commons.wikimedia.org/wiki/File:Centro_de_Gramado,_RS.jpg" target="_blank" rel="noopener">Yeuxpapilon</a>, CC BY-SA 4.0.</p>
 </main>
 <nav class="barra" aria-label="Menu"><a href="./" aria-current="page"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9H3z"/></svg>Início</a><a href="ofertas.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l1 12H5z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>Ofertas</a><a href="comparador.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16v3a8 8 0 0 1-16 0z"/><path d="M8 7v2M16 7v2"/></svg>Fraldas</a><a href="casa.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>Casa</a><a href="planos.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8a2 2 0 0 0 0 4v4h18v-4a2 2 0 0 1 0-4V4H3z"/><path d="M13 4v16" stroke-dasharray="2 2"/></svg>VIP</a><a href="vip.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Entrar</a></nav>
+<script src="vip.js"></script><script src="favoritos.js"></script>
 <script>
 // Volta do login do Mercado Livre (?code=TG-...): o código é mostrado na página do buscador
 if (/[?&]code=TG-/.test(location.search)) location.replace("comparador.html" + location.search);
@@ -340,7 +341,7 @@ function card(o) {
   t.appendChild(el("span", "preco", brl(o.preco)));
   t.appendChild(el("span", "info", o.info));
   a.append(quadro, t);
-  return a;
+  return window.mpCoracao && o.item ? mpCoracao(a, { l: o.link, n: o.nome, i: o.imagem, p: o.preco, item: o.item }) : a;
 }
 const deHoje = () => quando.startsWith(new Date().toLocaleDateString("pt-BR", { timeZone: "America/Sao_Paulo" }));
 
@@ -494,7 +495,7 @@ function certos(i) {
   const ini = (o) => limpo(o.n).split(/[^a-z]+/).filter(Boolean).slice(0, 4).some((p) => p.startsWith(rad));
   const l = i.ofertas.filter((o) => https(o.l)); const b = l.filter(ini); return b.length ? b : l;
 }
-const linha = (i, o) => ({ setor: i.setor, grupo: i.item, selo: i.item, nome: o.n, preco: o.p, link: o.l, imagem: o.i, desde: o.d, info: "★ " + String(o.e).replace(".", ",") + " · " + o.v.toLocaleString("pt-BR") + " vendidos" });
+const linha = (i, o) => ({ setor: i.setor, grupo: i.item, item: i.item, selo: i.item, nome: o.n, preco: o.p, link: o.l, imagem: o.i, desde: o.d, info: "★ " + String(o.e).replace(".", ",") + " · " + o.v.toLocaleString("pt-BR") + " vendidos" });
 const slug = (t) => limpo(t).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 const TAMS = { gestante: ["RN", "RN+", "P"], puerpera: ["RN", "RN+", "P"], amamentando: ["P", "M"], bebe: ["M", "G"], bebe2: ["G", "XG", "XXG"] };
 // Destaques de marcas parceiras: carrossel no topo do assunto, passa sozinho

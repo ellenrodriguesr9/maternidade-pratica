@@ -62,5 +62,5 @@ function pinta(){const n=cs.filter(c=>c.checked).length;cont.textContent=n+' de 
 function salva(){st={};cs.forEach(c=>{if(c.checked)st[c.dataset.k]=1});try{localStorage.setItem('mp-mala',JSON.stringify(st))}catch(e){}pinta()}
 const cont=document.getElementById('cont'),prog=document.getElementById('prog');cs.forEach(c=>{c.checked=!!st[c.dataset.k];c.onchange=salva});document.getElementById('limpa').onclick=()=>{cs.forEach(c=>c.checked=false);salva()};pinta();
 document.getElementById('copia').onclick=async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText('ELLEN15');b.textContent='Copiado!'}catch(x){getSelection().selectAllChildren(document.getElementById('cod'));b.textContent='Selecionado, agora copie'}setTimeout(()=>b.textContent='Copiar código',2500)};
-</script><script src="vip.js"></script><script src="achadinhos.js"></script>
+</script><script src="vip.js"></script><script src="favoritos.js"></script><script src="achadinhos.js"></script>
 </body></html>

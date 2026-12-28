@@ -42,6 +42,7 @@
   const lojas = (p) => (p.lojas || []).filter((l) => l.por_unidade && l.por_unidade < 4 && /^https:\/\//.test(l.link)).sort((a, c) => a.por_unidade - c.por_unidade);
   function fralda(P, tipo, tam, marca) { let m = null; for (const p of P) if (p.tipo === tipo && p.tamanho === tam && (!marca || p.marca === marca)) { const l = lojas(p)[0]; if (l && (!m || l.por_unidade < m.l.por_unidade)) m = { p, l }; } return m; }
   function item(O, nome) { const i = O.find((x) => x.item === nome); if (!i) return null; const v = i.ofertas.filter((o) => /^https:\/\//.test(o.l)).sort((a, c) => a.p - c.p)[0]; return v || null; }
+  function achar(O, l) { for (const i of O) for (const o of i.ofertas) if (o.l === l) return o; return null; }
   // compara o preço de hoje com os dias guardados
   function historico(H, tipo, tam, marca) {
     const s = H && H.f && H.f[tipo + "|" + tam + "|" + (marca || "")]; if (!s) return null;
@@ -59,7 +60,13 @@
   // lista do que avisar hoje. c identifica o aviso, para o celular não receber o mesmo duas vezes
   function lista(av, b, D, vip) {
     const r = [];
-    for (const a of (av || []).slice(0, vip ? 40 : 1)) {
+    const todos = av || [], favs = todos.filter((a) => a.fav).slice(0, vip ? 60 : 3);
+    for (const f of favs) { // favorito: avisa quando o mesmo anúncio cai 5% ou mais. Queda acima de 60% costuma ser opção trocada
+      const o = achar(D.O, f.l); if (!o || !(o.p <= f.p * 0.95 && o.p >= f.p * 0.4)) continue;
+      const nome = f.n.length > 60 ? f.n.slice(0, 57).trim() + "…" : f.n;
+      r.push({ k: "fav", c: "fav-" + f.l.split("/").pop() + "-" + Math.floor(Math.log(o.p) * 20), t: "Seu favorito baixou", x: nome + ": de " + R(f.p) + " por " + R(o.p) + ".", l: o.l });
+    }
+    for (const a of todos.filter((a) => !a.fav).slice(0, vip ? 40 : 1)) {
       if (a.tipo) {
         const m = fralda(D.P, a.tipo, a.tam, a.marca), h = historico(D.H, a.tipo, a.tam, a.marca);
         if (m && m.l.por_unidade <= a.alvo + 0.0001) r.push({ k: "preco", c: "preco-" + [a.tipo, a.tam, a.marca, a.alvo].join("-"), t: "Baixou: " + nomeF(a), x: m.p.marca + " " + m.p.linha + ", pacote com " + m.p.quantidade + " por " + R(m.l.preco) + " na " + m.l.loja + ". Sai a " + R(m.l.por_unidade) + " cada, e você pediu até " + R(a.alvo) + ".", l: m.l.link });
@@ -113,5 +120,5 @@
     n.addEventListener("click", () => { try { n.showPicker(); } catch (x) {} });
   }
   document.querySelectorAll('input[type="date"]').forEach(campoData);
-  window.mpAvisos = { PESO, R, kg, dm, data, hoje, base, tamanho, curva, fralda, item, historico, nomeF, proximoSalto, lista, dados, completo, DIA, MES };
+  window.mpAvisos = { PESO, R, kg, dm, data, hoje, base, tamanho, curva, fralda, item, achar, historico, nomeF, proximoSalto, lista, dados, completo, DIA, MES };
 })();

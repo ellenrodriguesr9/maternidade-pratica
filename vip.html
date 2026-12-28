@@ -273,10 +273,10 @@ const SUPABASE_ANON = "sb_publishable_y8dYyGX5PJM4ebJqPFXtbA_Sq8wGSTx";
     try {
       await mpSincronizar(["avisos", "bebe"]);
       const av = mpLer("avisos") || [], D = await mpAvisos.dados();
-      if (av.some((a) => a.item)) await mpAvisos.completo(D);
+      if (av.some((a) => a.item || a.fav)) await mpAvisos.completo(D);
       const l = mpAvisos.lista(av, mpLer("bebe"), D, true);
       box.textContent = "";
-      if (!l.length) box.appendChild(el("p", { class: "pequeno" }, av.length ? "Nada chegou no valor que você pediu ainda." : "Diga o que você quer comprar e quanto quer pagar. Quando baixar, aparece aqui."));
+      if (!l.length) box.appendChild(el("p", { class: "pequeno" }, av.length ? "Nada baixou ainda." : "Diga o que você quer comprar e quanto quer pagar. Quando baixar, aparece aqui."));
       l.forEach((x) => {
         const d = el("div", { class: "cupom", style: "border-style:solid" }), i = el("div", { style: "flex:1 1 260px" });
         i.append(el("b", { style: "display:block;font-size:17px" }, x.t), el("span", { class: "pequeno" }, x.x));

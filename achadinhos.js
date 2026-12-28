@@ -14,7 +14,7 @@
     a.href = o.l; a.target = "_blank"; a.rel = "sponsored noopener";
     if (https(o.i)) { const m = el("img"); m.alt = ""; m.loading = "lazy"; m.decoding = "async"; let vez = 0; m.onerror = () => { if (vez++) m.remove(); else m.src = o.i; }; m.src = /cf\.shopee/.test(o.i) ? o.i.split("?")[0] + "_tn" : o.i; i.append(m); }
     t.append(el("span", "pq2", porque(o)), el("span", "no", o.n), el("span", "de", o.u ? R(o.u) + " cada, na " + o.loja : (o.e ? "★ " + String(o.e).replace(".", ",") + " · " + o.v.toLocaleString("pt-BR") + " vendidos" : "")), el("span", "vv", (o.d ? "desde " : "") + R(o.p)), el("span", "bt", "Ver na loja"));
-    a.append(i, t); return a;
+    a.append(i, t); return window.mpCoracao && !o.loja ? window.mpCoracao(a, o) : a;
   }
   // mistura as seções pedidas: uma de cada por vez
   function escolher(itens, quais, max) {
