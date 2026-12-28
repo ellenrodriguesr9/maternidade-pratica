@@ -3,7 +3,7 @@ name: Itens para casa (rodar agora)
 on:
   push:                     # mudou a lista de itens: busca de novo na hora
     branches: [main]
-    paths: ["robo/casa.py", "robo/catalogo.py"]
+    paths: ["robo/casa.py", "robo/catalogo.py", "robo/cupons.py"]
   workflow_dispatch:
     inputs:
       so_verao:
@@ -34,6 +34,12 @@ jobs:
       - name: Histórico de preços e achadinhos
         continue-on-error: true
         run: python robo/historico.py
+      - name: Cupons da Shopee
+        continue-on-error: true
+        env:
+          SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
+          SHOPEE_SECRET: ${{ secrets.SHOPEE_SECRET }}
+        run: python robo/cupons.py
       - run: |
           git config user.name "robo-maternidade-pratica"
           git config user.email "robo@users.noreply.github.com"
