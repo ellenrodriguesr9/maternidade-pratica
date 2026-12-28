@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /antigo.html
+Sitemap: https://maispratica.com.br/sitemap.xml

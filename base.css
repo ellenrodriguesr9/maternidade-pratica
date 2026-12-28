@@ -1,0 +1,24 @@
+/* Usado em todas as páginas: letras guardadas no próprio site, cores fixas, toque rápido e menu do celular. */
+@font-face{font-family:Overlock;font-style:normal;font-weight:700;font-display:swap;src:url(fontes/overlock-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:Overlock;font-style:italic;font-weight:700;font-display:swap;src:url(fontes/overlock-latin-700-italic.woff2) format("woff2")}
+@font-face{font-family:Overlock;font-style:normal;font-weight:900;font-display:swap;src:url(fontes/overlock-latin-900-normal.woff2) format("woff2")}
+@font-face{font-family:Overlock;font-style:italic;font-weight:900;font-display:swap;src:url(fontes/overlock-latin-900-italic.woff2) format("woff2")}
+@font-face{font-family:"Nunito Sans";font-style:normal;font-weight:200 1000;font-display:swap;src:url(fontes/nunito-sans-latin-wght-normal.woff2) format("woff2")}
+/* o celular no modo escuro não troca as cores do site */
+:root{color-scheme:only light}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{overflow-x:clip}
+img{max-width:100%}
+a,button,input,select,label,summary{touch-action:manipulation;-webkit-tap-highlight-color:rgba(138,78,44,.18)}
+/* resposta na hora em que o dedo encosta */
+a:active,button:active{opacity:.72}
+.nav-principal a:hover{text-decoration:underline!important;text-underline-offset:4px}
+header a[href="./"]:has(img){min-height:44px;display:inline-flex;align-items:center}
+nav.barra{display:none}
+@media(max-width:760px){
+  .nav-principal{display:none!important}
+  nav.barra{display:flex!important;position:fixed;left:0;right:0;bottom:0;z-index:30;background:#FFF;border-top:1px solid #E6D5C3;padding-bottom:env(safe-area-inset-bottom);height:auto;margin:0;border-radius:0}
+  nav.barra a{flex:1 1 0;min-width:0;min-height:58px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:7px 0;font:700 14px Overlock,sans-serif;color:#6E5A4D;text-decoration:none}
+  nav.barra a[aria-current]{color:#8A4E2C}
+  body{padding-bottom:calc(66px + env(safe-area-inset-bottom))!important}
+}

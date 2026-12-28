@@ -12,9 +12,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icones/icone-192.png?v=2">
 <link rel="apple-touch-icon" href="icones/icone-180.png?v=2">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Overlock:ital,wght@0,700;0,900;1,700;1,900&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+
 <style>
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -51,6 +49,7 @@ ul.lista li{margin:4px 0}
 .calc input{min-height:48px;border:2px solid #D9C3AE;border-radius:12px;padding:0 12px;font-size:17px;background:#fff;color:#3B2A20}
 .resultado{margin-top:14px;padding:14px 16px;border-radius:14px;background:#E7EDDD;color:#2F4220;font-weight:700}
 .itens{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px;margin-top:14px}
+@media (max-width:760px){.indice{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-left:-20px;margin-right:-20px;padding:2px 20px}.indice a{flex:none;font-size:16px}}
 @media (max-width:420px){.itens{grid-template-columns:1fr 1fr;gap:10px}.item{padding:10px}.item b{font-size:14px}.item .preco{font-size:20px}.item .btn{min-height:42px;padding:0 10px;font-size:14px}}
 .item{background:#FFFBF6;border:1px solid #E6D5C3;border-radius:18px;padding:14px;display:flex;flex-direction:column;gap:8px}
 .item img{width:100%;aspect-ratio:1;object-fit:contain;background:#fff;border-radius:12px}
@@ -58,7 +57,7 @@ ul.lista li{margin:4px 0}
 .item .preco{font-family:Overlock,sans-serif;font-style:italic;font-weight:900;font-size:24px}
 .item .meta{font-size:13px;color:#6E5A4D}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 18px;border-radius:999px;background:#8A4E2C;color:#FFF8F0;font-weight:800;text-decoration:none;font-size:15px}
-.prio{align-self:flex-start;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:4px 9px;border-radius:999px}
+.prio{align-self:flex-start;font-size:12px;font-weight:800;letter-spacing:.03em;text-transform:uppercase;padding:4px 9px;border-radius:999px}
 .prio.essencial{background:#3B2A20;color:#F5EDE3}
 .prio.organizar{background:#E2B48C;color:#3B2A20}
 .prio.esperar{background:#EDE3D8;color:#6E5A4D}
@@ -69,19 +68,18 @@ th{font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:#6E5A4D}
 footer{background:#3B2A20;color:#D9C3AE;font-size:14px}
 footer div{max-width:980px;margin:0 auto;padding:24px 20px}
 h1,h2,h3,h4{font-weight:900!important}h1 *,h2 *,h3 *{font-style:inherit}button,.btn,.chip,.pilula,.cats,.barra,.conta,.nav-principal,.filtros button,.respostas a,header nav a,.indice a,.ver,a[style*="font-weight: 800"],.vipbox .acao a,.comprar{font-family:Overlock,sans-serif!important}
-.barra a{font-size:14px!important}
+nav.barra a{font-size:14px!important}
+.outras{display:flex;align-items:center;justify-content:center;min-height:44px;font-weight:800;color:#8A4E2C;text-align:center}
 </style>
+<meta name="color-scheme" content="only light">
+<link rel="preload" href="fontes/nunito-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="base.css">
 </head>
 <body>
 <header>
   <div class="topo">
     <a class="marca" href="./"><img src="icones/logo-claro.svg" alt="Mais Prática" width="227" height="36" style="display:block"></a>
-    <nav aria-label="Principal">
-      <a href="./">Início</a>
-      <a href="comparador.html">Buscador</a>
-      <a href="vip.html">Entrar</a>
-      <a href="planos.html#planos" style="color:#E2B48C">Planos</a>
-    </nav>
+    <nav id="menu-principal" class="nav-principal" aria-label="Principal" style="display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:15px;font-weight:700"><a href="./" style="color:#F5EDE3;text-decoration:none;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center">Início</a><a href="ofertas.html" style="color:#F5EDE3;text-decoration:none;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center">Ofertas</a><a href="comparador.html" style="color:#F5EDE3;text-decoration:none;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center">Fraldas</a><a href="casa.html" aria-current="page" style="color:#E2B48C;text-decoration:none;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center">Casa e rotina</a><a href="para-voce.html" style="color:#F5EDE3;text-decoration:none;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center">Para você</a><a href="planos.html" style="color:#F5EDE3;text-decoration:none;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center">Área VIP</a><a href="vip.html" style="color:#F5EDE3;text-decoration:none;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center">Entrar</a></nav>
   </div>
 </header>
 
@@ -108,6 +106,7 @@ h1,h2,h3,h4{font-weight:900!important}h1 *,h2 *,h3 *{font-style:inherit}button,.
     <p class="sub">Só entram anúncios <b>bem avaliados</b> (nota 4,7 ou mais e com vendas) e, entre eles, o mais barato. Na pesquisa, "escolher produtos bons, que duram" foi a maior preocupação de quem está montando a casa.</p>
     <div class="indice" id="filtros" role="group" aria-label="Filtrar itens"></div>
     <div class="itens" id="lista-itens"><p class="meta">Carregando os preços…</p></div>
+    <a class="btn" id="ver-mais" href="ofertas.html" style="margin-top:18px;min-height:54px;font-size:18px">Ver mais produtos</a>
     <p class="fonte" id="atualizado"></p>
   </section>
 
@@ -288,6 +287,7 @@ h1,h2,h3,h4{font-weight:900!important}h1 *,h2 *,h3 *{font-style:inherit}button,.
 <footer><div>
   Esta página tem links de afiliada da Shopee: se você comprar por eles, o Mais Prática recebe uma comissão, sem custo a mais para você. Os preços mudam ao longo do dia; confira o valor final na loja. As informações aqui são gerais e não substituem a orientação de profissionais.
 </div></footer>
+<nav class="barra" aria-label="Menu"><a href="./"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9H3z"/></svg>Início</a><a href="ofertas.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l1 12H5z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>Ofertas</a><a href="comparador.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16v3a8 8 0 0 1-16 0z"/><path d="M8 7v2M16 7v2"/></svg>Fraldas</a><a href="casa.html" aria-current="page"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>Casa</a><a href="planos.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8a2 2 0 0 0 0 4v4h18v-4a2 2 0 0 1 0-4V4H3z"/><path d="M13 4v16" stroke-dasharray="2 2"/></svg>VIP</a><a href="vip.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Entrar</a></nav>
 
 <script>
 // Fotos leves: pede a versão pequena para a loja; se falhar, usa a original
@@ -317,12 +317,14 @@ function foto(im, u) { let vez = 0; im.decoding = "async"; im.addEventListener("
       card.appendChild(el("span", "meta", "Nota " + String(o.nota).replace(".", ",") + " · " + o.vendas.toLocaleString("pt-BR") + " vendidos · Shopee"));
       const link = seguro(o.link);
       if (link) { const a = el("a", "btn", "Ver na loja"); a.href = link; a.target = "_blank"; a.rel = "sponsored noopener"; card.appendChild(a); }
+      const mais = el("a", "outras", "Ver outras opções"); mais.href = "ofertas.html?i=" + i.item.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""); card.appendChild(mais);
       lista.appendChild(card);
     });
   }
 
   function botoes() {
     filtros.textContent = "";
+    document.getElementById("ver-mais").href = "ofertas.html" + ({ essencial: "?s=primeiro", organizar: "?s=organizar", filhos: "?s=filhos" }[ativo] || "");
     [["todos", "Todos"], ["essencial", "Compre primeiro"], ["organizar", "Organização"], ["esperar", "Pode esperar"], ["filhos", "Para os filhos"]].forEach(([k, t]) => {
       const a = el("a", null, t); a.href = "#itens"; a.setAttribute("role", "button"); a.setAttribute("aria-pressed", k === ativo ? "true" : "false");
       if (k === ativo) { a.style.background = "#3B2A20"; a.style.color = "#F5EDE3"; }

@@ -19,9 +19,7 @@
 <link rel="apple-touch-icon" href="icones/icone-180.png?v=2">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Mais Prática">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Overlock:ital,wght@0,700;0,900;1,700;1,900&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+
 <style>
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -42,16 +40,20 @@ button:focus-visible,a:focus-visible{outline:3px solid #8A4E2C;outline-offset:2p
   .nav-principal a.nav-planos{background:#8A4E2C!important;color:#FFF8F0!important}
 }
 @media (max-width:760px){.nav-principal{display:none!important}}
-.barra{display:none}
+nav.barra{display:none}
 @media (max-width:760px){
-  .barra{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:#FFF;border-top:1px solid #E6D5C3;padding-bottom:env(safe-area-inset-bottom)}
-  .barra a{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;padding:8px 0 9px;font-size:12px;font-weight:800;color:#6E5A4D;text-decoration:none}
-  .barra a[aria-current]{color:#8A4E2C}
+  nav.barra{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:#FFF;border-top:1px solid #E6D5C3;padding-bottom:env(safe-area-inset-bottom)}
+  nav.barra a{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;padding:8px 0 9px;font-size:12px;font-weight:800;color:#6E5A4D;text-decoration:none}
+  nav.barra a[aria-current]{color:#8A4E2C}
   body{padding-bottom:calc(66px + env(safe-area-inset-bottom))}
 }
 h1,h2,h3,h4{font-weight:900!important}h1 *,h2 *,h3 *{font-style:inherit}button,.btn,.chip,.pilula,.cats,.barra,.conta,.nav-principal,.filtros button,.respostas a,header nav a,.indice a,.ver,a[style*="font-weight: 800"],.vipbox .acao a,.comprar{font-family:Overlock,sans-serif!important}
-.barra a{font-size:14px!important}
+nav.barra a{font-size:14px!important}
 </style>
+<meta name="color-scheme" content="only light">
+<link rel="preload" href="fontes/nunito-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="base.css">
+<style id="a-ja">.cad a.ja{display:inline-flex!important;align-items:center;min-height:44px!important;padding:0 6px!important}a[href="comparador.html"]:not(nav a):not([class]){min-height:44px;display:inline-flex;align-items:center}</style>
 </head>
 <body>
 <div style="min-height: 100vh; background: #F5EDE3; color: #3B2A20; font-family: 'Nunito Sans', system-ui, sans-serif">
@@ -59,14 +61,14 @@ h1,h2,h3,h4{font-weight:900!important}h1 *,h2 *,h3 *{font-style:inherit}button,.
   <header style="background: #3B2A20; color: #F5EDE3">
     <div style="max-width: 1180px; margin: 0 auto; padding: 14px 24px; display: flex; flex-wrap: wrap; gap: 14px; align-items: center; justify-content: space-between">
       <a class="topo-marca" href="./" style="display:flex;align-items:center"><img src="icones/logo-claro.svg" alt="Mais Prática" width="227" height="36" style="display:block"></a>
-      <nav id="menu-principal" class="nav-principal" aria-label="Principal" style="display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:15px;font-weight:700"><a href="./" style="color:#F5EDE3;text-decoration:none;padding:10px 12px">Início</a><a href="comparador.html" style="color:#F5EDE3;text-decoration:none;padding:10px 12px">Fraldas</a><a href="casa.html" style="color:#F5EDE3;text-decoration:none;padding:10px 12px">Casa e rotina</a><a href="para-voce.html" style="color:#F5EDE3;text-decoration:none;padding:10px 12px">Para você</a><a href="planos.html" style="color:#F5EDE3;text-decoration:none;padding:10px 12px">Área VIP</a><a href="vip.html" style="color:#F5EDE3;text-decoration:none;padding:10px 12px">Entrar</a></nav>
+      <nav id="menu-principal" class="nav-principal" aria-label="Principal" style="display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:15px;font-weight:700"><a href="./" style="color:#F5EDE3;text-decoration:none;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center">Início</a><a href="ofertas.html" style="color:#F5EDE3;text-decoration:none;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center">Ofertas</a><a href="comparador.html" style="color:#F5EDE3;text-decoration:none;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center">Fraldas</a><a href="casa.html" style="color:#F5EDE3;text-decoration:none;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center">Casa e rotina</a><a href="para-voce.html" aria-current="page" style="color:#E2B48C;text-decoration:none;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center">Para você</a><a href="planos.html" style="color:#F5EDE3;text-decoration:none;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center">Área VIP</a><a href="vip.html" style="color:#F5EDE3;text-decoration:none;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center">Entrar</a></nav>
     </div>
   </header>
 
   <section style="max-width:720px;margin:0 auto;padding:28px 14px;display:flex">
     <form id="perfil" aria-label="Quem é você" style="flex: 1 1 460px; min-width: 0; background: #FFFBF6; border: 1px solid #D9C3AE; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 20px">
       <div style="display: flex; flex-direction: column; gap: 4px">
-        <h2 style="font-family:Overlock,sans-serif;font-style:italic;font-weight:900; font-size: 24px; margin: 0">Conte quem você é</h2>
+        <h1 style="font-family:Overlock,sans-serif;font-style:italic;font-weight:900; font-size: 24px; margin: 0">Conte quem você é</h1>
         <p style="margin: 0; font-size: 14px; color: #6E5A4D">Leva 30 segundos. Você pode mudar quando quiser.</p>
       </div>
 
@@ -172,7 +174,7 @@ h1,h2,h3,h4{font-weight:900!important}h1 *,h2 *,h3 *{font-style:inherit}button,.
   </footer>
 </div>
 
-<nav class="barra" aria-label="Menu"><a href="./" aria-current="page"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9H3z"/></svg>Início</a><a href="comparador.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16v3a8 8 0 0 1-16 0z"/><path d="M8 7v2M16 7v2"/></svg>Fraldas</a><a href="casa.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>Casa</a><a href="planos.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8a2 2 0 0 0 0 4v4h18v-4a2 2 0 0 1 0-4V4H3z"/><path d="M13 4v16" stroke-dasharray="2 2"/></svg>VIP</a><a href="vip.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Entrar</a></nav>
+<nav class="barra" aria-label="Menu"><a href="./"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9H3z"/></svg>Início</a><a href="ofertas.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l1 12H5z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>Ofertas</a><a href="comparador.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16v3a8 8 0 0 1-16 0z"/><path d="M8 7v2M16 7v2"/></svg>Fraldas</a><a href="casa.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>Casa</a><a href="planos.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8a2 2 0 0 0 0 4v4h18v-4a2 2 0 0 1 0-4V4H3z"/><path d="M13 4v16" stroke-dasharray="2 2"/></svg>VIP</a><a href="vip.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Entrar</a></nav>
 <script>
 (function () {
   const F = [["gestante","Gestante"],["puerpera","Puérpera (até 3 meses)"],["amamentando","Amamentando"],["bebe","Mãe de bebê até 1 ano"],["bebe2","Mãe de bebê de 1 a 2 anos"],["crianca","Mãe de criança maior"],["nenhuma","Ainda não sou mãe"]];
@@ -248,7 +250,7 @@ h1,h2,h3,h4{font-weight:900!important}h1 *,h2 *,h3 *{font-style:inherit}button,.
       el("h3", { style: "font-family:Overlock,sans-serif;font-style:italic;font-weight:900;font-size:20px;margin:0;line-height:1.25;color:#3B2A20" }, r.titulo),
       el("p", { style: "margin:0;font-size:15px;line-height:1.5;color:#5C463A" }, r.texto),
       r.link ? el("a", { href: r.link, style: "margin-top:auto;font-weight:800;font-size:15px" }, r.link === "comparador.html" ? "Abrir buscador" : "Abrir")
-             : el("span", { style: "margin-top:auto;font-weight:800;font-size:14px;color:#8C7262" }, "Dica completa em breve")
+             : null
     )));
 
     const nomeFase = (F.find(f => f[0] === s.fase) || [, "Sem fase"])[1];

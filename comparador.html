@@ -19,9 +19,7 @@
 <link rel="apple-touch-icon" href="icones/icone-180.png?v=2">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Mais Prática">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Overlock:ital,wght@0,700;0,900;1,700;1,900&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+
 <style>
 :root{--escuro:#3B2A20;--texto:#5C463A;--suave:#6E5A4D;--fundo:#F5EDE3;--card:#FFFBF6;--borda:#E6D5C4;--terra:#8A4E2C;--verde:#556B3A;--verde-fundo:#E7ECDB;--bege:#EAD9C7}
 *{box-sizing:border-box}
@@ -49,10 +47,12 @@ h1{font-family:Overlock,sans-serif;font-style:italic;font-weight:900;font-size:c
 .cupom-cod{font-family:monospace;font-size:16px;font-weight:800;background:#fff;border:1px solid #C9955F;border-radius:8px;padding:6px 10px}
 .cupom-copiar{min-height:40px;padding:0 14px;border-radius:10px;border:0;background:var(--escuro);color:var(--fundo);font-weight:800}
 .cupom-info{color:#6E5A4D;font-size:13px;width:100%}
-.tag-cupom{font-size:11px;font-weight:800;text-transform:uppercase;background:#8A4E2C;color:#fff;border-radius:999px;padding:3px 8px}
+.tag-cupom{font-size:12px;font-weight:800;text-transform:uppercase;background:#8A4E2C;color:#fff;border-radius:999px;padding:3px 8px}
 .chip{min-height:44px;padding:0 18px;border-radius:999px;border:2px solid #CDB8A5;background:var(--card);color:var(--escuro);font-size:15px;font-weight:700}
 .chip[aria-pressed=true]{background:var(--escuro);border-color:var(--escuro);color:var(--fundo)}
 .chip:disabled{border-style:dashed;background:transparent;color:#7A6558;cursor:default;font-weight:600}
+.chip.lk{display:inline-flex;align-items:center;text-decoration:none}
+@media(max-width:760px){.linha-filtro{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -20px;padding:2px 20px}.linha-filtro::-webkit-scrollbar{display:none}.linha-filtro>*{flex:none}.rotulo{width:auto;min-width:66px}#f-tamanho{flex-wrap:wrap;overflow:visible}.hero{padding-top:22px}.marca span{display:none}#instalar{bottom:calc(76px + env(safe-area-inset-bottom))!important}}
 .tam{min-width:56px;border-radius:12px;padding:0 14px}
 .titulo-lista{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px;margin:14px 0}
 h2{font-family:Overlock,sans-serif;font-style:italic;font-weight:900;font-size:24px;margin:0}
@@ -79,7 +79,7 @@ h2{font-family:Overlock,sans-serif;font-style:italic;font-weight:900;font-size:2
 .oferta .loja{flex:1;font-weight:700;font-size:15px}
 .oferta .valor{font-weight:800;font-size:15px;text-align:right}
 .oferta .valor small{display:block;font-weight:600;font-size:12px;color:var(--suave)}
-.selo{font-size:11px;font-weight:800;color:#FFFBF6;background:var(--verde);padding:3px 8px;border-radius:999px}
+.selo{font-size:12px;font-weight:800;color:#FFFBF6;background:var(--verde);padding:3px 8px;border-radius:999px}
 .seta{width:28px;height:28px;display:flex;align-items:center;justify-content:center;color:var(--terra)}
 .comprar{display:flex;align-items:center;justify-content:center;min-height:50px;border-radius:12px;background:var(--terra);color:#FFF8F0;font-weight:800;font-size:16px;text-decoration:none}
 .vazio{padding:30px;text-align:center;color:var(--suave);background:var(--card);border-radius:18px;border:1px dashed #CDB8A5}
@@ -94,13 +94,17 @@ footer .wrap{padding-top:22px;padding-bottom:40px;font-size:13px;line-height:1.6
 #instalar .sim{background:#E2B48C;color:var(--escuro)}
 #instalar .nao{background:transparent;color:#E2B48C;border:1px solid #6B5345}
 h1,h2,h3,h4{font-weight:900!important}h1 *,h2 *,h3 *{font-style:inherit}button,.btn,.chip,.pilula,.cats,.barra,.conta,.nav-principal,.filtros button,.respostas a,header nav a,.indice a,.ver,a[style*="font-weight: 800"],.vipbox .acao a,.comprar{font-family:Overlock,sans-serif!important}
-.barra a{font-size:14px!important}
+nav.barra a{font-size:14px!important}
 </style>
+<meta name="color-scheme" content="only light">
+<link rel="preload" href="fontes/nunito-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="base.css">
 </head>
 <body>
 <header>
   <div class="wrap">
     <a class="marca" href="./"><img src="icones/logo-claro.svg" alt="Mais Prática" width="202" height="32" style="display:block"><span>Buscador de ofertas</span></a>
+    <nav id="menu-principal" class="nav-principal" aria-label="Principal" style="display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:15px;font-weight:700"><a href="./" style="color:#F5EDE3;text-decoration:none;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center">Início</a><a href="ofertas.html" style="color:#F5EDE3;text-decoration:none;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center">Ofertas</a><a href="comparador.html" aria-current="page" style="color:#E2B48C;text-decoration:none;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center">Fraldas</a><a href="casa.html" style="color:#F5EDE3;text-decoration:none;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center">Casa e rotina</a><a href="para-voce.html" style="color:#F5EDE3;text-decoration:none;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center">Para você</a><a href="planos.html" style="color:#F5EDE3;text-decoration:none;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center">Área VIP</a><a href="vip.html" style="color:#F5EDE3;text-decoration:none;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center">Entrar</a></nav>
     <div class="atualizado" id="atualizado">Carregando preços…</div>
   </div>
 </header>
@@ -116,9 +120,9 @@ h1,h2,h3,h4{font-weight:900!important}h1 *,h2 *,h3 *{font-style:inherit}button,.
     <div class="linha-filtro">
       <span class="rotulo">Categoria</span>
       <button class="chip" aria-pressed="true">Fraldas</button>
-      <button class="chip" disabled>Lenços umedecidos · em breve</button>
-      <button class="chip" disabled>Higiene · em breve</button>
-      <button class="chip" disabled>Enxoval · em breve</button>
+      <a class="chip lk" href="ofertas.html?i=lenco-umedecido">Lenços umedecidos</a>
+      <a class="chip lk" href="ofertas.html?i=pomada-para-assaduras">Pomadas</a>
+      <a class="chip lk" href="ofertas.html?s=bebe">Mais para o bebê</a>
     </div>
     <div class="linha-filtro" id="f-tipo"><span class="rotulo">Tipo</span></div>
     <div class="linha-filtro" id="f-marca"><span class="rotulo">Marca</span></div>
@@ -150,6 +154,7 @@ h1,h2,h3,h4{font-weight:900!important}h1 *,h2 *,h3 *{font-style:inherit}button,.
     <div style="margin-top:10px">@ellenrodriguesr9</div>
   </div>
 </footer>
+<nav class="barra" aria-label="Menu"><a href="./"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9H3z"/></svg>Início</a><a href="ofertas.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l1 12H5z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>Ofertas</a><a href="comparador.html" aria-current="page"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16v3a8 8 0 0 1-16 0z"/><path d="M8 7v2M16 7v2"/></svg>Fraldas</a><a href="casa.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>Casa</a><a href="planos.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8a2 2 0 0 0 0 4v4h18v-4a2 2 0 0 1 0-4V4H3z"/><path d="M13 4v16" stroke-dasharray="2 2"/></svg>VIP</a><a href="vip.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Entrar</a></nav>
 
 <div id="instalar" role="dialog" aria-label="Instalar app">
   <span id="instalar-texto">Quer o Mais Prática como app no seu celular?</span>
@@ -184,9 +189,11 @@ let estado = { tipo: lembrar("mp-tipo") || "Todos", marca: lembrar("mp-marca") |
 function botoes(alvo, opcoes, atual, aoEscolher, extraClasse = "") {
   const box = document.getElementById(alvo);
   box.querySelectorAll("button").forEach(b => b.remove());
+  const x = box.scrollLeft;
   for (const op of opcoes) {
     box.append(el("button", { class: "chip " + extraClasse, "aria-pressed": String(op === atual), onclick: () => aoEscolher(op) }, op));
   }
+  box.scrollLeft = x;
 }
 
 function render() {

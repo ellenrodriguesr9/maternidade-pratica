@@ -16,7 +16,7 @@ import unicodedata
 from datetime import datetime
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from catalogo import CATALOGO
+from catalogo import CATALOGO, COMECO, NUNCA
 import atualizar as base  # reaproveita a chamada assinada da API da Shopee
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -125,6 +125,11 @@ SETOR = {"Cama e banho": "cama", "Cozinha": "cozinha", "Limpeza": "limpeza", "Or
 SETOR_ITEM = {"Piscina infantil": "piscina", "Air fryer": "eletro", "Toalha de mesa": "cozinha", "Jogo de taças": "cozinha"}
 
 
+def serve(nome):
+    n = " " + " ".join(re.findall(r"[a-z0-9]+", sem_acento(nome))) + " "
+    return not any(" " + x + " " in n for x in NUNCA)
+
+
 def ofertas():
     """Página "Ofertas": vários anúncios de cada item. Grava data/ofertas.json."""
     saida = os.path.join(RAIZ, "data", "ofertas.json")
@@ -136,7 +141,8 @@ def ofertas():
             pass
     pedidos = []
     for grupo, item, busca, obrig, proib, prio, *extra in ITENS:
-        pedidos.append((SETOR_ITEM.get(item) or SETOR[grupo], item, prio == "essencial", busca, obrig, proib, extra[0] if extra else 0, False, None))
+        comeco, fora = COMECO.get(item, (None, []))
+        pedidos.append((SETOR_ITEM.get(item) or SETOR[grupo], item, prio == "essencial", busca, obrig, proib + fora, extra[0] if extra else 0, False, comeco))
     for setor, item, busca, comeco, obrig, proib, minimo, oficial in CATALOGO:
         pedidos.append((setor, item, False, busca, obrig, proib, minimo, oficial, comeco))
     for grupo, item, busca, obrig, proib, minimo, oficial, comeco in VERAO:
@@ -150,6 +156,8 @@ def ofertas():
             lista, titulos = [], set()
             for preco, nota, vendas, nd in sorted(bons, key=lambda x: -x[2]):  # os mais vendidos primeiro
                 chave, titulo = str(nd.get("itemId")), sem_acento(nd.get("productName"))[:45]
+                if not serve(nd.get("productName")):
+                    continue
                 if chave in vistos or titulo in titulos or not str(nd.get("offerLink") or "").startswith("https://"):
                     continue
                 vistos.add(chave)
@@ -175,6 +183,9 @@ def ofertas():
         return
     agora = datetime.now(base.BRT).strftime("%d/%m/%Y às %H:%M")
     json.dump({"atualizado_em": agora, "itens": itens}, open(saida, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    # versão leve para a página inicial: só os 3 mais vendidos de cada item
+    leve = [{**i, "ofertas": i["ofertas"][:3]} for i in itens]
+    json.dump({"atualizado_em": agora, "itens": leve}, open(os.path.join(RAIZ, "data", "ofertas-inicio.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     print(f"Ofertas: {total} links em {len(itens)} itens.")
 
 

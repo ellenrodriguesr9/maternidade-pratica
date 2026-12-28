@@ -7,6 +7,24 @@ Para incluir um item novo, copie uma linha:
 "|" separa alternativas (ex.: "lencol|lencois").
 """
 
+# Nunca entram na página de ofertas (fora de época ou não recomendado para bebês)
+NUNCA = ["natal", "natalina", "natalino", "papai noel", "ninho", "redutor", "posicionador", "anti refluxo", "antirrefluxo", "protetor de berco",
+         "travesseiro bebe", "travesseiro de bebe", "andador", "ambar", "boia de pescoco", "atacado", "revenda", "replica", "usado", "sexy", "sensual"]
+
+# Itens da página Casa: como o título precisa começar (evita "porta-travesseiro" na lista de travesseiros)
+COMECO = {
+    "Travesseiro": ("travesseiro", ["colcha", "cobre leito", "porta travesseiro", "cervical"]),
+    "Jogo de panelas antiaderente": ("jogo|kit|conjunto|panela", []),
+    "Organizador de gaveta": ("organizador|colmeia|kit|divisoria", ["penteadeira"]),
+    "Caixa organizadora com tampa": ("caixa|kit|conjunto|organizador", []),
+    "Cesto de roupa suja": ("cesto|cesta|kit cesto", []),
+    "Lancheira térmica infantil": ("lancheira|bolsa termica|marmita lancheira|kit lancheira", ["necessaire", "adulto"]),
+    "Garrafa de água infantil": ("garrafa|garrafinha|squeeze|copo", []),
+    "Air fryer": ("fritadeira|air fryer|airfryer", []),
+    "Toalha de mesa": ("toalha|kit", []),
+    "Escova sanitária com suporte": ("escova|kit", []),
+}
+
 CATALOGO = [
     # Cama e banho
     ("cama", "Protetor de travesseiro", "protetor de travesseiro impermeavel", "protetor|capa|kit", ["travesseiro", "protetor|protetora"], ["bebe", "berco"], 5, False),

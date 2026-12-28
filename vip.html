@@ -10,9 +10,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icones/icone-192.png?v=2">
 <link rel="apple-touch-icon" href="icones/icone-180.png?v=2">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Overlock:ital,wght@0,700;0,900;1,700;1,900&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+
 <style>
 *{box-sizing:border-box}
 body{margin:0;background:#F5EDE3;color:#3B2A20;font-family:'Nunito Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
@@ -50,18 +48,17 @@ input{width:100%;min-height:52px;border:2px solid #D9C3AE;border-radius:14px;pad
 .cupom code{font-size:18px;font-weight:800;letter-spacing:.06em;background:#F3E2CF;color:#8A4E2C;padding:8px 12px;border-radius:10px}
 [hidden]{display:none!important}
 h1,h2,h3,h4{font-weight:900!important}h1 *,h2 *,h3 *{font-style:inherit}button,.btn,.chip,.pilula,.cats,.barra,.conta,.nav-principal,.filtros button,.respostas a,header nav a,.indice a,.ver,a[style*="font-weight: 800"],.vipbox .acao a,.comprar{font-family:Overlock,sans-serif!important}
-.barra a{font-size:14px!important}
+nav.barra a{font-size:14px!important}
 </style>
+<meta name="color-scheme" content="only light">
+<link rel="preload" href="fontes/nunito-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="base.css">
 </head>
 <body>
 <header>
   <div class="topo">
     <a class="marca" href="./"><img src="icones/logo-claro.svg" alt="Mais Prática" width="227" height="36" style="display:block"></a>
-    <nav aria-label="Principal">
-      <a href="./">Início</a>
-      <a href="comparador.html">Buscador</a>
-      <a href="planos.html#planos" style="color:#E2B48C">Planos</a>
-    </nav>
+    <nav id="menu-principal" class="nav-principal" aria-label="Principal" style="display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:15px;font-weight:700"><a href="./" style="color:#F5EDE3;text-decoration:none;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center">Início</a><a href="ofertas.html" style="color:#F5EDE3;text-decoration:none;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center">Ofertas</a><a href="comparador.html" style="color:#F5EDE3;text-decoration:none;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center">Fraldas</a><a href="casa.html" style="color:#F5EDE3;text-decoration:none;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center">Casa e rotina</a><a href="para-voce.html" style="color:#F5EDE3;text-decoration:none;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center">Para você</a><a href="planos.html" style="color:#F5EDE3;text-decoration:none;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center">Área VIP</a><a href="vip.html" aria-current="page" style="color:#E2B48C;text-decoration:none;padding:10px 12px;min-height:44px;display:inline-flex;align-items:center">Entrar</a></nav>
   </div>
 </header>
 
@@ -138,8 +135,9 @@ h1,h2,h3,h4{font-weight:900!important}h1 *,h2 *,h3 *{font-style:inherit}button,.
     Seu e-mail é usado só para liberar o seu acesso. A assinatura é feita e cancelada pela Hotmart.
   </div>
 </footer>
+<nav class="barra" aria-label="Menu"><a href="./"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9H3z"/></svg>Início</a><a href="ofertas.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l1 12H5z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>Ofertas</a><a href="comparador.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16v3a8 8 0 0 1-16 0z"/><path d="M8 7v2M16 7v2"/></svg>Fraldas</a><a href="casa.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>Casa</a><a href="planos.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8a2 2 0 0 0 0 4v4h18v-4a2 2 0 0 1 0-4V4H3z"/><path d="M13 4v16" stroke-dasharray="2 2"/></svg>VIP</a><a href="vip.html" aria-current="page"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Entrar</a></nav>
 
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+<script src="supabase-2.121.0.js"></script>
 <script>
 // Chaves PÚBLICAS do Supabase (a "anon key" pode ficar no site; a proteção é feita pelas regras do banco).
 const SUPABASE_URL = "https://kwlevtqodtavhdsnvbon.supabase.co";
@@ -155,7 +153,7 @@ const SUPABASE_ANON = "sb_publishable_y8dYyGX5PJM4ebJqPFXtbA_Sq8wGSTx";
   function erro(txt) { const e = $("msg-erro"); e.textContent = txt; e.hidden = !txt; }
 
   if (!window.supabase || SUPABASE_URL.startsWith("COLE_")) {
-    $("carregando").textContent = "A Área VIP está sendo preparada. Volte em instantes.";
+    $("carregando").textContent = "Não consegui abrir o login. Confira a internet e recarregue a página.";
     return;
   }
   const sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON, {
@@ -169,12 +167,12 @@ const SUPABASE_ANON = "sb_publishable_y8dYyGX5PJM4ebJqPFXtbA_Sq8wGSTx";
     erro("");
     const email = $("email").value.trim().toLowerCase();
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return erro("Confira o e-mail digitado.");
-    $("btn-enviar").disabled = true;
+    $("btn-enviar").disabled = true; $("btn-enviar").textContent = "Enviando…";
     const { error } = await sb.auth.signInWithOtp({
       email,
       options: { emailRedirectTo: location.origin + location.pathname, shouldCreateUser: true },
     });
-    $("btn-enviar").disabled = false;
+    $("btn-enviar").disabled = false; $("btn-enviar").textContent = "Receber código";
     if (error) {
       return erro(/rate|limit|seconds/i.test(error.message)
         ? "Espere um minutinho antes de pedir outro código."
@@ -192,9 +190,10 @@ const SUPABASE_ANON = "sb_publishable_y8dYyGX5PJM4ebJqPFXtbA_Sq8wGSTx";
     erro("");
     const token = $("codigo").value.replace(/\D/g, "");
     if (token.length < 6) return erro("O código tem 6 números.");
-    $("btn-codigo").disabled = true;
+    $("btn-codigo").disabled = true; $("btn-codigo").textContent = "Entrando…";
     const { error } = await sb.auth.verifyOtp({ email: emailAtual, token, type: "email" });
-    $("btn-codigo").disabled = false;
+    $("btn-codigo").disabled = false; $("btn-codigo").textContent = "Entrar";
+    if (error && /fetch|network/i.test(error.message)) return erro("A internet falhou. Tente de novo.");
     if (error) return erro("Código inválido ou vencido. Peça um novo.");
   });
 
@@ -258,7 +257,18 @@ const SUPABASE_ANON = "sb_publishable_y8dYyGX5PJM4ebJqPFXtbA_Sq8wGSTx";
       return mostrar("tela-entrar");
     }
     const email = (sessao.user.email || "").toLowerCase();
-    const { data } = await sb.from("vip").select("status,plano,acesso_ate").eq("email", email).maybeSingle();
+    let data = null, falha = null;
+    for (let n = 0; n < 3; n++) { // internet do celular oscila: tenta de novo antes de desistir
+      ({ data, error: falha } = await sb.from("vip").select("status,plano,acesso_ate").eq("email", email).maybeSingle());
+      if (!falha) break;
+      await new Promise((ok) => setTimeout(ok, 800 * (n + 1)));
+    }
+    if (falha) {
+      telas.forEach((t) => ($(t).hidden = true));
+      $("carregando").textContent = "Você está logada, mas não consegui conferir a sua assinatura agora. Recarregue a página em instantes.";
+      $("carregando").hidden = false;
+      return;
+    }
     if (valido(data)) {
       try { localStorage.setItem("mp_vip", "1"); } catch (e) {}
       let txt = "Você entrou com " + email + ".";

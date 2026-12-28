@@ -5,7 +5,7 @@
   const lib = () => new Promise((ok, erro) => {
     if (window.supabase) return ok();
     const s = document.createElement("script");
-    s.src = "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js";
+    s.src = "supabase-2.121.0.js";
     s.onload = ok; s.onerror = erro; document.head.append(s);
   });
   window.mpVip = async function (nome) {

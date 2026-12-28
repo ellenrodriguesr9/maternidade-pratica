@@ -19,9 +19,7 @@
 <link rel="apple-touch-icon" href="icones/icone-180.png?v=2">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Mais Prática">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Overlock:ital,wght@0,700;0,900;1,700;1,900&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+
 <style>
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -37,7 +35,7 @@ header{background:#3B2A20;color:#F5EDE3}
 .marca{grid-area:marca;display:flex;align-items:center;gap:10px;color:#F5EDE3;text-decoration:none;font:italic 900 24px Overlock,sans-serif}
 .marca i{width:38px;height:38px;flex:none;border-radius:11px;background:#E2B48C;color:#3B2A20;display:flex;align-items:center;justify-content:center;font:800 15px 'Nunito Sans',sans-serif}
 .busca{grid-area:busca;display:flex;align-items:center;gap:10px;background:#FFF;border-radius:12px;padding:0 6px 0 14px;height:52px;color:#8C7667;min-width:0}
-.busca input{flex:1;min-width:0;border:0;outline:0;background:transparent;font-size:16px;color:#3B2A20}
+.busca input{min-height:44px;flex:1;min-width:0;border:0;outline:0;background:transparent;font-size:16px;color:#3B2A20}
 .busca button{height:42px;padding:0 20px;border:0;border-radius:9px;background:#8A4E2C;color:#FFF8F0;font-weight:800;font-size:15px}
 .conta{grid-area:conta;display:flex;gap:8px}
 .conta a{display:flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;color:#F5EDE3;text-decoration:none;font-weight:800}
@@ -55,7 +53,7 @@ main{display:flex;flex-direction:column;gap:22px;padding-top:20px;padding-bottom
 .lado .v{background:#3B2A20;color:#F5EDE3}.lado .v .sobre{color:#E2B48C}
 .lado .c{background:#E7EDDD;color:#2F4220}
 .caixa{background:#FFFBF6;border:1px solid #E6D5C3;border-radius:20px;padding:20px 24px 24px}
-.cats{display:grid;grid-template-columns:repeat(8,1fr);gap:16px 8px}
+.cats{display:grid;grid-template-columns:repeat(9,1fr);gap:16px 8px}
 .cats a,.cats button{display:flex;flex-direction:column;align-items:center;gap:7px;border:0;background:none;padding:0;color:#3B2A20;text-decoration:none;font-weight:700;font-size:13.5px;line-height:1.2;text-align:center}
 .cats span{width:68px;height:68px;border-radius:50%;display:flex;align-items:center;justify-content:center}
 .titulo{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px}
@@ -72,7 +70,7 @@ main{display:flex;flex-direction:column;gap:22px;padding-top:20px;padding-bottom
 .card .foto{aspect-ratio:1/1;background:#FFF;display:flex;align-items:center;justify-content:center;color:#C9B19B}
 .card .foto img{width:100%;height:100%;object-fit:contain}
 .card .txt{padding:8px 10px 12px;display:flex;flex-direction:column;gap:4px;background:#FFFBF6;flex:1}
-.selo{align-self:flex-start;font-size:10.5px;font-weight:800;border-radius:6px;padding:2px 6px;background:#B23A12;color:#FFF}
+.selo{align-self:flex-start;font-size:12px;font-weight:800;border-radius:6px;padding:2px 6px;background:#B23A12;color:#FFF}
 .selo.verde{background:#E7EDDD;color:#3E5228}
 .nome{font-size:13px;line-height:1.3;height:34px;overflow:hidden}
 .preco{font:italic 900 23px Overlock,sans-serif}
@@ -104,7 +102,7 @@ main{display:flex;flex-direction:column;gap:22px;padding-top:20px;padding-bottom
   .heroi p{font-size:14px}
   .lado{display:none}
   .caixa{padding:16px 14px;border-radius:18px}
-  .cats{grid-template-columns:repeat(4,1fr);gap:16px 4px}
+  .cats{grid-template-columns:repeat(3,1fr);gap:16px 4px}
   .cats span{width:58px;height:58px}
   .cats a,.cats button{font-size:12.5px}
   .titulo h2{font-size:21px}
@@ -128,6 +126,7 @@ h1,h2,h3,h4{font-weight:900!important}h1 *,h2 *,h3 *{font-style:inherit}button,.
 .barra a{font-size:14px!important}
 .cats a,.cats button{font-size:16px}.conta a,.pilula,.busca button,.titulo .ver{font-size:17px}.filtros button,.respostas a{font-size:16.5px}.vipbox .acao a{font-size:18px}.heroi h1{font-size:46px}.titulo h2{font-size:29px}
 @media (max-width:760px){.cats a,.cats button{font-size:14.5px}.heroi h1{font-size:28px}.titulo h2{font-size:24px}}
+.vermais{display:flex;align-items:center;justify-content:center;min-height:54px;max-width:420px;margin:16px auto 0;padding:0 22px;border-radius:14px;background:#3B2A20;color:#F5EDE3;text-decoration:none;text-align:center;font:900 19px Overlock,sans-serif}.vermais:hover{color:#FFF}
 .carrossel{position:relative;min-width:0;border-radius:20px;overflow:hidden;background:#3B2A20}
 .trilho{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
 .trilho::-webkit-scrollbar{display:none}
@@ -145,6 +144,9 @@ h1,h2,h3,h4{font-weight:900!important}h1 *,h2 *,h3 *{font-style:inherit}button,.
 #h-pontos button[aria-current=true]::before{width:20px;opacity:1}
 @media (max-width:760px){.heroi .h-tit{font-size:26px}.h-foto{width:104px;height:104px;border-radius:14px}.heroi{gap:12px!important;padding-bottom:56px!important}.heroi .pilula{padding:0 16px}.h-txt{gap:8px}.carrossel{border-radius:18px}}
 </style>
+<meta name="color-scheme" content="only light">
+<link rel="preload" href="fontes/nunito-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="base.css">
 </head>
 <body>
 
@@ -236,7 +238,7 @@ h1,h2,h3,h4{font-weight:900!important}h1 *,h2 *,h3 *{font-style:inherit}button,.
       </div>
     </div>
 
-    <section class="caixa" aria-label="Categorias"><div class="cats"><a href="comparador.html"><span style="background:#F3E2CF;color:#8A4E2C"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16v3a8 8 0 0 1-16 0z"/><path d="M8 7v2M16 7v2"/></svg></span>Fraldas</a><a href="casa.html#casa-nova"><span style="background:#E7EDDD;color:#556B3A"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></span>Casa nova</a><a href="casa.html#limpeza"><span style="background:#E3EDF2;color:#2F5E73"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 21h10"/><path d="M9 21V11h6v10"/><path d="M10 11V6l4-3v8"/></svg></span>Limpeza</a><button type="button" data-ir="organizar"><span style="background:#F6E9E1;color:#8A4E2C"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="6" rx="1"/><rect x="3" y="14" width="18" height="6" rx="1"/><path d="M10 7h4M10 17h4"/></svg></span>Organização</button><button type="button" data-ir="cozinha"><span style="background:#F8EEDB;color:#8A5A12"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11h16v2a6 6 0 0 1-6 6h-4a6 6 0 0 1-6-6z"/><path d="M8 7c0-1.5 1-1.5 1-3M12 7c0-1.5 1-1.5 1-3M16 7c0-1.5 1-1.5 1-3"/></svg></span>Cozinha</button><button type="button" data-ir="filhos"><span style="background:#ECE7F1;color:#5B4578"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="7" r="3"/><path d="M6 21v-2a6 6 0 0 1 12 0v2"/></svg></span>Filhos</button><a href="vip.html"><span style="background:#F7E1DA;color:#B23A12"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8a2 2 0 0 0 0 4v4h18v-4a2 2 0 0 1 0-4V4H3z"/><path d="M13 4v16" stroke-dasharray="2 2"/></svg></span>Cupons VIP</a><a href="para-voce.html"><span style="background:#EFE6DA;color:#3B2A20"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10z"/></svg></span>Para você</a></div></section>
+    <section class="caixa" aria-label="Categorias"><div class="cats"><a href="ofertas.html"><span style="background:#F7E1DA;color:#B23A12"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l1 12H5z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg></span>Todas as ofertas</a><a href="comparador.html"><span style="background:#F3E2CF;color:#8A4E2C"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16v3a8 8 0 0 1-16 0z"/><path d="M8 7v2M16 7v2"/></svg></span>Fraldas</a><a href="casa.html#casa-nova"><span style="background:#E7EDDD;color:#556B3A"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></span>Casa nova</a><a href="casa.html#limpeza"><span style="background:#E3EDF2;color:#2F5E73"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 21h10"/><path d="M9 21V11h6v10"/><path d="M10 11V6l4-3v8"/></svg></span>Limpeza</a><button type="button" data-ir="organizar"><span style="background:#F6E9E1;color:#8A4E2C"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="6" rx="1"/><rect x="3" y="14" width="18" height="6" rx="1"/><path d="M10 7h4M10 17h4"/></svg></span>Organização</button><button type="button" data-ir="cozinha"><span style="background:#F8EEDB;color:#8A5A12"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11h16v2a6 6 0 0 1-6 6h-4a6 6 0 0 1-6-6z"/><path d="M8 7c0-1.5 1-1.5 1-3M12 7c0-1.5 1-1.5 1-3M16 7c0-1.5 1-1.5 1-3"/></svg></span>Cozinha</button><button type="button" data-ir="filhos"><span style="background:#ECE7F1;color:#5B4578"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="7" r="3"/><path d="M6 21v-2a6 6 0 0 1 12 0v2"/></svg></span>Filhos</button><a href="vip.html"><span style="background:#F7E1DA;color:#B23A12"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8a2 2 0 0 0 0 4v4h18v-4a2 2 0 0 1 0-4V4H3z"/><path d="M13 4v16" stroke-dasharray="2 2"/></svg></span>Cupons VIP</a><a href="para-voce.html"><span style="background:#EFE6DA;color:#3B2A20"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10z"/></svg></span>Para você</a></div></section>
 
     <section aria-label="Ferramentas">
       <div class="titulo"><h2>Ferramentas para o seu dia</h2></div>
@@ -244,7 +246,7 @@ h1,h2,h3,h4{font-weight:900!important}h1 *,h2 *,h3 *{font-style:inherit}button,.
       <div class="respostas ferr"><a href="organizacao.html"><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 10h16M8 15l2 2 4-4"/></svg></span><em>Organize a semana<small>Limpeza, cardápio e planner</small></em><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><a href="receitinhas.html"><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11h16v2a6 6 0 0 1-6 6h-4a6 6 0 0 1-6-6z"/><path d="M9 7c0-1.500 1-1.500 1-3M14 7c0-1.500 1-1.500 1-3"/></svg></span><em>Receitinhas do bebê<small>Com foto e passo a passo</small></em><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><a href="comidinhas.html"><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 8c-2-3-7-2-7 3 0 5 3 10 7 10s7-5 7-10c0-5-5-6-7-3z"/><path d="M12 8c0-2 1-4 3-5"/></svg></span><em>Primeiras comidinhas<small>Como cortar e oferecer</small></em><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><a href="calculadora.html"><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h.01M12 12h.01M16 12h.01M8 16h.01M12 16h.01M16 16h.01"/></svg></span><em>Calculadora de fraldas<small>Quanto usa e quanto custa</small></em><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a></div>
     </section>
 
-    <a class="viaja" href="viagens.html"><img src="imagens/gramado.jpg" alt="" width="1100" height="714" loading="lazy"><span class="vt"><span class="sobre">Viagens em família</span><strong>Gramado com crianças</strong><span>Passeios grátis, dias de chuva, bebê e mala pronta.</span><span class="vb">Ver o roteiro</span></span></a>
+    <a class="viaja" href="viagens.html"><img src="imagens/gramado.jpg" srcset="imagens/gramado-m.jpg 720w, imagens/gramado.jpg 1100w" sizes="(max-width:760px) 94vw, 300px" alt="" width="1100" height="714" loading="lazy"><span class="vt"><span class="sobre">Viagens em família</span><strong>Gramado com crianças</strong><span>Passeios grátis, dias de chuva, bebê e mala pronta.</span><span class="vb">Ver o roteiro</span></span></a>
 
     <section class="caixa" id="sec-ofertas">
       <div class="titulo">
@@ -267,10 +269,11 @@ h1,h2,h3,h4{font-weight:900!important}h1 *,h2 *,h3 *{font-style:inherit}button,.
         <button type="button" data-v="viagem">Viagem</button>
       </div>
       <div class="grade" id="verao-itens"></div>
+      <a class="vermais" id="verao-mais" href="ofertas.html?s=praia">Ver mais produtos de verão</a>
     </section>
 
     <section id="sec-casa" style="scroll-margin-top:12px">
-      <div class="titulo"><h2>Para a sua casa</h2><a class="ver" href="casa.html#itens">Ver tudo</a></div>
+      <div class="titulo"><h2>Para a sua casa</h2><a class="ver" href="ofertas.html">Ver tudo</a></div>
       <div class="filtros" role="group" aria-label="Filtrar">
         <button type="button" data-g="todos" aria-pressed="true">Todos</button>
         <button type="button" data-g="essencial" aria-pressed="false">Compre primeiro</button>
@@ -280,6 +283,7 @@ h1,h2,h3,h4{font-weight:900!important}h1 *,h2 *,h3 *{font-style:inherit}button,.
         <button type="button" data-g="filhos" aria-pressed="false">Filhos</button>
       </div>
       <div class="grade" id="casa-itens"></div>
+      <a class="vermais" id="casa-mais" href="ofertas.html">Ver mais produtos</a>
     </section>
 
     <section>
@@ -303,7 +307,7 @@ h1,h2,h3,h4{font-weight:900!important}h1 *,h2 *,h3 *{font-style:inherit}button,.
 
   <p class="publi">Publicidade: este site tem links de afiliada da Shopee, do Mercado Livre, da Amazon e da Pague Menos. Se você comprar por eles, o site recebe uma comissão, sem custo a mais para você. Como associada Amazon, recebo por compras qualificadas. Os preços podem mudar a qualquer momento; confira o valor final na loja. Foto de Gramado: <a href="https://commons.wikimedia.org/wiki/File:Centro_de_Gramado,_RS.jpg" target="_blank" rel="noopener">Yeuxpapilon</a>, CC BY-SA 4.0.</p>
 </main>
-<nav class="barra" aria-label="Menu"><a href="./" aria-current="page"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9H3z"/></svg>Início</a><a href="comparador.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16v3a8 8 0 0 1-16 0z"/><path d="M8 7v2M16 7v2"/></svg>Fraldas</a><a href="casa.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>Casa</a><a href="planos.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8a2 2 0 0 0 0 4v4h18v-4a2 2 0 0 1 0-4V4H3z"/><path d="M13 4v16" stroke-dasharray="2 2"/></svg>VIP</a><a href="vip.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Entrar</a></nav>
+<nav class="barra" aria-label="Menu"><a href="./" aria-current="page"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9H3z"/></svg>Início</a><a href="ofertas.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l1 12H5z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>Ofertas</a><a href="comparador.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16v3a8 8 0 0 1-16 0z"/><path d="M8 7v2M16 7v2"/></svg>Fraldas</a><a href="casa.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>Casa</a><a href="planos.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8a2 2 0 0 0 0 4v4h18v-4a2 2 0 0 1 0-4V4H3z"/><path d="M13 4v16" stroke-dasharray="2 2"/></svg>VIP</a><a href="vip.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Entrar</a></nav>
 <script>
 // Volta do login do Mercado Livre (?code=TG-...): o código é mostrado na página do buscador
 if (/[?&]code=TG-/.test(location.search)) location.replace("comparador.html" + location.search);
@@ -318,7 +322,7 @@ const brl = (v) => "R$\u00a0" + v.toFixed(2).replace(".", ",").replace(/\B(?=(\d
 const https = (u) => (typeof u === "string" && /^https:\/\//.test(u) ? u : null);
 const limpo = (s) => String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 function el(tag, cls, txt) { const e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; }
-let fraldas = [], casa = [], verao = [], gv = "todos", grupo = "todos", quando = "";
+let extras = [], fraldas = [], casa = [], verao = [], gv = "todos", grupo = "todos", quando = "";
 
 function card(o) {
   const a = el("a", "card" + (o.urgente ? " urgente" : ""));
@@ -328,6 +332,7 @@ function card(o) {
   const t = el("div", "txt");
   t.appendChild(el("span", "selo" + (o.urgente ? "" : " verde"), o.selo));
   t.appendChild(el("span", "nome", o.nome));
+  if (o.desde) t.appendChild(el("span", "info", "a partir de"));
   t.appendChild(el("span", "preco", brl(o.preco)));
   t.appendChild(el("span", "info", o.info));
   a.append(quadro, t);
@@ -356,6 +361,21 @@ function prepararCasa(lista) {
     info: "★ " + String(i.oferta.nota).replace(".", ",") + " · " + i.oferta.vendas.toLocaleString("pt-BR") + " vendidos" }));
 }
 
+// Vários anúncios por item (página de ofertas): um de cada item aqui, todos na busca
+let todosLinks = [];
+const linha = (i, o) => ({ setor: i.setor, grupo: i.item, primeiro: i.primeiro, selo: o.o ? "Loja oficial" : i.item, nome: o.n, preco: o.p, link: o.l, imagem: o.i, desde: o.d, info: "★ " + String(o.e).replace(".", ",") + " · " + o.v.toLocaleString("pt-BR") + " vendidos" });
+function listarLinks(itens) { todosLinks = itens.flatMap((i) => i.ofertas.filter((o) => https(o.l)).map((o) => linha(i, o))); }
+function prepararExtras(itens) {
+  if (!pediu) listarLinks(itens);
+  // uma rodada com um anúncio de cada item e, se faltar, outra com o segundo
+  const novos = itens.filter((i) => !i.primeiro).concat(itens.filter((i) => i.primeiro)), out = [];
+  for (let r = 0; r < 3; r++) for (const i of novos) { const v = i.ofertas.filter((o) => https(o.l)); if (v[r]) out.push(linha(i, v[r])); }
+  extras = out;
+  // no verão, os cartões mostram o mais escolhido (mais vendido) de cada item
+  verao = verao.map((v) => { const i = itens.find((x) => x.item === v.item); return i ? { ...v, ...linha(i, i.ofertas[0]), grupo: v.grupo } : v; });
+  itensVerao();
+}
+
 function ofertas() {
   const marcas = new Set(), sel = [];
   for (const f of fraldas) {                      // uma por marca primeiro, sem fralda de praia
@@ -379,13 +399,20 @@ function ehVerao() {
   return (m === 12 && d >= 21) || m <= 2 || (m === 3 && d <= 20);
 }
 function itensVerao() {
-  $("verao-itens").replaceChildren(...verao.filter((i) => gv === "todos" || i.v === gv).map(card));
+  let vv = verao.filter((i) => i.v === gv);
+  if (gv === "todos") { // mistura praia, brinquedos, calor e viagem
+    const g = ["praia", "brinquedos", "calor", "viagem"].map((k) => verao.filter((i) => i.v === k)); vv = [];
+    for (let r = 0; r < 12; r++) g.forEach((l) => { if (l[r]) vv.push(l[r]); });
+  }
+  $("verao-itens").replaceChildren(...vv.slice(0, window.innerWidth <= 760 ? 8 : 12).map(card));
   document.querySelectorAll("#sec-verao .filtros button").forEach((b) => { b.setAttribute("aria-pressed", String(b.dataset.v === gv)); b.hidden = b.dataset.v !== "todos" && !verao.some((i) => i.v === b.dataset.v); });
+  const [vs, vt] = { calor: ["calor", "para o calor"], viagem: ["viagem", "para viagem"], brinquedos: ["brincar", "de brinquedos de praia"] }[gv] || ["praia", "de praia e verão"];
+  $("verao-mais").href = "ofertas.html?s=" + vs; $("verao-mais").textContent = "Ver mais produtos " + vt;
   $("sec-verao").hidden = !verao.length;
 }
 function ligarVerao(lista) {
   const NOMES = { praia: "Praia", brinquedos: "Brinquedos", calor: "Vença o calor", viagem: "Viagem" };
-  verao = lista.filter((i) => i.oferta && https(i.oferta.link)).map((i) => ({ v: i.prioridade, grupo: "verao " + i.grupo, nome: i.item, preco: i.oferta.preco, link: i.oferta.link, imagem: i.oferta.imagem,
+  verao = lista.filter((i) => i.oferta && https(i.oferta.link)).map((i) => ({ item: i.item, v: i.prioridade, grupo: "verao " + i.grupo, nome: i.item, preco: i.oferta.preco, link: i.oferta.link, imagem: i.oferta.imagem,
     selo: i.oferta.oficial ? "Loja oficial" : NOMES[i.prioridade] || i.grupo, info: "★ " + String(i.oferta.nota).replace(".", ",") + " · " + i.oferta.vendas.toLocaleString("pt-BR") + " vendidos" }));
   if (!verao.length) return;
   const roupa = (i) => /biqu|mai/i.test(i.nome);
@@ -407,18 +434,25 @@ function ligarVerao(lista) {
 }
 
 function itensCasa() {
-  const vis = casa.filter((i) => grupo === "todos" || (grupo === "cozinha" ? limpo(i.grupo) === "cozinha" : grupo === "limpeza" ? limpo(i.grupo) === "limpeza" : i.prioridade === grupo));
+  // Cada aba mostra produtos diferentes: primeiro os itens que não estão em "Compre primeiro"
+  const doSetor = grupo === "todos" || grupo === "essencial" ? [] : extras.filter((i) => i.setor === grupo);
+  const base = casa.filter((i) => grupo === "todos" || (grupo === "cozinha" || grupo === "limpeza" ? limpo(i.grupo) === grupo : i.prioridade === grupo));
+  const vis = doSetor.length ? doSetor : base;
   const sl = (k, g, texto) => { const v = casa.filter((i) => limpo(i.grupo) === g || i.prioridade === g).sort((a, b) => a.preco - b.preco)[0]; if (v) slideOferta(k, texto + brl(v.preco), v.imagem); };
   sl("casa", "cama e banho", "Cama e banho a partir de "); sl("limpeza", "limpeza", "Itens de limpeza a partir de "); sl("organizar", "organizar", "Organizadores a partir de "); sl("cozinha", "cozinha", "Itens de cozinha a partir de "); sl("filhos", "filhos", "Para os filhos a partir de ");
-  const curto = grupo === "todos" ? window.innerWidth <= 760 ? 6 : 12 : 24;
+  const curto = window.innerWidth <= 760 ? 6 : 12;
   $("casa-itens").replaceChildren(...vis.slice(0, curto).map(card));
+  const [setor, nome] = { essencial: ["primeiro", "para comprar primeiro"], organizar: ["organizar", "de organização"], cozinha: ["cozinha", "de cozinha"], limpeza: ["limpeza", "de limpeza"], filhos: ["filhos", "para os filhos"] }[grupo] || ["", ""];
+  $("casa-mais").href = "ofertas.html" + (setor ? "?s=" + setor : ""); $("casa-mais").textContent = ("Ver mais produtos " + nome).trim();
   $("sec-casa").hidden = !casa.length;
   document.querySelectorAll("#sec-casa .filtros button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.g === grupo)));
 }
 
 function buscar() {
   const termos = limpo($("q").value).split(/\s+/).filter(Boolean);
-  const achou = !termos.length ? null : fraldas.concat(verao, casa).filter((o) => {
+  const ja = new Set();
+  const achou = !termos.length ? null : fraldas.concat(verao, casa, todosLinks).filter((o) => {
+    if (ja.has(o.link)) return false; ja.add(o.link);
     const palavras = limpo(o.nome + " " + (o.grupo || "")).split(/[^a-z0-9+\/]+/);
     return termos.every((t) => t.length <= 4 && o.tam && /^(rn\+?|p|m|g|xg|xxg|xxxg)$/.test(t) ? limpo(o.tam).split("/").includes(t) : palavras.some((p) => p.startsWith(t.length > 4 ? t.replace(/s$/, "") : t)));
   });
@@ -480,7 +514,11 @@ relogio(); setInterval(relogio, 1000);
 const ler = (u) => fetch(u, { cache: "no-cache" }).then((r) => (r.ok ? r.json() : Promise.reject()));
 ler("data/produtos.json").then((d) => { quando = d.atualizado_em || ""; fraldas = prepararFraldas(d.produtos || []); ofertas(); buscar(); }).catch(() => { $("sec-ofertas").hidden = true; });
 ler("data/casa.json").then((d) => { casa = prepararCasa(d.itens || []); itensCasa(); buscar(); }).catch(() => {});
-if (ehVerao()) ler("data/verao.json").then((d) => { ligarVerao(d.itens || []); buscar(); }).catch(() => {});
+const pv = ehVerao() ? ler("data/verao.json").then((d) => { ligarVerao(d.itens || []); buscar(); }).catch(() => {}) : Promise.resolve();
+ler("data/ofertas-inicio.json").then((d) => pv.then(() => { prepararExtras(d.itens || []); itensCasa(); buscar(); })).catch(() => {});
+// a lista completa (grande) só é baixada quando a pessoa vai buscar
+let pediu = false;
+$("q").addEventListener("focus", () => { if (pediu) return; pediu = true; ler("data/ofertas.json").then((d) => { listarLinks(d.itens || []); buscar(); }).catch(() => { pediu = false; }); });
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
 </script>
 </body>
