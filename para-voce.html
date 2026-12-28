@@ -179,7 +179,7 @@ nav.barra a{font-size:14px!important}
 </div>
 
 <nav class="barra" aria-label="Menu"><a href="./"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9H3z"/></svg>Início</a><a href="ofertas.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l1 12H5z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>Ofertas</a><a href="comparador.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16v3a8 8 0 0 1-16 0z"/><path d="M8 7v2M16 7v2"/></svg>Fraldas</a><a href="casa.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>Casa</a><a href="planos.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8a2 2 0 0 0 0 4v4h18v-4a2 2 0 0 1 0-4V4H3z"/><path d="M13 4v16" stroke-dasharray="2 2"/></svg>VIP</a><a href="vip.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Entrar</a></nav>
-<script src="mensagens.js"></script><script>
+<script src="vip.js"></script><script src="mensagens.js"></script><script>
 (function () {
   const F = [["gestante","Gestante"],["puerpera","Puérpera (até 3 meses)"],["amamentando","Amamentando"],["bebe","Mãe de bebê até 1 ano"],["bebe2","Mãe de bebê de 1 a 2 anos"],["crianca","Mãe de criança maior"],["nenhuma","Ainda não sou mãe"]];
   const R = [["trabalha","Trabalho fora"],["homeoffice","Trabalho em casa"],["lar","Cuido da casa"],["empreende","Tenho meu negócio"]];
@@ -263,12 +263,13 @@ nav.barra a{font-size:14px!important}
   const g = (i) => document.getElementById(i);
   function modo(contou) { g("contar").style.display = contou ? "none" : "flex"; g("ja-contou").hidden = !contou; g("mudar").hidden = !contou; g("para-voce").hidden = !contou; }
   modo(!!mpMensagem.fase());
+  mpMensagem.pronto.then((v) => { if (v) render(); });
   g("contei").addEventListener("click", (e) => { e.preventDefault(); salvar(); modo(true); scrollTo({ top: 0, behavior: "instant" }); });
   g("mudar").addEventListener("click", () => { modo(false); scrollTo({ top: 0, behavior: "instant" }); });
 })();
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
 
 </script>
-<script src="vip.js"></script><script src="favoritos.js"></script><script src="achadinhos.js"></script>
+<script src="favoritos.js"></script><script src="achadinhos.js"></script>
 </body>
 </html>

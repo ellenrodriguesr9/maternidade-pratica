@@ -1,20 +1,6 @@
-// Mensagem do dia: 18 de cada fase + 12 para todas = 30 dias sem repetir. Usado em mensagem.html e para-voce.html.
+// Mensagem do dia. Aqui ficam só as 5 de cada fase que são de todo mundo; as do VIP vêm da área protegida (mensagens.json). Usado em mensagem.html e para-voce.html. Precisa de vip.js.
 (function () {
   const FASES = [["gestante", "Gestante"], ["puerpera", "Puérpera (até 3 meses)"], ["amamentando", "Amamentando"], ["bebe", "Mãe de bebê até 1 ano"], ["bebe2", "Mãe de bebê de 1 a 2 anos"], ["crianca", "Mãe de criança maior"], ["nenhuma", "Ainda não sou mãe"]];
-  const TODAS = [
-    "Você não precisa dar conta de tudo hoje. Escolha uma coisa que importa e deixe o resto esperar.",
-    "Descansar não é prêmio por ter terminado a lista. É o que faz você conseguir continuar.",
-    "Fale com você como falaria com uma amiga querida que está cansada.",
-    "Tem dia de fazer muito e tem dia de fazer o que dá. Os dois contam.",
-    "Pedir ajuda não diminui o que você faz. Só divide o peso.",
-    "Olhe para trás um minutinho: quanta coisa difícil você já atravessou.",
-    "A casa pode ficar para amanhã. Você não precisa.",
-    "Dizer não para uma coisa é dizer sim para o seu tempo.",
-    "Um dia ruim é só um dia. Ele não conta a sua história inteira.",
-    "O que você vê na internet é um pedacinho escolhido da vida dos outros. A sua não precisa parecer com ela.",
-    "Comemore o pequeno: a cama arrumada, o café quente, a conta paga.",
-    "Se hoje só deu para respirar e seguir, já foi muito.",
-  ];
   const DE = {
     gestante: [
       "Você não precisa ter tudo pronto para ser uma boa mãe. Hoje, separe cinco minutos só para respirar e sentir o seu bebê.",
@@ -22,19 +8,6 @@
       "Nem toda gestação é só alegria, e tudo bem. Sentir medo não quer dizer que você não quer ou não ama.",
       "O enxoval pode ser simples. O que o bebê mais vai usar é o seu colo.",
       "Se o cansaço chegou cedo hoje, escute. Deitar meia hora também é cuidar do bebê.",
-      "Todo mundo tem um palpite para dar. Você pode sorrir, agradecer e fazer do seu jeito.",
-      "Anote as dúvidas que aparecerem hoje e leve para a próxima consulta. Nenhuma pergunta é boba.",
-      "Seu corpo está mudando e pode ser estranho no espelho. Tenha paciência com ele, e com você.",
-      "Conte para o bebê como foi o seu dia. A sua voz já faz parte do mundo dele.",
-      "Você não precisa saber tudo antes de ele chegar. Vocês vão aprender juntos.",
-      "Cada barriga tem um tamanho e uma história. Não deixe ninguém comparar a sua.",
-      "Pense em uma pessoa com quem você pode contar no pós-parto e combine algo com ela esta semana.",
-      "Se a noite foi ruim, diminua o dia. O mundo aguenta esperar um pouco.",
-      "Guarde uma lembrança desta fase hoje: uma foto, um bilhete ou só um pensamento anotado.",
-      "Parto não é prova. Seja como for, você não vai ser mais nem menos mãe por isso.",
-      "Se algo no seu corpo te preocupou, ligue para quem te acompanha. Incomodar não existe nessa hora.",
-      "Ansiedade para ver o rostinho dele? Um dia de cada vez também leva até lá.",
-      "Antes de ser a mãe de alguém, você é você. Faça hoje uma coisa de que gosta.",
     ],
     puerpera: [
       "Chorar nestes dias não é fraqueza: seu corpo e sua vida estão mudando ao mesmo tempo. Peça ajuda com uma tarefa hoje.",
@@ -42,19 +15,6 @@
       "Hoje, comer sentada e tomar banho já é uma boa lista.",
       "Se o amor não veio como nos filmes, calma. Para muita mãe ele cresce aos poucos, no dia a dia.",
       "Visita boa é a que traz comida e lava a louça. Você pode escolher quem entra.",
-      "A bagunça da casa mostra que tem um recém-nascido nela. Só isso.",
-      "Seu corpo fez um trabalho imenso. Ele não precisa voltar a nada agora.",
-      "Quando alguém perguntar “precisa de alguma coisa?”, responda com uma tarefa de verdade.",
-      "As madrugadas parecem não ter fim, mas elas passam. Outra mãe também está acordada agora.",
-      "Você não está fazendo errado. Está fazendo pela primeira vez.",
-      "Tristeza que não passa ou não te deixa funcionar merece cuidado. Conte para alguém de confiança e para o seu médico.",
-      "Dez minutos de sol na janela, com o bebê no colo, já mudam o ar do dia.",
-      "Ninguém nasce sabendo trocar, embalar e acalmar. Vocês dois estão se conhecendo.",
-      "Sentir saudade da vida de antes não apaga o amor pela vida de agora.",
-      "Se alguém pode ficar com o bebê por uma hora, aceite. E durma, não arrume a casa.",
-      "Seu bebê não precisa de uma mãe que dá conta de tudo. Precisa de uma mãe cuidada.",
-      "Beba água, respire fundo e solte os ombros. Agora, antes de ler o resto do celular.",
-      "Cada dia que termina com vocês dois juntos é um dia que deu certo.",
     ],
     amamentando: [
       "Cada mamada é cuidado, mesmo quando é difícil. Se doer ou cansar demais, procurar ajuda também é amor.",
@@ -62,19 +22,6 @@
       "Amamentar se aprende, você e o bebê. Ninguém começa sabendo.",
       "O valor de uma mãe não se mede em mililitros.",
       "Dor que continua não é para aguentar calada. Um banco de leite ou uma consultora pode te ajudar.",
-      "Ficar horas no sofá amamentando não é ficar à toa. É trabalho, e dos grandes.",
-      "Peito, fórmula ou os dois: o que alimenta o seu bebê também tem que caber em você.",
-      "Quem está perto pode cuidar de você enquanto você cuida dele. Peça um lanche.",
-      "Tem dia em que ele mama toda hora. Não é o seu leite que é fraco: bebês têm dias assim.",
-      "A opinião dos outros não amamenta ninguém. Fique com o que funciona para vocês.",
-      "Voltar ao trabalho aperta o coração. Você vai encontrar um jeito que seja o de vocês.",
-      "Olhe para ele por um minuto, sem celular. Esse olhar é de vocês.",
-      "Se hoje foi pesado, não decida nada importante no cansaço. Durma e pense amanhã.",
-      "Coma bem hoje. Não por obrigação, mas porque você também precisa ser alimentada.",
-      "Amamentar em público é só alimentar um bebê. Você não deve explicação.",
-      "Se o fim da amamentação está chegando, dá para sentir alívio e saudade ao mesmo tempo.",
-      "Troque de posição, apoie as costas, coloque uma almofada. O seu conforto conta.",
-      "Entre uma mamada e outra, faça uma coisa só sua, nem que dure cinco minutos.",
     ],
     bebe: [
       "Não existe rotina perfeita. Existe a rotina possível de hoje, e ela é suficiente.",
@@ -82,19 +29,6 @@
       "Cada bebê tem o seu tempo. O do vizinho não é régua para o seu.",
       "Sente no chão com ele por dez minutos. É o brinquedo favorito: você.",
       "A louça vai estar lá amanhã. Essa risada, não.",
-      "Você conhece o seu bebê melhor do que qualquer lista da internet.",
-      "Colo não estraga. Colo acalma, os dois.",
-      "Se a paciência acabou, coloque o bebê em segurança no berço e respire um minuto. Isso também é cuidar.",
-      "Comida no chão, na parede e no cabelo: ele está aprendendo, e você está ensinando.",
-      "Você pode amar seu filho e querer uma hora sem ninguém te tocando. As duas coisas cabem.",
-      "Dividir o cuidado não é pedir favor. O bebê é da família toda.",
-      "Anote uma coisinha que ele fez hoje. Daqui a um ano você vai querer lembrar.",
-      "Noite ruim não é falha sua. Sono de bebê é assim mesmo, cheio de curvas.",
-      "O dia parece longo e o ano passa voando. Guarde um pedacinho de hoje.",
-      "Mãe também erra, pede desculpa e tenta de novo. É assim que ele aprende.",
-      "Hoje, a sua melhor versão pode estar de pijama. Tudo certo.",
-      "Coloque uma música e dance com ele na sala. O dia muda de cor.",
-      "Você está cansada porque está fazendo muito, e não porque está fazendo errado.",
     ],
     crianca: [
       "Seu filho não precisa de uma mãe perfeita, precisa de uma mãe presente. Escolha um momento hoje para estar inteira com ele.",
@@ -102,19 +36,6 @@
       "Por trás da birra quase sempre tem sono, fome ou um sentimento grande demais.",
       "Pedir desculpa para o seu filho não tira a sua autoridade. Ensina a dele.",
       "Deixe que ele te ajude hoje, mesmo que demore o dobro.",
-      "Um abraço demorado resolve mais do que muita conversa.",
-      "Se você gritou, dá para voltar, explicar e recomeçar. Ainda hoje.",
-      "Ele vai esquecer o presente caro e lembrar do dia em que vocês riram juntos.",
-      "Limite também é carinho. Você pode dizer não com calma e continuar sendo colo.",
-      "Tédio não é problema seu para resolver. É dele que nasce a brincadeira.",
-      "Elogie o esforço de hoje, não só o resultado.",
-      "Dez minutos no quintal, na praça ou na calçada valem por uma tarde inteira.",
-      "Ele está te observando se cuidar. Mostre como se faz.",
-      "Você não precisa ser animadora de festa. Estar por perto já é muito.",
-      "Leiam uma história juntos hoje, mesmo que seja a mesma de ontem.",
-      "Ele está crescendo, e você também cresceu com ele. Repare nisso.",
-      "Não compare o seu filho com o colega. Compare com quem ele era no mês passado.",
-      "Antes de dormir, diga uma coisa que você admira nele.",
     ],
     nenhuma: [
       "Cuidar de você agora também é preparar o futuro. O que te faria bem hoje?",
@@ -122,19 +43,6 @@
       "Você não está atrasada. Cada vida tem o seu calendário.",
       "Separe hoje um dinheirinho, mesmo pouco, para um plano seu.",
       "Mande mensagem para aquela amiga de quem você lembrou esses dias.",
-      "Cozinhar só para você também merece prato bonito.",
-      "Você não deve explicação sobre os seus planos a ninguém no almoço de domingo.",
-      "Troque o lençol, abra a janela e comece o dia de novo, se precisar.",
-      "Nem todo tempo livre precisa ser produtivo.",
-      "Faça hoje aquela coisa de cinco minutos que você vem adiando há semanas.",
-      "Ficar em casa numa sexta à noite também é um ótimo programa.",
-      "O que você quer aprender este ano? Dê o primeiro passo, bem pequeno.",
-      "Você pode mudar de ideia sobre a vida que imaginou. Isso também é crescer.",
-      "Vista hoje aquela roupa que você guarda para uma ocasião. A ocasião pode ser hoje.",
-      "Antes de comprar por impulso, espere um dia. Se ainda fizer sentido amanhã, tudo bem.",
-      "Orgulhe-se do que você construiu até aqui, mesmo que ainda falte.",
-      "Um caderno e dez minutos: escreva o que está na sua cabeça e deixe lá.",
-      "Seja a companhia que você gostaria de ter.",
     ],
   };
   DE.bebe2 = DE.bebe;
@@ -145,11 +53,13 @@
     "Ligue para alguém que te faz rir.", "Vá para a cama 20 minutos mais cedo.", "Escreva três coisas boas do seu dia, por menores que sejam.",
   ];
   const dia = () => { const d = new Date(); return Math.round(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5); };
-  // intercala: a cada 5 dias, 3 da fase e 2 para todas
-  function lista(f) { const a = DE[f] || DE.nenhuma, r = []; for (let k = 0; k < 6; k++) r.push(a[k * 3], TODAS[k * 2], a[k * 3 + 1], TODAS[k * 2 + 1], a[k * 3 + 2]); return r; }
+  let VIP = null;
+  function lista(f) { const v = VIP && VIP[f === "bebe2" && !VIP.bebe2 ? "bebe" : f]; return v && v.length ? v : DE[f] || DE.nenhuma; }
+  // devolve true quando a pessoa é VIP e as mensagens dela chegaram
+  const pronto = (window.mpVip ? window.mpVip("mensagens") : Promise.resolve(null)).then((d) => { VIP = d && d.fases || null; return !!VIP; }).catch(() => false);
   const perfil = () => { try { return JSON.parse(localStorage.getItem("mp_perfil") || "null"); } catch (e) { return null; } };
   window.mpMensagem = {
-    FASES, lista, perfil,
+    FASES, lista, perfil, pronto,
     fase: () => { const p = perfil(); return p && FASES.some((x) => x[0] === p.fase) ? p.fase : null; },
     nome: (f) => (FASES.find((x) => x[0] === f) || [, ""])[1],
     salvar: (f) => { try { localStorage.setItem("mp_perfil", JSON.stringify({ rotinas: [], interesses: ["ofertas"], idade: "1-4", ...(perfil() || {}), fase: f })); } catch (e) {} },
