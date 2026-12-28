@@ -28,5 +28,9 @@ jobs:
             if echo "$r" | grep -q '"42501"'; then ok=$((ok+1)); else echo "Resposta inesperada em $tabela: ${r:0:200}"; fi
             sleep 3
           done
+          # grava de verdade no banco: consulta negada não conta como uso
+          b=$(curl -sS -m 30 --retry 3 --retry-delay 10 -X POST "$URL/rest/v1/rpc/bater" -H "apikey: $CHAVE" -H "Content-Type: application/json" -d '{}' || true)
+          echo "Batimento de hoje: ${b:0:120}"
+          echo "$b" | grep -qE '^[0-9]+$' || { echo "::error::O batimento não foi gravado no banco do VIP."; exit 1; }
           echo "Consultas respondidas pelo banco: $ok de 5"
           [ "$ok" -ge 1 ] || { echo "::error::O banco do VIP não respondeu. Veja se o projeto foi pausado em supabase.com/dashboard"; exit 1; }

@@ -75,3 +75,31 @@ grant select on public.vip, public.cupons_vip to authenticated;
 grant all on public.vip, public.cupons_vip, public.hotmart_eventos to service_role;
 grant usage, select on all sequences in schema public to service_role;
 grant execute on function public.vip_valido(public.vip) to authenticated, service_role;
+
+-- Conteúdo da Área VIP (receitas, livro etc.): arquivos .json num bucket privado.
+-- Para atualizar: Supabase → Storage → vip → enviar o arquivo novo por cima.
+insert into storage.buckets (id, name, public) values ('vip', 'vip', false)
+  on conflict (id) do update set public = false;
+
+drop policy if exists "conteudo_so_vip" on storage.objects;
+create policy "conteudo_so_vip" on storage.objects
+  for select to authenticated
+  using (
+    bucket_id = 'vip'
+    and exists (
+      select 1 from public.vip v
+      where v.email = lower(auth.jwt() ->> 'email') and public.vip_valido(v)
+    )
+  );
+
+-- Batimento: o robô grava uma linha por dia, para o Supabase não pausar o projeto por falta de uso.
+create table if not exists public.batimento (dia date primary key, vezes int not null default 1);
+alter table public.batimento enable row level security;
+create or replace function public.bater() returns int
+language sql security definer set search_path = '' as $$
+  insert into public.batimento (dia) values (current_date)
+  on conflict (dia) do update set vezes = public.batimento.vezes + 1
+  returning vezes;
+$$;
+revoke all on function public.bater() from public;
+grant execute on function public.bater() to anon;
