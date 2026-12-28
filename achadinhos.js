@@ -34,6 +34,6 @@
     if (!v && todos.length > 2) { const t = el("a", "cc tr"), q = todos.length - 2; t.href = "planos.html#planos"; t.append(el("b", null, q === 1 ? "Mais 1 achadinho aqui" : "Mais " + q + " achadinhos aqui"), el("span", null, "No VIP você vê todos, em cada seção do site."), el("span", null, "Testar 7 dias grátis")); f.append(t); }
     s.append(f); alvo.append(s);
   };
-  const ligar = () => { if (true && !window.mpPrevia) return; document.querySelectorAll("[data-achadinhos]").forEach((e) => window.mpAchadinhos(e, e.dataset.achadinhos)); };
+  const ligar = () => { document.querySelectorAll("[data-achadinhos]").forEach((e) => window.mpAchadinhos(e, e.dataset.achadinhos)); };
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", ligar); else ligar();
 })();

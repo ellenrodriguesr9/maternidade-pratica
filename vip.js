@@ -12,7 +12,7 @@
   });
   // conta de quem está logada: { sb, id }, ou null
   window.mpConta = function (semVip) {
-    if (pega("mp-gratis") === "1" || !(semVip ? pega("sb-kwlevtqodtavhdsnvbon-auth-token") : pega("mp_vip") === "1")) return Promise.resolve(null);
+    if (!(semVip ? pega("sb-kwlevtqodtavhdsnvbon-auth-token") : pega("mp_vip") === "1")) return Promise.resolve(null);
     return sessao = sessao || (async () => {
       await lib();
       sb = sb || window.mpCliente || window.supabase.createClient(URL_SB, CHAVE, { auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: false, flowType: "pkce" } });
@@ -67,16 +67,4 @@
       return true;
     } catch (e) { return false; }
   };
-  // Faixa que só aparece para quem abriu a página de prévia
-  window.mpPrevia = pega("mp-previa") === "1";
-  if (window.mpPrevia) document.addEventListener("DOMContentLoaded", () => {
-    const g = pega("mp-gratis") === "1", d = document.createElement("div");
-    d.style.cssText = "background:#FFF1C9;color:#4A3500;font:700 15px/1.4 'Nunito Sans',sans-serif;padding:8px 14px;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;justify-content:center";
-    const t = document.createElement("span"); t.textContent = "Prévia. Vendo como: " + (g || pega("mp_vip") !== "1" ? "grátis" : "VIP");
-    const b = document.createElement("button"); b.type = "button"; b.style.cssText = "min-height:44px;padding:0 14px;border:2px solid #6B4A00;border-radius:10px;background:#fff;color:#4A3500;font-size:16px;cursor:pointer";
-    if (pega("mp_vip") !== "1") { b.textContent = "Entrar para ver o VIP"; b.onclick = () => location.href = "vip.html"; }
-    else { b.textContent = g ? "Ver como VIP" : "Ver como grátis"; b.onclick = () => { poe("mp-gratis", g ? "0" : "1"); location.reload(); }; }
-    const v = document.createElement("a"); v.href = "previa.html"; v.textContent = "Lista da prévia"; v.style.cssText = "color:#4A3500;min-height:44px;display:inline-flex;align-items:center";
-    d.append(t, b, v); document.body.prepend(d);
-  });
 })();

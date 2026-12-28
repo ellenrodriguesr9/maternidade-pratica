@@ -127,10 +127,10 @@ nav.barra a{font-size:14px!important}
 
     <h2 style="margin-top:36px;font-size:26px">Suas ferramentas</h2>
     <div class="grade">
-      <a class="item novo" hidden href="alertas.html" style="text-decoration:none;color:inherit"><span class="tag">Liberado</span><b>Meus avisos</b><span>Preço que baixou, hora de estocar e quando trocar o tamanho da fralda.</span></a>
-      <a class="item novo" hidden href="diario.html" style="text-decoration:none;color:inherit"><span class="tag">Liberado</span><b>Diário do bebê</b><span>As primeiras vezes, com foto e data.</span></a>
-      <a class="item novo" hidden href="marcos.html" style="text-decoration:none;color:inherit"><span class="tag">Liberado</span><b>Marcos do desenvolvimento</b><span>O que esperar em cada idade, brincadeiras e saltos.</span></a>
-      <a class="item novo" hidden href="ofertas.html" style="text-decoration:none;color:inherit"><span class="tag">Liberado</span><b>Achadinhos</b><span>Os destaques do dia em cada seção das ofertas.</span></a>
+      <a class="item novo" href="alertas.html" style="text-decoration:none;color:inherit"><span class="tag">Liberado</span><b>Meus avisos</b><span>Preço que baixou, hora de estocar e quando trocar o tamanho da fralda.</span></a>
+      <a class="item novo" href="diario.html" style="text-decoration:none;color:inherit"><span class="tag">Liberado</span><b>Diário do bebê</b><span>As primeiras vezes, com foto e data.</span></a>
+      <a class="item novo" href="marcos.html" style="text-decoration:none;color:inherit"><span class="tag">Liberado</span><b>Marcos do desenvolvimento</b><span>O que esperar em cada idade, brincadeiras e saltos.</span></a>
+      <a class="item novo" href="ofertas.html" style="text-decoration:none;color:inherit"><span class="tag">Liberado</span><b>Achadinhos</b><span>Os destaques do dia em cada seção das ofertas.</span></a>
       <a class="item" href="comparador.html" style="text-decoration:none;color:inherit"><span class="tag">Liberado</span><b>Buscador de ofertas</b><span>As ofertas de fraldas do dia num lugar só.</span></a>
       <a class="item" href="organizacao.html" style="text-decoration:none;color:inherit"><span class="tag">Liberado</span><b>Minha organização</b><span>Limpeza, cardápio, lista de compras, livro de receitas e planner.</span></a>
       <a class="item" href="receitinhas.html" style="text-decoration:none;color:inherit"><span class="tag">Liberado</span><b>Receitinhas do bebê</b><span>80 receitas por idade, com foto e cardápio da semana.</span></a>
@@ -311,7 +311,7 @@ const SUPABASE_ANON = "sb_publishable_y8dYyGX5PJM4ebJqPFXtbA_Sq8wGSTx";
       $("txt-vip").textContent = txt;
       mostrar("tela-vip");
       carregarCupons();
-      if (window.mpPrevia) novidades();
+      novidades();
     } else {
       try { localStorage.removeItem("mp_vip"); } catch (e) {}
       $("txt-sem-vip").textContent = data && data.status === "atrasado"

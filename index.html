@@ -619,6 +619,7 @@ function dicas() {
   const q = (k) => !r.quer.length || r.quer.includes(k), nb = r.fases.some((f) => ["bebe", "bebe2"].includes(f)), casal = ["noiva", "recem", "casada"].includes(r.vida), l = [];
   if (nb && q("comer")) l.push(["comidinhas.html", "Primeiras comidinhas", "Como cortar e oferecer", "prato"], ["receitinhas.html", "Receitinhas do bebê", "Com foto e passo a passo", "panela"]);
   if (r.fases.some((f) => NENE.includes(f)) && q("fraldas")) l.push(["calculadora.html", "Calculadora de fraldas", "Quanto usa e quanto custa", "fralda"]);
+  if (nb) l.push(["marcos.html", "Marcos e saltos do bebê", "O que esperar em cada idade", "crianca"]);
   if (["pais", "montando"].includes(r.lar) || r.vida === "noiva") l.push(["casa.html#casa-nova", "O que comprar primeiro na casa nova", "E o que pode esperar", "caixa"]);
   if (r.fases.includes("crianca")) l.push(["casa.html#criancas", "Tarefas que os filhos já podem fazer", "Por idade", "crianca"]);
   if (casal) l.push(["casa.html#contas", "Como dividir as contas do casal", "Com calculadora", "casal"]);

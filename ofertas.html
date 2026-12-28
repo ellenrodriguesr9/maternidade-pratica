@@ -34,7 +34,7 @@ function chips(id,lista,sel,fn){$(id).replaceChildren(...lista.map(([k,t])=>{con
 function filtra(){const termos=limpo($("q").value).split(/\s+/).filter(Boolean).map(t=>t.length>4?t.replace(/s$/,""):t);let g=doSetor(termos.length?"":s).filter(k=>termos.length||!i||slug(k.item)===i).map(k=>k.ofertas.filter(o=>{if(!https(o.l))return false;const x=limpo(o.n+" "+k.item).split(/[^a-z0-9]+/);return termos.every(t=>x.some(p=>p.startsWith(t)))}).map(o=>({...o,item:k.item})));
 const r=[],max=Math.max(0,...g.map(x=>x.length));for(let k=0;k<max;k++)for(const x of g)if(x[k])r.push(x[k]);
 const o=$("or").value;if(o)r.sort((a,b)=>o==="p"?a.p-b.p:o==="v"?b.v-a.v:b.e-a.e||b.v-a.v);return r}
-let ultimo=null;function acha(busca){if(!window.mpPrevia||!window.mpAchadinhos)return;const e=$("ach"),q=busca||i||s==="lista"?null:s==="primeiro"?"cama,cozinha,limpeza,organizar":s;if(q===ultimo)return;ultimo=q;if(q===null){e._n=(e._n||0)+1;e.hidden=true}else mpAchadinhos(e,q)}
+let ultimo=null;function acha(busca){if(!window.mpAchadinhos)return;const e=$("ach"),q=busca||i||s==="lista"?null:s==="primeiro"?"cama,cozinha,limpeza,organizar":s;if(q===ultimo)return;ultimo=q;if(q===null){e._n=(e._n||0)+1;e.hidden=true}else mpAchadinhos(e,q)}
 function pinta(){const busca=!!$("q").value.trim();if(i&&!doSetor(s).some(k=>slug(k.item)===i))i="";
 chips("st",(LISTA.length?[["lista",LT]]:[]).concat(SETORES).filter(([k])=>!k||doSetor(k).length),busca?null:s,k=>{s=k;i="";$("q").value="";n=POR;pinta()});
 $("it").hidden=busca||!s;$("av").hidden=busca||s!=="piscina";chips("it",[["","Todos"],...doSetor(s).map(k=>[slug(k.item),k.item])],i,k=>{i=k;n=POR;pinta()});
