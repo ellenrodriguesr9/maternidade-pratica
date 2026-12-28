@@ -121,8 +121,8 @@ def melhor(busca, obrig, proib, minimo=0, oficial=False, vendas_min=50, comeco=N
 
 POR_ITEM = 16  # quantos anúncios de cada item vão para a página de ofertas
 SETOR = {"Cama e banho": "cama", "Cozinha": "cozinha", "Limpeza": "limpeza", "Organização": "organizar", "Para os filhos": "filhos",
-         "Praia": "verao", "Brinquedos": "verao", "Calor": "verao", "Viagem": "viagem"}
-SETOR_ITEM = {"Air fryer": "eletro", "Toalha de mesa": "cozinha", "Jogo de taças": "cozinha"}
+         "Praia": "praia", "Brinquedos": "brincar", "Calor": "calor", "Viagem": "viagem"}
+SETOR_ITEM = {"Piscina infantil": "piscina", "Air fryer": "eletro", "Toalha de mesa": "cozinha", "Jogo de taças": "cozinha"}
 
 
 def ofertas():
@@ -164,7 +164,7 @@ def ofertas():
                 if 1 in (nd.get("shopType") or []):
                     o["o"] = 1
                 lista.append(o)
-                if len(lista) == POR_ITEM:
+                if len(lista) == (24 if setor in ("praia", "brincar", "piscina", "viagem") else POR_ITEM):
                     break
         total += len(lista)
         print("Ofertas:", setor, "|", item, "->", len(lista), "(API falhou, lista de ontem)" if falhou else "")
