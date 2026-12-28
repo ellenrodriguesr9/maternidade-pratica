@@ -39,7 +39,7 @@
     }
     await window.mpSincronizar(["notificar"]);
     const pinta = async (msg, ajuda) => {
-      const b = el("section", "nt"), rs = el("p", "rs", msg || ""); rs.hidden = !msg; rs.setAttribute("role", "status");
+      const b = el("section", "nt"), rs = el("p", "rs", msg || ""); rs.hidden = !msg || (ajuda && Notification.permission === "denied"); rs.setAttribute("role", "status");
       const botao = (t, f, forte) => { const x = el("button", forte ? "f" : "", t); x.type = "button"; x.onclick = async () => { x.disabled = true; try { await f(); } finally { x.disabled = false; } }; return x; };
       b.append(el("h3", null, "Receber no celular"));
       let s = null; if (temPush()) try { s = await inscricao(); } catch (e) {}
