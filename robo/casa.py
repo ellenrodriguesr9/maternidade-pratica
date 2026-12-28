@@ -12,6 +12,7 @@ import json
 import os
 import re
 import sys
+import time
 import unicodedata
 from datetime import datetime
 
@@ -150,6 +151,9 @@ def ofertas():
     itens, vistos, total = [], set(), 0
     for setor, item, essencial, busca, obrig, proib, minimo, oficial, comeco in pedidos:
         bons, falhou = buscar_bons(busca, obrig, proib, minimo, oficial, 20 if oficial else 50, comeco)
+        if falhou and item not in antes:  # item novo e a API falhou: espera e tenta mais uma vez
+            time.sleep(25)
+            bons, falhou = buscar_bons(busca, obrig, proib, minimo, oficial, 20 if oficial else 50, comeco)
         if falhou:
             lista = antes.get(item, [])
         else:
