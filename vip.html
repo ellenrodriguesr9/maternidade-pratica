@@ -79,7 +79,7 @@ nav.barra a{font-size:14px!important}
       <form id="form-codigo" hidden novalidate>
         <div class="aviso ok" id="msg-enviado" role="status"></div>
         <label for="codigo">Código que chegou no e-mail</label>
-        <input id="codigo" inputmode="numeric" autocomplete="one-time-code" maxlength="10" placeholder="123456">
+        <input id="codigo" inputmode="numeric" autocomplete="one-time-code" maxlength="10" placeholder="Só números">
         <div class="linha">
           <button class="btn" type="submit" id="btn-codigo">Entrar</button>
           <button class="btn sec" type="button" id="btn-outro">Usar outro e-mail</button>
@@ -189,7 +189,7 @@ const SUPABASE_ANON = "sb_publishable_y8dYyGX5PJM4ebJqPFXtbA_Sq8wGSTx";
     ev.preventDefault();
     erro("");
     const token = $("codigo").value.replace(/\D/g, "");
-    if (token.length < 6) return erro("O código tem 6 números.");
+    if (token.length < 6) return erro("Confira o código: ele tem só números.");
     $("btn-codigo").disabled = true; $("btn-codigo").textContent = "Entrando…";
     const { error } = await sb.auth.verifyOtp({ email: emailAtual, token, type: "email" });
     $("btn-codigo").disabled = false; $("btn-codigo").textContent = "Entrar";

@@ -151,6 +151,11 @@ h1,h2,h3,h4{font-weight:900!important}h1 *,h2 *,h3 *{font-style:inherit}button,.
 .as span{width:58px;height:58px;border-radius:50%;background:#F3E2CF;color:#8A4E2C;display:flex;align-items:center;justify-content:center;border:3px solid transparent}
 .as svg{width:28px;height:28px}.as button[aria-pressed=true] span{background:#8A4E2C;color:#FFF}.as button[aria-pressed=true]{color:#8A4E2C;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
 #res .titulo h2{font-size:25px}
+.dq{display:flex;align-items:center;gap:22px;background:#FFF;border:2px solid #D9762B;border-radius:18px;overflow:hidden;margin-top:12px;color:#3B2A20;text-decoration:none}.dq:hover{color:#3B2A20}
+.dq img{flex:none;width:230px;height:210px;object-fit:cover}.dq div{padding:16px 20px 16px 0;min-width:0}
+.dq small{display:block;font-size:14px;font-weight:700;color:#6E5A4D}.dq b{display:block;font:italic 900 25px/1.15 Overlock,sans-serif;margin:4px 0}.dq p{margin:0;font-size:16px;line-height:1.4;color:#5C463A}.dq i{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;margin-top:12px;border-radius:12px;background:#A83710;color:#FFF;font:900 18px Overlock,sans-serif}
+.dq em{display:block;font-style:normal;font-size:14px;margin-top:8px;color:#6E5A4D}
+@media(max-width:760px){.dq{gap:12px}.dq img{width:124px;height:auto;align-self:stretch}.dq div{padding:12px 12px 12px 0}.dq b{font-size:20px}.dq p{font-size:15px}.dq i{font-size:17px;padding:0 16px;margin-top:9px}}
 @media(max-width:900px){.op{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){.pv-topo{padding:14px 14px 0}.pv-barra{padding:10px 14px 0}.pv-p{padding:12px 14px 14px}.op{gap:8px}.op button{font-size:16.5px;padding:7px 10px;gap:8px;min-height:54px}.as{margin:10px -14px 0;padding:2px 14px 4px}.as button{flex-basis:80px;font-size:15px}}
 @media(prefers-reduced-motion:reduce){.pv-tr,.pv-jan,.pv-barra i{transition:none}}
@@ -273,6 +278,7 @@ h1,h2,h3,h4{font-weight:900!important}h1 *,h2 *,h3 *{font-style:inherit}button,.
 
     <section id="res" style="scroll-margin-top:10px">
       <div class="titulo"><h2 id="res-t">Mais escolhidos</h2></div>
+      <div id="res-d"></div>
       <div class="grade" id="res-g" style="margin-top:12px"></div>
       <a class="vermais" id="res-m" href="ofertas.html">Ver mais produtos</a>
     </section>
@@ -485,10 +491,22 @@ function certos(i) {
 const linha = (i, o) => ({ setor: i.setor, grupo: i.item, selo: i.item, nome: o.n, preco: o.p, link: o.l, imagem: o.i, desde: o.d, info: "★ " + String(o.e).replace(".", ",") + " · " + o.v.toLocaleString("pt-BR") + " vendidos" });
 const slug = (t) => limpo(t).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 const TAMS = { gestante: ["RN", "RN+", "P"], puerpera: ["RN", "RN+", "P"], amamentando: ["P", "M"], bebe: ["M", "G"], bebe2: ["G", "XG", "XXG"] };
+// Destaques de marcas parceiras: aparecem no topo do assunto
+const DESTAQUES = {
+  beleza: { t: "Sérum Vitamina C + Ácido Hialurônico", m: "Publicidade · Frutaê Derm, marca parceira", x: "Para a rotina de cuidados do rosto.", b: "Conhecer o sérum", l: "https://b4.app/a0gP0JiX", i: "https://cdn.shopify.com/s/files/1/0684/3632/8551/files/9799868483f2022fb15a4331b43854db.jpg?width=500" }
+};
+function destaque() {
+  const d = DESTAQUES[assunto]; if (!d) return $("res-d").replaceChildren();
+  const a = el("a", "dq"); a.href = d.l; a.target = "_blank"; a.rel = "sponsored noopener";
+  const im = el("img"); im.alt = "Sérum facial Vitamina C da Frutaê, frasco e caixa"; im.onerror = () => im.remove(); im.src = d.i;
+  const x = el("div"); x.append(el("small", null, d.m), el("b", null, d.t), el("p", null, d.x), el("i", null, d.b));
+  if (r.fases.some((f) => ["gestante", "puerpera", "amamentando"].includes(f))) x.append(el("em", null, "Grávida ou amamentando? Confirme com quem te acompanha antes de usar."));
+  a.append(im, x); $("res-d").replaceChildren(a);
+}
 function produtos() {
   if (!pronto && !assunto) {
     const l = ["Toalha de praia", "Escova secadora", "Mop giratório", "Air fryer de loja oficial", "Mala de bordo", "Jogo de panelas antiaderente", "Organizador de gaveta", "Hidratante corporal", "Cadeira de praia", "Jogo de copos", "Óculos de sol", "Ventilador"].map((n) => ITENS.find((i) => i.item === n)).filter(Boolean).slice(0, window.innerWidth <= 760 ? 6 : 12);
-    $("res-t").textContent = "Mais escolhidos"; $("res-g").replaceChildren(...l.map((i) => card(linha(i, certos(i)[0])))); $("res").hidden = !l.length; $("res-m").textContent = "Ver mais produtos"; $("res-m").href = "ofertas.html"; return;
+    destaque(); $("res-t").textContent = "Mais escolhidos"; $("res-g").replaceChildren(...l.map((i) => card(linha(i, certos(i)[0])))); $("res").hidden = !l.length; $("res-m").textContent = "Ver mais produtos"; $("res-m").href = "ofertas.html"; return;
   }
   const max = window.innerWidth <= 760 ? 6 : 12, l = doPerfil(), a = l.find((x) => x.k === assunto) || l[0]; if (!a) return;
   assunto = a.k; let cards = [];
@@ -501,7 +519,7 @@ function produtos() {
     const it = itensDe(a), vistos = new Set();
     for (let k = 0; k < 3 && cards.length < max; k++) for (const i of it) { const o = certos(i)[k]; if (!o || cards.length >= max) continue; const t = limpo(o.n).slice(0, 26); if (vistos.has(t) || vistos.has(o.i)) continue; vistos.add(t); vistos.add(o.i); cards.push(card(linha(i, o))); }
   }
-  $("res-t").textContent = a.n; $("res-g").replaceChildren(...cards); $("res").hidden = !cards.length;
+  destaque(); $("res-t").textContent = a.n; $("res-g").replaceChildren(...cards); $("res").hidden = !cards.length;
   $("res-m").textContent = "Ver mais: " + a.n.toLowerCase();
   $("res-m").href = a.k === "fraldas" ? "comparador.html" : typeof a.l === "string" ? "ofertas.html?s=" + a.l : "ofertas.html?l=" + itensDe(a).map((i) => slug(i.item)).join(",") + "&t=" + encodeURIComponent(a.n);
 }
