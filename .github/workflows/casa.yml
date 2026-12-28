@@ -1,6 +1,9 @@
 name: Itens para casa (rodar agora)
 
 on:
+  push:                     # mudou a lista de itens: busca de novo na hora
+    branches: [main]
+    paths: ["robo/casa.py", "robo/catalogo.py"]
   workflow_dispatch:
     inputs:
       so_verao:
