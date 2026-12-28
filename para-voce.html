@@ -114,6 +114,7 @@ nav.barra a{font-size:14px!important}
       <h2 style="font-family:Overlock,sans-serif;font-style:italic;font-weight:900; font-size: 32px; margin: 0">Maternidade</h2>
       <p style="margin: 0; font-size: 16px; color: #5C463A">Dicas e conselhos para cada fase, do positivo ao primeiro ano do bebê. <strong style="color: #6E3F22">Liberado por 7 dias no cadastro; depois, no VIP.</strong></p>
     </div>
+    <div data-achadinhos="bebe,filhos,fraldas" hidden style="min-width:0"></div>
     <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 16px">
       <div style="color: #3B2A20; background: #FFFBF6; border: 1px solid #D9C3AE; border-radius: 18px; padding: 22px; display: flex; flex-direction: column; gap: 10px">
         <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#8A4E2C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="2.5"></circle><path d="M9 21v-6c-1.5-.5-2-2-2-3.5C7 9 9 8 12 8s4.5 2 5 4c.6 2.6-1 5-3 5h-1v4"></path></svg>
@@ -148,6 +149,7 @@ nav.barra a{font-size:14px!important}
         <h2 style="font-family:Overlock,sans-serif;font-style:italic;font-weight:900; font-size: 32px; margin: 0; color: #3A2F4A">Cuidar de você</h2>
         <p style="margin: 0; font-size: 16px; color: #574A68">A mãe também precisa de cuidado. Uma mensagem por dia, pensada para a sua fase.</p>
       </div>
+      <div data-achadinhos="voce" hidden style="min-width:0"></div>
 
       <div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start">
 
@@ -269,5 +271,6 @@ nav.barra a{font-size:14px!important}
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
 
 </script>
+<script src="vip.js"></script><script src="achadinhos.js"></script>
 </body>
 </html>

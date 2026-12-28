@@ -115,11 +115,21 @@ nav.barra a{font-size:14px!important}
       <button class="btn sec" type="button" data-sair>Sair</button>
     </div>
 
+    <div id="vip-avisos" hidden>
+      <h2 style="margin-top:36px;font-size:26px">Seus avisos de hoje</h2>
+      <div id="lista-avisos" style="display:flex;flex-direction:column;gap:12px;margin-top:14px"></div>
+      <div class="linha"><a class="btn sec" href="alertas.html">Ver ou criar avisos</a></div>
+    </div>
+
     <h2 style="margin-top:36px;font-size:26px">Cupons de hoje</h2>
     <div id="cupons" style="display:flex;flex-direction:column;gap:12px;margin-top:14px"></div>
 
     <h2 style="margin-top:36px;font-size:26px">Suas ferramentas</h2>
     <div class="grade">
+      <a class="item novo" hidden href="alertas.html" style="text-decoration:none;color:inherit"><span class="tag">Liberado</span><b>Meus avisos</b><span>Preço que baixou, hora de estocar e quando trocar o tamanho da fralda.</span></a>
+      <a class="item novo" hidden href="diario.html" style="text-decoration:none;color:inherit"><span class="tag">Liberado</span><b>Diário do bebê</b><span>As primeiras vezes, com foto e data.</span></a>
+      <a class="item novo" hidden href="marcos.html" style="text-decoration:none;color:inherit"><span class="tag">Liberado</span><b>Marcos do desenvolvimento</b><span>O que esperar em cada idade, brincadeiras e saltos.</span></a>
+      <a class="item novo" hidden href="ofertas.html" style="text-decoration:none;color:inherit"><span class="tag">Liberado</span><b>Achadinhos</b><span>Os destaques do dia em cada seção das ofertas.</span></a>
       <a class="item" href="comparador.html" style="text-decoration:none;color:inherit"><span class="tag">Liberado</span><b>Buscador de ofertas</b><span>As ofertas de fraldas do dia num lugar só.</span></a>
       <a class="item" href="organizacao.html" style="text-decoration:none;color:inherit"><span class="tag">Liberado</span><b>Minha organização</b><span>Limpeza, cardápio, lista de compras, livro de receitas e planner.</span></a>
       <a class="item" href="receitinhas.html" style="text-decoration:none;color:inherit"><span class="tag">Liberado</span><b>Receitinhas do bebê</b><span>80 receitas por idade, com foto e cardápio da semana.</span></a>
@@ -138,6 +148,8 @@ nav.barra a{font-size:14px!important}
 <nav class="barra" aria-label="Menu"><a href="./"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9H3z"/></svg>Início</a><a href="ofertas.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l1 12H5z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>Ofertas</a><a href="comparador.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16v3a8 8 0 0 1-16 0z"/><path d="M8 7v2M16 7v2"/></svg>Fraldas</a><a href="casa.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>Casa</a><a href="planos.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8a2 2 0 0 0 0 4v4h18v-4a2 2 0 0 1 0-4V4H3z"/><path d="M13 4v16" stroke-dasharray="2 2"/></svg>VIP</a><a href="vip.html" aria-current="page"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Entrar</a></nav>
 
 <script src="supabase-2.121.0.js"></script>
+<script src="vip.js"></script>
+<script src="avisos.js"></script>
 <script>
 // Chaves PÚBLICAS do Supabase (a "anon key" pode ficar no site; a proteção é feita pelas regras do banco).
 const SUPABASE_URL = "https://kwlevtqodtavhdsnvbon.supabase.co";
@@ -160,6 +172,7 @@ const SUPABASE_ANON = "sb_publishable_y8dYyGX5PJM4ebJqPFXtbA_Sq8wGSTx";
     auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: true, flowType: "pkce" },
   });
 
+  window.mpCliente = sb;
   let emailAtual = "";
 
   $("form-email").addEventListener("submit", async (ev) => {
@@ -205,7 +218,7 @@ const SUPABASE_ANON = "sb_publishable_y8dYyGX5PJM4ebJqPFXtbA_Sq8wGSTx";
   });
 
   document.querySelectorAll("[data-sair]").forEach((b) =>
-    b.addEventListener("click", async () => { await sb.auth.signOut(); try { sessionStorage.clear(); } catch (e) {} location.reload(); })
+    b.addEventListener("click", async () => { await sb.auth.signOut(); try { sessionStorage.clear(); for (const k of ["avisos", "bebe", "marcos"]) { const g = JSON.parse(localStorage.getItem("mpd-" + k) || "null"); if (g && g.u) localStorage.removeItem("mpd-" + k); } } catch (e) {} location.reload(); })
   );
 
   function valido(v) {
@@ -223,8 +236,8 @@ const SUPABASE_ANON = "sb_publishable_y8dYyGX5PJM4ebJqPFXtbA_Sq8wGSTx";
 
   async function carregarCupons() {
     const box = $("cupons");
-    box.textContent = "";
     const { data, error } = await sb.from("cupons_vip").select("loja,codigo,desconto,minimo,validade,vale_para,link").order("loja");
+    box.textContent = "";
     if (error || !data || !data.length) {
       box.appendChild(el("p", { class: "pequeno" }, "Nenhum cupom novo hoje. Assim que aparecer um bom, ele entra aqui."));
       return;
@@ -251,6 +264,28 @@ const SUPABASE_ANON = "sb_publishable_y8dYyGX5PJM4ebJqPFXtbA_Sq8wGSTx";
     });
   }
 
+  async function novidades() {
+    document.querySelectorAll(".item.novo").forEach((e) => (e.hidden = false));
+    $("vip-avisos").hidden = false;
+    const box = $("lista-avisos");
+    try {
+      await mpSincronizar(["avisos", "bebe"]);
+      const av = mpLer("avisos") || [], D = await mpAvisos.dados();
+      if (av.some((a) => a.item)) await mpAvisos.completo(D);
+      const l = mpAvisos.lista(av, mpLer("bebe"), D, true);
+      box.textContent = "";
+      if (!l.length) box.appendChild(el("p", { class: "pequeno" }, av.length ? "Nada chegou no valor que você pediu ainda." : "Diga o que você quer comprar e quanto quer pagar. Quando baixar, aparece aqui."));
+      l.forEach((x) => {
+        const d = el("div", { class: "cupom", style: "border-style:solid" }), i = el("div", { style: "flex:1 1 260px" });
+        i.append(el("b", { style: "display:block;font-size:17px" }, x.t), el("span", { class: "pequeno" }, x.x));
+        d.append(i);
+        if (x.l && /^https:\/\//.test(x.l)) d.append(el("a", { class: "btn", href: x.l, target: "_blank", rel: "sponsored noopener", style: "min-height:46px;padding:0 18px" }, "Ver na loja"));
+        else if (x.a) d.append(el("a", { class: "btn", href: x.a, style: "min-height:46px;padding:0 18px" }, "Atualizar"));
+        box.append(d);
+      });
+    } catch (e) { box.textContent = "Os avisos não carregaram agora. Recarregue a página em instantes."; }
+  }
+
   async function atualizar(sessao) {
     if (!sessao) {
       try { localStorage.removeItem("mp_vip"); } catch (e) {}
@@ -274,6 +309,7 @@ const SUPABASE_ANON = "sb_publishable_y8dYyGX5PJM4ebJqPFXtbA_Sq8wGSTx";
       $("txt-vip").textContent = txt;
       mostrar("tela-vip");
       carregarCupons();
+      if (window.mpPrevia) novidades();
     } else {
       try { localStorage.removeItem("mp_vip"); } catch (e) {}
       $("txt-sem-vip").textContent = data && data.status === "atrasado"

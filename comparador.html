@@ -132,7 +132,8 @@ nav.barra a{font-size:14px!important}
 
   <section class="cupons" id="cupons" aria-label="Cupons das lojas"><h2>Cupons VIP de hoje</h2><ul id="cupons-lista"></ul></section>
 
-  <div class="titulo-lista">
+  <div data-achadinhos="fraldas" hidden></div>
+    <div class="titulo-lista">
     <h2 id="titulo">Fraldas</h2>
     <span class="dica">Em ordem de preço por fralda</span>
   </div>
@@ -325,5 +326,6 @@ if (ehIOS && !jaRecusou) {
   setTimeout(() => { caixa.style.display = "flex"; }, 4000);
 }
 </script>
+<script src="vip.js"></script><script src="achadinhos.js"></script>
 </body>
 </html>

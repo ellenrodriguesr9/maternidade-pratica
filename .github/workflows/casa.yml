@@ -31,6 +31,9 @@ jobs:
           SHOPEE_APP_ID: ${{ secrets.SHOPEE_APP_ID }}
           SHOPEE_SECRET: ${{ secrets.SHOPEE_SECRET }}
         run: python robo/casa.py ${{ inputs.so_verao && 'so-verao' || '' }}
+      - name: Histórico de preços e achadinhos
+        continue-on-error: true
+        run: python robo/historico.py
       - run: |
           git config user.name "robo-maternidade-pratica"
           git config user.email "robo@users.noreply.github.com"

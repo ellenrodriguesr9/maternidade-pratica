@@ -104,6 +104,7 @@ nav.barra a{font-size:14px!important}
   <section class="bloco" id="itens">
     <h2>Itens para casa com o menor preço do dia</h2>
     <p class="sub">Só entram anúncios <b>bem avaliados</b> (nota 4,7 ou mais e com vendas) e, entre eles, o mais barato. Na pesquisa, "escolher produtos bons, que duram" foi a maior preocupação de quem está montando a casa.</p>
+    <div data-achadinhos="cama,cozinha,limpeza,organizar,eletro,decor" hidden></div>
     <div class="indice" id="filtros" role="group" aria-label="Filtrar itens"></div>
     <div class="itens" id="lista-itens"><p class="meta">Carregando os preços…</p></div>
     <a class="btn" id="ver-mais" href="ofertas.html" style="margin-top:18px;min-height:54px;font-size:18px">Ver mais produtos</a>
@@ -362,5 +363,6 @@ function foto(im, u) { let vez = 0; im.decoding = "async"; im.addEventListener("
   ["r1", "r2", "total"].forEach((id) => document.getElementById(id).addEventListener("input", dividir));
 })();
 </script>
+<script src="vip.js"></script><script src="achadinhos.js"></script>
 </body>
 </html>
