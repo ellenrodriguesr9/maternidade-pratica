@@ -33,6 +33,10 @@
       return d;
     } catch (e) { return null; }
   };
+  // arquivo para baixar (ebook): devolve um link que vale 2 minutos
+  window.mpVipArquivo = async function (nome) {
+    try { const c = await window.mpConta(); if (!c) return null; const { data, error } = await c.sb.storage.from("vip").createSignedUrl(nome, 120, { download: nome }); return error ? null : data.signedUrl; } catch (e) { return null; }
+  };
   // Dados dela (avisos, dados do bebê, marcos): sempre no aparelho e, sendo VIP, também na conta.
   const espera = {};
   window.mpLer = function (chave) { try { return (JSON.parse(pega("mpd-" + chave)) || {}).v || null; } catch (e) { return null; } };

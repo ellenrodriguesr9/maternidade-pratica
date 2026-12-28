@@ -125,17 +125,23 @@ async function mandar(sb, c, aparelho, msg) {
     return r.ok;
   } catch (e) { console.log("falha no envio", String(e?.message ?? e).slice(0, 120)); return false; }
 }
-const PAUSA = { fav: 3650, preco: 7, estocar: 14, tamanho: 3650, salto: 3650 }; // dias até poder repetir o mesmo aviso
+const PAUSA = { cupom: 3650, fav: 3650, preco: 7, estocar: 14, tamanho: 3650, salto: 3650 }; // dias até poder repetir o mesmo aviso
+// datas iguais (01/01, 02/02...): dia de cupom na Shopee
+function diaDeCupom() {
+  const h = hoje(), d = h.getDate(), m = h.getMonth() + 1; if (d !== m) return [];
+  const x = String(d).padStart(2, "0"), t = x + "/" + x;
+  return [{ k: "cupom", c: "cupom-" + h.getFullYear() + "-" + x, t: "Hoje é " + t + ": dia de cupom na Shopee", x: "Os cupons costumam sair à meia-noite, às 9h, às 12h e às 20h, e acabam rápido.", l: null }];
+}
 function escolher(dados, D, enviados, agora = Date.now()) {
   const pref = { salto: true, tamanho: true, preco: true, ...(dados.notificar || {}) };
-  return lista(dados.avisos || [], dados.bebe || null, D, true).filter((x) => {
-    if (pref[x.k === "estocar" || x.k === "fav" ? "preco" : x.k] === false) return false;
+  return diaDeCupom().concat(lista(dados.avisos || [], dados.bebe || null, D, true)).filter((x) => {
+    if (pref[x.k === "estocar" || x.k === "fav" || x.k === "cupom" ? "preco" : x.k] === false) return false;
     const u = enviados.find((e) => e.chave === x.c);
     return !u || agora - +new Date(u.enviado_em) > PAUSA[x.k] * DIA;
   });
 }
 function mensagem(l) {
-  if (l.length === 1) return { titulo: l[0].t, texto: l[0].x, link: l[0].k === "salto" ? "marcos.html#saltos" : "alertas.html", tag: l[0].c };
+  if (l.length === 1) return { titulo: l[0].t, texto: l[0].x, link: l[0].k === "salto" ? "marcos.html#saltos" : l[0].k === "cupom" ? "vip.html#cupons" : l[0].k === "fav" ? "alertas.html#favoritos" : "alertas.html", tag: l[0].c };
   return { titulo: l.length + " avisos para você", texto: l.slice(0, 3).map((x) => x.t).join("\n") + (l.length > 3 ? "\ne mais " + (l.length - 3) : ""), link: "alertas.html", tag: "avisos" };
 }
 async function diario(sb, c) {

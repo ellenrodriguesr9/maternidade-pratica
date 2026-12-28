@@ -126,20 +126,20 @@ nav.barra a{font-size:14px!important}
       <div style="color: #3B2A20; background: #FFFBF6; border: 1px solid #D9C3AE; border-radius: 18px; padding: 22px; display: flex; flex-direction: column; gap: 10px">
         <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#8A4E2C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="5" r="2.5"></circle><path d="M9 21v-6c-1.5-.5-2-2-2-3.5C7 9 9 8 12 8s4.5 2 5 4c.6 2.6-1 5-3 5h-1v4"></path></svg>
         <h3 style="font-family:Overlock,sans-serif;font-style:italic;font-weight:900; font-size: 22px; margin: 0">Gestação</h3>
-        <p style="margin: 0; font-size: 15px; line-height: 1.5; color: #5C463A">Semana a semana, exames, enxoval e preparo para o parto.</p>
-        <span style="font-weight: 800; color: #8A4E2C">Em breve</span>
+        <p style="margin: 0; font-size: 15px; line-height: 1.5; color: #5C463A">Semana a semana, exames, vacinas e preparo para o parto.</p>
+        <a href="gestacao.html" style="font-weight: 800; min-height: 32px">Abrir gestação</a><a href="enxoval.html" style="font-weight: 800; min-height: 32px">Enxoval e mala da maternidade</a>
       </div>
       <div style="color: #3B2A20; background: #FFFBF6; border: 1px solid #D9C3AE; border-radius: 18px; padding: 22px; display: flex; flex-direction: column; gap: 10px">
         <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#8A4E2C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10z"></path><path d="M9.5 12.5l1.8 1.8 3.4-3.6"></path></svg>
         <h3 style="font-family:Overlock,sans-serif;font-style:italic;font-weight:900; font-size: 22px; margin: 0">Puerpério</h3>
         <p style="margin: 0; font-size: 15px; line-height: 1.5; color: #5C463A">Recuperação, emoções, rede de apoio e os primeiros dias em casa.</p>
-        <span style="font-weight: 800; color: #8A4E2C">Em breve</span>
+        <a href="puerperio.html" style="font-weight: 800; min-height: 32px">Abrir puerpério</a>
       </div>
       <div style="color: #3B2A20; background: #FFFBF6; border: 1px solid #D9C3AE; border-radius: 18px; padding: 22px; display: flex; flex-direction: column; gap: 10px">
         <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#8A4E2C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3h8l-1 4H9z"></path><path d="M9 7c-1.5 1.5-2 3-2 5v7a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2v-7c0-2-.5-3.5-2-5"></path><path d="M7 13h10"></path></svg>
         <h3 style="font-family:Overlock,sans-serif;font-style:italic;font-weight:900; font-size: 22px; margin: 0">Amamentação</h3>
         <p style="margin: 0; font-size: 15px; line-height: 1.5; color: #5C463A">Pega, livre demanda, ordenha e volta ao trabalho.</p>
-        <span style="font-weight: 800; color: #8A4E2C">Em breve</span>
+        <a href="amamentacao.html" style="font-weight: 800; min-height: 32px">Abrir amamentação</a>
       </div>
       <div style="color: #3B2A20; background: #FFFBF6; border: 1px solid #D9C3AE; border-radius: 18px; padding: 22px; display: flex; flex-direction: column; gap: 10px">
         <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#8A4E2C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="5"></circle><path d="M10 9h.01M14 9h.01M10.5 11.2c.9.6 2.1.6 3 0"></path><path d="M6 21c.8-3 3.2-5 6-5s5.2 2 6 5"></path></svg>
@@ -174,7 +174,7 @@ nav.barra a{font-size:14px!important}
   <footer style="background: #3B2A20; color: #D9C3AE">
     <div style="max-width: 1180px; margin: 0 auto; padding: 24px; font-size: 14px; line-height: 1.6">
       <strong style="color: #F5EDE3">Publicidade:</strong> esta página contém links de afiliado da Shopee, do Mercado Livre, da Amazon e da Pague Menos, além de links de marcas parceiras, como a Frutaê. Como associada Amazon, recebo por compras qualificadas. Os preços podem mudar a qualquer momento.
-    </div>
+    <br><a href="privacidade.html" style="color:#F5EDE3;display:inline-flex;align-items:center;min-height:44px">Contato e privacidade</a></div>
   </footer>
 </div>
 
@@ -188,13 +188,13 @@ nav.barra a{font-size:14px!important}
   const M = "#8A4E2C", V = "#556B3A", A = "#6E3F22";
   const c = (tema, cor, titulo, texto, link) => ({ tema, cor, titulo, texto, link });
   const porFase = {
-    gestante: [c("Gestação",M,"Checklist do enxoval por trimestre","O que comprar em cada fase, sem gastar com o que não vai usar."), c("Gestação",M,"Mala da maternidade","Lista prática para você, para o bebê e para o acompanhante.")],
-    puerpera: [c("Puerpério",M,"Os primeiros 40 dias","Recuperação, sono possível e como pedir ajuda sem culpa."), c("Puerpério",M,"Rede de apoio na prática","Como dividir tarefas com quem está por perto.")],
-    amamentando: [c("Amamentação",M,"Pega correta e livre demanda","Sinais de que está dando certo e quando procurar ajuda."), c("Amamentação",M,"Ordenha e volta ao trabalho","Como montar o estoque de leite e organizar a rotina.")],
+    gestante: [c("Gestação",M,"Sua gestação, semana a semana","O tamanho do bebê, consultas, exames e vacinas.","gestacao.html"), c("Gestação",M,"Checklist do enxoval","O que comprar, quanto e para qual idade.","enxoval.html"), c("Gestação",M,"Mala da maternidade","Lista para você, para o bebê e para o acompanhante.","enxoval.html#mala")],
+    puerpera: [c("Puerpério",M,"Os primeiros 40 dias","O que é esperado, sinais de alerta e como pedir ajuda.","puerperio.html"), c("Amamentação",M,"Pega certa e dificuldades","O que ajuda e quando procurar ajuda.","amamentacao.html"), c("Bebê",M,"Diário do bebê","Guarde as primeiras vezes com foto e data.","diario.html")],
+    amamentando: [c("Amamentação",M,"Pega certa e livre demanda","Sinais de que está dando certo e quando procurar ajuda.","amamentacao.html"), c("Amamentação",M,"Tirar leite e voltar ao trabalho","Como tirar, guardar e oferecer.","amamentacao.html"), c("Bebê",M,"Calculadora de fraldas","Quantas ele usa e quanto custa no mês.","calculadora.html")],
     bebe: [c("Bebê",M,"Primeiras comidinhas","Como cortar cada alimento e montar o pratinho, mês a mês.","comidinhas.html"), c("Bebê",M,"Receitinhas do bebê","Por idade, com foto e um passo por vez.","receitinhas.html"), c("Bebê",M,"Calculadora de fraldas","Quantas ele usa e quanto custa no mês.","calculadora.html"), c("Bebê",M,"Marcos e saltos","O que esperar em cada idade e o que ajuda.","marcos.html"), c("Bebê",M,"Diário do bebê","Guarde as primeiras vezes com foto e data.","diario.html")],
     bebe2: [c("Bebê",M,"Receitinhas a partir de 1 ano","Almoço, lanche e docinhos sem açúcar.","receitinhas.html"), c("Bebê",M,"Calculadora de fraldas","Quantas ele usa e quanto custa no mês.","calculadora.html"), c("Bebê",M,"Marcos e saltos","O que esperar em cada idade e o que ajuda.","marcos.html"), c("Bebê",M,"Diário do bebê","Guarde as primeiras vezes com foto e data.","diario.html")],
-    crianca: [c("Criança",M,"Desfralde no tempo da criança","Sinais de prontidão e como conduzir com calma.")],
-    nenhuma: [c("Planejamento",M,"Preparando a casa e o bolso","O que organizar antes de engravidar.")]
+    crianca: [c("Rotina",V,"Minha organização","Limpeza, cardápio, lista de compras e planner.","organizacao.html"), c("Ofertas",A,"Ofertas para os filhos","Lancheira, material escolar, jogos e brinquedos.","ofertas.html?s=filhos"), c("Bebê",M,"Marcos do desenvolvimento","Para quem tem filho de até 5 anos.","marcos.html")],
+    nenhuma: [c("Casa",V,"Casa e rotina","O que comprar primeiro e como deixar a casa em ordem.","casa.html"), c("Rotina",V,"Minha organização","Limpeza, cardápio, lista de compras e planner.","organizacao.html"), c("Ofertas",A,"Ofertas do dia","Só produtos bem avaliados.","ofertas.html")]
   };
   const porRotina = {
     trabalha: c("Rotina",V,"Planejamento da semana em 20 minutos","Cardápio, lista de compras e compromissos num lugar só.","organizacao.html"),
@@ -239,7 +239,7 @@ nav.barra a{font-size:14px!important}
     let rec = (porFase[s.fase] || []).slice();
     s.rotinas.forEach(r => porRotina[r] && rec.push(porRotina[r]));
     s.interesses.forEach(i => porInteresse[i] && rec.push(porInteresse[i]));
-    rec = rec.slice(0, 8);
+    rec = rec.filter(r => r.link).slice(0, 8);
     (document.getElementById("recomendados") || el("div")).replaceChildren(...rec.map(r => el("article", { style: "background:#FFFBF6;border:1px solid #D9C3AE;border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:10px" },
       el("span", { style: "align-self:flex-start;font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:#FFF8F0;background:" + r.cor + ";border-radius:999px;padding:5px 10px" }, r.tema),
       el("h3", { style: "font-family:Overlock,sans-serif;font-style:italic;font-weight:900;font-size:20px;margin:0;line-height:1.25;color:#3B2A20" }, r.titulo),

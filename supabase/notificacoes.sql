@@ -4,7 +4,7 @@ create extension if not exists pg_net;
 
 -- preferências de aviso entram nos dados da pessoa
 alter table public.meus_dados drop constraint if exists meus_dados_chave_check;
-alter table public.meus_dados add constraint meus_dados_chave_check check (chave in ('avisos', 'bebe', 'marcos', 'notificar'));
+alter table public.meus_dados add constraint meus_dados_chave_check check (chave in ('avisos', 'bebe', 'marcos', 'notificar', 'listas'));
 
 -- aparelhos que aceitaram receber
 create table if not exists public.inscricoes_push (

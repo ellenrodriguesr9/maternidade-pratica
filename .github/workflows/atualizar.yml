@@ -3,7 +3,7 @@ name: Atualizar preços
 on:
   schedule:
     - cron: "17 9 * * *"   # todo dia às 06:17 (horário de Brasília)
-    - cron: "25 3,12,15,18,23 1-12 * *"   # dias 1 a 12: só segue se for data igual (01/01, 02/02...), dia de cupom
+    - cron: "5 3,12,15,23 1-12 * *"   # dias 1 a 12: só segue se for data igual (01/01, 02/02...), dia de cupom
   workflow_dispatch:        # botão "Run workflow" para rodar na hora
     inputs:
       ml_code:
@@ -29,7 +29,7 @@ jobs:
           CRON: ${{ github.event.schedule }}
         run: |
           D=$(TZ=America/Sao_Paulo date +%d); M=$(TZ=America/Sao_Paulo date +%m)
-          if [[ "$CRON" == 25* && "$D" != "$M" ]]; then echo "vai=nao" >> "$GITHUB_OUTPUT"; else echo "vai=sim" >> "$GITHUB_OUTPUT"; fi
+          if [[ "$CRON" == "5 3"* && "$D" != "$M" ]]; then echo "vai=nao" >> "$GITHUB_OUTPUT"; else echo "vai=sim" >> "$GITHUB_OUTPUT"; fi
   atualizar:
     needs: dia
     if: needs.dia.outputs.vai == 'sim'
