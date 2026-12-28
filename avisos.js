@@ -50,20 +50,28 @@
     return { dias: v.length, hoje: h, menor: Math.min(...v), meio, estocar: h <= Math.min(...antes) && h <= meio * 0.96 };
   }
   const nomeF = (a) => "Fralda " + (a.marca ? a.marca + " " + a.tam : a.tam + " de qualquer marca") + (a.tipo === "Shortinho" ? " (shortinho)" : "");
-  // lista do que avisar hoje
+  const SEMANAS = [5, 8, 12, 17, 26, 36, 44, 52, 61, 72]; // saltos, contados da data prevista do parto
+  function proximoSalto(b) {
+    const d = data(b.prev) || data(b.nasc); if (!d) return null;
+    for (const w of SEMANAS) { const q = new Date(+d + w * 7 * DIA), dias = Math.round((q - hoje()) / DIA); if (dias >= 0) return { w, quando: q, dias }; }
+    return null;
+  }
+  // lista do que avisar hoje. c identifica o aviso, para o celular não receber o mesmo duas vezes
   function lista(av, b, D, vip) {
     const r = [];
     for (const a of (av || []).slice(0, vip ? 40 : 1)) {
       if (a.tipo) {
         const m = fralda(D.P, a.tipo, a.tam, a.marca), h = historico(D.H, a.tipo, a.tam, a.marca);
-        if (m && m.l.por_unidade <= a.alvo + 0.0001) r.push({ k: "preco", t: "Baixou: " + nomeF(a), x: m.p.marca + " " + m.p.linha + ", pacote com " + m.p.quantidade + " por " + R(m.l.preco) + " na " + m.l.loja + ". Sai a " + R(m.l.por_unidade) + " cada, e você pediu até " + R(a.alvo) + ".", l: m.l.link });
-        else if (vip && m && h && h.estocar) r.push({ k: "estocar", t: "Hora de estocar: " + nomeF(a), x: "Menor preço dos últimos " + h.dias + " dias: " + R(m.l.por_unidade) + " cada, na " + m.l.loja + ".", l: m.l.link });
-      } else { const o = item(D.O, a.item); if (o && o.p <= a.alvo + 0.001) r.push({ k: "preco", t: "Baixou: " + a.item, x: o.n + ", " + (o.d ? "a partir de " : "por ") + R(o.p) + ". Você pediu até " + R(a.alvo) + ".", l: o.l }); }
+        if (m && m.l.por_unidade <= a.alvo + 0.0001) r.push({ k: "preco", c: "preco-" + [a.tipo, a.tam, a.marca, a.alvo].join("-"), t: "Baixou: " + nomeF(a), x: m.p.marca + " " + m.p.linha + ", pacote com " + m.p.quantidade + " por " + R(m.l.preco) + " na " + m.l.loja + ". Sai a " + R(m.l.por_unidade) + " cada, e você pediu até " + R(a.alvo) + ".", l: m.l.link });
+        else if (vip && m && h && h.estocar) r.push({ k: "estocar", c: "estocar-" + [a.tipo, a.tam, a.marca].join("-"), t: "Hora de estocar: " + nomeF(a), x: "Menor preço dos últimos " + h.dias + " dias: " + R(m.l.por_unidade) + " cada, na " + m.l.loja + ".", l: m.l.link });
+      } else { const o = item(D.O, a.item); if (o && o.p <= a.alvo + 0.001) r.push({ k: "preco", c: "preco-" + a.item + "-" + a.alvo, t: "Baixou: " + a.item, x: o.n + ", " + (o.d ? "a partir de " : "por ") + R(o.p) + ". Você pediu até " + R(a.alvo) + ".", l: o.l }); }
     }
     if (vip && b) {
       const t = tamanho(b);
-      if (t && t.fim && t.dias <= 21) { const m = t.prox && fralda(D.P, b.tipo || "Fita", t.prox, b.marca); r.unshift({ k: "tamanho", t: t.dias <= 0 ? "Hora de trocar o " + b.tam : "O " + b.tam + " está quase apertando", x: (t.dias <= 0 ? "Pela conta, o bebê já chegou a " + kg(t.faixa[1]) + ", o limite do " + b.tam + " da " + b.marca + "." : "Pela conta, ele chega ao limite do " + b.tam + " por volta de " + dm(t.fim) + ". Não faça estoque grande desse tamanho.") + (m ? " O " + t.prox + " hoje sai a " + R(m.l.por_unidade) + " cada, na " + m.l.loja + "." : ""), l: m ? m.l.link : null }); }
-      else if (t && t.velho) r.push({ k: "tamanho", t: "Atualize o peso do bebê", x: "Já faz mais de 2 meses que você anotou. Com o peso novo, o aviso de tamanho fica certo." , a: "alertas.html#tamanho" });
+      if (t && t.fim && t.dias <= 21) { const m = t.prox && fralda(D.P, b.tipo || "Fita", t.prox, b.marca); r.unshift({ k: "tamanho", c: "tamanho-" + [b.marca, b.tam, t.dias <= 0 ? "agora" : "perto", b.nasc].join("-"), t: t.dias <= 0 ? "Hora de trocar o " + b.tam : "O " + b.tam + " está quase apertando", x: (t.dias <= 0 ? "Pela conta, o bebê já chegou a " + kg(t.faixa[1]) + ", o limite do " + b.tam + " da " + b.marca + "." : "Pela conta, ele chega ao limite do " + b.tam + " por volta de " + dm(t.fim) + ". Não faça estoque grande desse tamanho.") + (m ? " O " + t.prox + " hoje sai a " + R(m.l.por_unidade) + " cada, na " + m.l.loja + "." : ""), l: m ? m.l.link : null }); }
+      else if (t && t.velho) r.push({ k: "tamanho", c: "peso-" + b.em, t: "Atualize o peso do bebê", x: "Já faz mais de 2 meses que você anotou. Com o peso novo, o aviso de tamanho fica certo." , a: "alertas.html#tamanho" });
+      const p = proximoSalto(b);
+      if (p && p.dias <= 7) r.unshift({ k: "salto", c: "salto-" + p.w + "-" + (b.prev || b.nasc), t: "Um salto pode estar chegando", x: (p.dias === 0 ? "Por volta de hoje" : "Por volta de " + dm(p.quando)) + ", o bebê pode ou não ficar mais chatinho: pedir mais colo ou dormir diferente. Veja o que ajuda.", a: "marcos.html#saltos" });
     }
     return r;
   }
@@ -105,5 +113,5 @@
     n.addEventListener("click", () => { try { n.showPicker(); } catch (x) {} });
   }
   document.querySelectorAll('input[type="date"]').forEach(campoData);
-  window.mpAvisos = { PESO, R, kg, dm, data, hoje, base, tamanho, curva, fralda, item, historico, nomeF, lista, dados, completo, DIA, MES };
+  window.mpAvisos = { PESO, R, kg, dm, data, hoje, base, tamanho, curva, fralda, item, historico, nomeF, proximoSalto, lista, dados, completo, DIA, MES };
 })();

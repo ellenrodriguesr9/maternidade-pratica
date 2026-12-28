@@ -119,6 +119,7 @@ nav.barra a{font-size:14px!important}
       <h2 style="margin-top:36px;font-size:26px">Seus avisos de hoje</h2>
       <div id="lista-avisos" style="display:flex;flex-direction:column;gap:12px;margin-top:14px"></div>
       <div class="linha"><a class="btn sec" href="alertas.html">Ver ou criar avisos</a></div>
+      <p class="pequeno" style="margin-top:12px">Quer receber no celular? <a href="alertas.html#celular">Ligue os avisos aqui</a>.</p>
     </div>
 
     <h2 style="margin-top:36px;font-size:26px">Cupons de hoje</h2>
@@ -150,6 +151,7 @@ nav.barra a{font-size:14px!important}
 <script src="supabase-2.121.0.js"></script>
 <script src="vip.js"></script>
 <script src="avisos.js"></script>
+<script src="notificar.js"></script>
 <script>
 // Chaves PÚBLICAS do Supabase (a "anon key" pode ficar no site; a proteção é feita pelas regras do banco).
 const SUPABASE_URL = "https://kwlevtqodtavhdsnvbon.supabase.co";
@@ -218,7 +220,7 @@ const SUPABASE_ANON = "sb_publishable_y8dYyGX5PJM4ebJqPFXtbA_Sq8wGSTx";
   });
 
   document.querySelectorAll("[data-sair]").forEach((b) =>
-    b.addEventListener("click", async () => { await sb.auth.signOut(); try { sessionStorage.clear(); for (const k of ["avisos", "bebe", "marcos"]) { const g = JSON.parse(localStorage.getItem("mpd-" + k) || "null"); if (g && g.u) localStorage.removeItem("mpd-" + k); } } catch (e) {} location.reload(); })
+    b.addEventListener("click", async () => { if (window.mpDesligarAvisos) await mpDesligarAvisos(sb); await sb.auth.signOut(); try { sessionStorage.clear(); for (const k of ["avisos", "bebe", "marcos", "notificar"]) { const g = JSON.parse(localStorage.getItem("mpd-" + k) || "null"); if (g && g.u) localStorage.removeItem("mpd-" + k); } } catch (e) {} location.reload(); })
   );
 
   function valido(v) {
@@ -280,7 +282,7 @@ const SUPABASE_ANON = "sb_publishable_y8dYyGX5PJM4ebJqPFXtbA_Sq8wGSTx";
         i.append(el("b", { style: "display:block;font-size:17px" }, x.t), el("span", { class: "pequeno" }, x.x));
         d.append(i);
         if (x.l && /^https:\/\//.test(x.l)) d.append(el("a", { class: "btn", href: x.l, target: "_blank", rel: "sponsored noopener", style: "min-height:46px;padding:0 18px" }, "Ver na loja"));
-        else if (x.a) d.append(el("a", { class: "btn", href: x.a, style: "min-height:46px;padding:0 18px" }, "Atualizar"));
+        else if (x.a) d.append(el("a", { class: "btn", href: x.a, style: "min-height:46px;padding:0 18px" }, x.k === "salto" ? "Ver o que ajuda" : "Atualizar"));
         box.append(d);
       });
     } catch (e) { box.textContent = "Os avisos não carregaram agora. Recarregue a página em instantes."; }

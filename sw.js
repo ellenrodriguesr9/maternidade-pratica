@@ -1,7 +1,7 @@
 // Deixa o site rápido no celular e funcionando com internet fraca.
 // Páginas: internet primeiro, mas se demorar mais de 1,2 segundo usa a cópia guardada. Preços: internet primeiro (até 5 segundos). Fotos e letras: cópia guardada.
-const CACHE = "mp-v34";
-const BASE = ["./", "base.css", "ofertas.html", "comparador.html", "casa.html", "planos.html", "para-voce.html", "viagens.html", "organizacao.html", "calculadora.html", "receitinhas.html", "comidinhas.html", "vip.html", "vip.js", "avisos.js", "achadinhos.js", "manifest.webmanifest", "icones/icone-192.png?v=2", "icones/logo-claro.svg", "fontes/nunito-sans-latin-wght-normal.woff2", "fontes/overlock-latin-900-italic.woff2", "fontes/overlock-latin-900-normal.woff2", "fontes/overlock-latin-700-normal.woff2"];
+const CACHE = "mp-v35";
+const BASE = ["./", "base.css", "ofertas.html", "comparador.html", "casa.html", "planos.html", "para-voce.html", "viagens.html", "organizacao.html", "calculadora.html", "receitinhas.html", "comidinhas.html", "vip.html", "vip.js", "avisos.js", "achadinhos.js", "notificar.js", "manifest.webmanifest", "icones/icone-192.png?v=2", "icones/logo-claro.svg", "fontes/nunito-sans-latin-wght-normal.woff2", "fontes/overlock-latin-900-italic.woff2", "fontes/overlock-latin-900-normal.woff2", "fontes/overlock-latin-700-normal.woff2"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(BASE.map((u) => new Request(u, { cache: "reload" })))));
@@ -31,4 +31,16 @@ self.addEventListener("fetch", (e) => {
     const espera = new Promise((ok) => setTimeout(() => ok(g), pagina ? 1200 : 5000));
     return Promise.race([rede.catch(() => g), espera]);
   }));
+});
+
+// Aviso que chega no celular
+self.addEventListener("push", (e) => {
+  let m = {}; try { m = e.data.json(); } catch (x) {}
+  e.waitUntil(self.registration.showNotification(m.titulo || "Mais Prática", { body: m.texto || "Tem novidade para você.", icon: "icones/icone-192.png?v=2", tag: m.tag || "avisos", lang: "pt-BR", data: m.link || "alertas.html" }));
+});
+self.addEventListener("notificationclick", (e) => {
+  e.notification.close();
+  const u = new URL(e.notification.data || "alertas.html", self.registration.scope);
+  if (u.origin !== location.origin) return;
+  e.waitUntil(self.clients.openWindow(u.href));
 });
