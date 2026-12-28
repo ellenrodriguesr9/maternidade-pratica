@@ -257,12 +257,10 @@ const SUPABASE_ANON = "sb_publishable_y8dYyGX5PJM4ebJqPFXtbA_Sq8wGSTx";
       return mostrar("tela-entrar");
     }
     const email = (sessao.user.email || "").toLowerCase();
-    let data = null, falha = null;
-    for (let n = 0; n < 3; n++) { // internet do celular oscila: tenta de novo antes de desistir
-      ({ data, error: falha } = await sb.from("vip").select("status,plano,acesso_ate").eq("email", email).maybeSingle());
-      if (!falha) break;
-      await new Promise((ok) => setTimeout(ok, 800 * (n + 1)));
-    }
+    telas.forEach((t) => { if (t !== "tela-vip") $(t).hidden = true; });
+    if ($("tela-vip").hidden) { $("carregando").textContent = "Conferindo a sua assinatura…"; $("carregando").hidden = false; }
+    // a própria biblioteca tenta de novo algumas vezes se a internet oscilar
+    const { data, error: falha } = await sb.from("vip").select("status,plano,acesso_ate").eq("email", email).maybeSingle();
     if (falha) {
       telas.forEach((t) => ($(t).hidden = true));
       $("carregando").textContent = "Você está logada, mas não consegui conferir a sua assinatura agora. Recarregue a página em instantes.";
