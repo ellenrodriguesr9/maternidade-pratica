@@ -1,6 +1,6 @@
 // Deixa o site rápido no celular e funcionando com internet fraca.
 // Páginas: internet primeiro, mas se demorar mais de 1,2 segundo usa a cópia guardada. Preços: internet primeiro (até 5 segundos). Fotos e letras: cópia guardada.
-const CACHE = "mp-v32";
+const CACHE = "mp-v33";
 const BASE = ["./", "base.css", "ofertas.html", "comparador.html", "casa.html", "planos.html", "para-voce.html", "viagens.html", "organizacao.html", "calculadora.html", "receitinhas.html", "comidinhas.html", "vip.html", "vip.js", "avisos.js", "achadinhos.js", "manifest.webmanifest", "icones/icone-192.png?v=2", "icones/logo-claro.svg", "fontes/nunito-sans-latin-wght-normal.woff2", "fontes/overlock-latin-900-italic.woff2", "fontes/overlock-latin-900-normal.woff2", "fontes/overlock-latin-700-normal.woff2"];
 
 self.addEventListener("install", (e) => {

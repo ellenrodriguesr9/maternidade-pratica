@@ -74,5 +74,36 @@
   }
   // o arquivo leve traz só 3 anúncios por item; o menor preço do item vem do arquivo completo quando há aviso de item
   async function completo(D) { if (D.cheio) return D; try { D.O = (await (await fetch("data/ofertas.json")).json()).itens; D.cheio = 1; } catch (e) {} return D; }
+  // Campo de data em que dá para digitar (15/09/2025) ou escolher no calendário. O campo original continua guardando o valor.
+  function campoData(n) {
+    const t = document.createElement("input"), w = document.createElement("div"), ic = document.createElement("span"), e = document.createElement("small"), V = Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, "value");
+    w.className = "cd"; t.type = "text"; t.inputMode = "numeric"; t.autocomplete = "off"; t.placeholder = "dia/mês/ano"; t.maxLength = 10; t.id = n.id + "-t";
+    ic.innerHTML = '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>';
+    e.className = "ed"; e.hidden = true; e.setAttribute("role", "alert");
+    const l = document.querySelector('label[for="' + n.id + '"]'); if (l) l.htmlFor = t.id;
+    n.required = false; n.setAttribute("aria-label", "Escolher no calendário"); n.replaceWith(w); w.append(t, ic, n); w.after(e);
+    const br = (v) => v ? v.split("-").reverse().join("/") : "", diz = (m) => { e.textContent = m; e.hidden = !m; t.setCustomValidity(m); };
+    Object.defineProperty(n, "value", { get: () => V.get.call(n), set: (v) => { if (document.activeElement === t && t.value) return; V.set.call(n, v || ""); t.value = br(V.get.call(n)); diz(""); } });
+    const manda = (v) => { if (V.get.call(n) === v) return; V.set.call(n, v); if (n.onchange) n.onchange(); };
+    const ler = (fim) => {
+      const d = t.value.replace(/\D/g, ""); if (!d) { diz(""); return manda(""); }
+      const c = fim && d.length === 6 ? d.slice(0, 4) + "20" + d.slice(4) : d;
+      if (c.length < 8) { if (fim) { diz("Digite dia, mês e ano. Ex.: 15/09/2025"); } return; }
+      const i = c.slice(4) + "-" + c.slice(2, 4) + "-" + c.slice(0, 2), x = data(i);
+      if (!x || x.getDate() !== +c.slice(0, 2) || x.getMonth() + 1 !== +c.slice(2, 4) || x.getFullYear() < 2010) { diz("Essa data não existe. Confira o dia, o mês e o ano."); return; }
+      if (n.max && i > n.max) { diz("A data não pode ser depois de hoje."); return; }
+      diz(""); t.value = br(i); manda(i);
+    };
+    t.addEventListener("input", (ev) => {
+      if (/^delete/.test(ev.inputType || "")) { diz(""); return; }
+      let v = t.value; const fim = t.selectionStart === v.length;
+      if (fim) { const p = v.split("/"); if (p.length > 1) v = p.map((x, k) => k < 2 && k < p.length - 1 && x.length === 1 ? "0" + x : x).join("/"); const d = v.replace(/\D/g, "").slice(0, 8); t.value = d.slice(0, 2) + (d.length >= 2 ? "/" : "") + d.slice(2, 4) + (d.length >= 4 ? "/" : "") + d.slice(4); }
+      diz(""); if (t.value.replace(/\D/g, "").length === 8) ler(false);
+    });
+    t.addEventListener("blur", () => ler(true));
+    n.addEventListener("change", () => { t.value = br(V.get.call(n)); diz(""); });
+    n.addEventListener("click", () => { try { n.showPicker(); } catch (x) {} });
+  }
+  document.querySelectorAll('input[type="date"]').forEach(campoData);
   window.mpAvisos = { PESO, R, kg, dm, data, hoje, base, tamanho, curva, fralda, item, historico, nomeF, lista, dados, completo, DIA, MES };
 })();
