@@ -29,7 +29,7 @@ let ok=mpLer("listas")||{},vp=false;const CP=["nome","bebe","local","acomp","equ
 function mostra(){const p=ok.plano||{};CP.forEach(c=>$(c).value=p[c]||"");caixas.forEach(i=>i.checked=!!ok[i.dataset.id])}
 let tg=0;function guarda(){ok=mpLer("listas")||{};ok.plano=Object.fromEntries(CP.map(c=>[c,$(c).value.trim()]).filter(x=>x[1]));caixas.forEach(i=>{if(i.checked)ok[i.dataset.id]=1;else delete ok[i.dataset.id]});mpGravar("listas",ok)}
 document.addEventListener("change",guarda);document.addEventListener("input",()=>{clearTimeout(tg);tg=setTimeout(guarda,700)});mostra();
-mpVip("maternidade").then(async d=>{if(!d)return;vp=true;await mpSincronizar(["listas"]);ok=mpLer("listas")||{};mostra();ver(true)});
+mpVip("maternidade-v2").then(async d=>{if(!d)return;vp=true;await mpSincronizar(["listas"]);ok=mpLer("listas")||{};mostra();ver(true)});
 // ---- PDF simples: folha A4, letra Helvetica, sem baixar nada da internet
 const W1={0x20AC:128,0x201A:130,0x201E:132,0x2026:133,0x2018:145,0x2019:146,0x201C:147,0x201D:148,0x2022:149,0x2013:150,0x2014:151};
 const byt=t=>[...String(t).normalize("NFC")].map(c=>{const k=c.codePointAt(0);return k<256?k:W1[k]||0}).filter(x=>x>31);

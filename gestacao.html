@@ -49,5 +49,5 @@ $("tp").innerHTML=`<p class="pq">${s<14?"1º":s<28?"2º":"3º"} trimestre</p><h2
 function guarda(v){bb=mpLer("bebe")||{};if(v)bb.gest={prev:v};else delete bb.gest;mpGravar("bebe",bb);topo()}
 $("fg").onsubmit=e=>e.preventDefault();$("dp").onchange=()=>guarda($("dp").value);$("du").max=HOJE;$("du").onchange=()=>{const d=A.data($("du").value);if(d)guarda(iso(new Date(+d+280*A.DIA)))};
 function tudo(){secoes("a",LIVRE,0);secoes("b",B,-1);if(window.topo)topo()}
-tudo();mpVip("maternidade").then(async d=>{if(!d)return;B=d["gestacao"];await mpSincronizar(["listas","bebe"]);ok=mpLer("listas")||{};ver(true);tudo()});
+tudo();mpVip("maternidade-v2").then(async d=>{if(!d)return;B=d["gestacao"];await mpSincronizar(["listas","bebe"]);ok=mpLer("listas")||{};ver(true);tudo()});
 if("serviceWorker"in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});</script></body></html>
