@@ -28,7 +28,7 @@ header{background:#3B2A20;color:#F5EDE3}
 .topo nav a{color:#F5EDE3;text-decoration:none;padding:10px 12px}
 main{max-width:980px;margin:0 auto;padding:32px 20px 64px}
 h1,h2,h3{font-family:Overlock,sans-serif;font-style:italic;font-weight:900;margin:0;line-height:1.2}
-h1{font-size:clamp(30px,5vw,44px)}
+h1{font-size:clamp(28px,5vw,40px)}
 h2{font-size:clamp(24px,3.4vw,30px)}
 h3{font-size:19px}
 .sub{color:#5C463A;font-size:17px;margin:10px 0 0}
@@ -74,7 +74,7 @@ nav.barra a{font-size:14px!important}
 <meta name="color-scheme" content="only light">
 <link rel="preload" href="fontes/nunito-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="base.css">
-</head>
+<script>(()=>{const L=["itens", "casa-nova", "limpeza", "trabalhando-fora", "contas", "mercado", "cardapio", "criancas", "lancheira"],H={"itens": "itens", "casa-nova": "casa-nova", "limpeza": "limpeza", "trabalhando-fora": "trabalhando-fora", "contas": "contas", "mercado": "mercado", "cardapio": "cardapio", "criancas": "criancas", "lancheira": "lancheira"},T={"itens": "Itens para casa", "casa-nova": "O que comprar primeiro na casa nova", "limpeza": "Cronograma de limpeza", "trabalhando-fora": "Casa em ordem trabalhando fora", "contas": "Como dividir as contas do casal", "mercado": "Quanto um casal gasta de mercado", "cardapio": "Cardápio sem estresse", "criancas": "Tarefas que os filhos já podem fazer", "lancheira": "O que mandar na lancheira"},p=new URLSearchParams(location.search).get("p")||H[location.hash.slice(1)];const d=document.documentElement.dataset;d.p=L.includes(p)?p:"hub";if(T[d.p])document.title=T[d.p]+" · Mais Prática"})()</script><style>html:not([data-p="cardapio"]) [data-parte="cardapio"]{display:none!important}html:not([data-p="casa-nova"]) [data-parte="casa-nova"]{display:none!important}html:not([data-p="contas"]) [data-parte="contas"]{display:none!important}html:not([data-p="criancas"]) [data-parte="criancas"]{display:none!important}html:not([data-p="hub"]) [data-parte="hub"]{display:none!important}html:not([data-p="itens"]) [data-parte="itens"]{display:none!important}html:not([data-p="lancheira"]) [data-parte="lancheira"]{display:none!important}html:not([data-p="limpeza"]) [data-parte="limpeza"]{display:none!important}html:not([data-p="mercado"]) [data-parte="mercado"]{display:none!important}html:not([data-p="trabalhando-fora"]) [data-parte="trabalhando-fora"]{display:none!important}</style></head>
 <body>
 <header>
   <div class="topo">
@@ -84,36 +84,25 @@ nav.barra a{font-size:14px!important}
 </header>
 
 <main>
-  <span class="tag">Casa e rotina</span>
-  <h1 style="margin-top:12px">Respostas práticas para a sua casa e a sua rotina</h1>
-  <p class="sub">Montamos esta página a partir da pesquisa que fizemos com as seguidoras: as dúvidas que mais apareceram, respondidas com fontes confiáveis, e os itens da casa com o menor preço do dia.</p>
-
-  <nav class="indice" aria-label="Nesta página">
-    <a href="#itens">Itens com menor preço</a>
-    <a href="#casa-nova">O que comprar primeiro</a>
-    <a href="#limpeza">Cronograma de limpeza</a>
-    <a href="#trabalhando-fora">Casa trabalhando fora</a>
-    <a href="#contas">Dividir as contas</a>
-    <a href="#mercado">Gasto de mercado</a>
-    <a href="#cardapio">Cardápio da semana</a>
-    <a href="#criancas">Filhos ajudando em casa</a>
-    <a href="#lancheira">Lancheira</a>
-  </nav>
-
+  <div data-parte="hub"><span class="tag">Casa e rotina</span>
+  <h1 style="margin-top:12px">Casa e rotina</h1>
+  <p class="sub">Toque no que você precisa hoje.</p>
+<h2 class="mpg">Cuidar da casa</h2><div class="mpc"><a href="casa.html?p=casa-nova"><span><b>O que comprar primeiro na casa nova</b><small>E o que pode esperar</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><a href="casa.html?p=itens"><span><b>Itens para casa</b><small>Bem avaliados e com o menor preço</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><a href="casa.html?p=limpeza"><span><b>Cronograma de limpeza</b><small>Todo dia, toda semana e todo mês</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><a href="organizacao.html?a=limpeza"><span><b>Limpeza do meu jeito</b><small>Dividida pelos seus dias e pelo seu tempo</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><a href="casa.html?p=trabalhando-fora"><span><b>Casa em ordem trabalhando fora</b><small>Como dividir as tarefas na semana</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><a href="organizacao.html"><span><b>O meu dia</b><small>Casa, comida e compromissos de hoje</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><a href="organizacao.html?a=planner"><span><b>Planner da semana</b><small>Compromissos e o que é importante</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a></div><h2 class="mpg">Dinheiro, mercado e comida</h2><div class="mpc"><a href="casa.html?p=contas"><span><b>Como dividir as contas do casal</b><small>Com calculadora</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><a href="casa.html?p=mercado"><span><b>Quanto um casal gasta de mercado</b><small>Uma referência para o seu mês</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><a href="organizacao.html?a=cardapio"><span><b>Cardápio da semana</b><small>Almoço e janta já escolhidos</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><a href="casa.html?p=cardapio"><span><b>Cardápio sem estresse</b><small>Seis passos para planejar</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><a href="organizacao.html?a=compras"><span><b>Lista de compras</b><small>Feita a partir do seu cardápio</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><a href="organizacao.html?a=receitas"><span><b>Livro de receitas</b><small>Do café da manhã à janta</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><a href="organizacao.html?a=tenho"><span><b>O que dá para fazer com o que tenho</b><small>Marque os ingredientes e siga os passos</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a></div><h2 class="mpg">Filhos</h2><div class="mpc"><a href="casa.html?p=criancas"><span><b>Tarefas que os filhos já podem fazer</b><small>Separadas por idade</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><a href="casa.html?p=lancheira"><span><b>O que mandar na lancheira</b><small>A conta simples e o que deixar de fora</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><a href="ofertas.html?s=filhos"><span><b>Ofertas para os filhos</b><small>Lancheira, material escolar e brinquedos</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a></div>
+</div>
   <!-- Itens -->
-  <section class="bloco" id="itens">
-    <h2>Itens para casa com o menor preço do dia</h2>
+  <section class="bloco" style="margin-top:0" data-parte="itens"><a class="mpb" href="casa.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>Casa e rotina</a>
+    <h1>Itens para casa com o menor preço do dia</h1>
     <p class="sub">Só entram anúncios <b>bem avaliados</b> (nota 4,7 ou mais e com vendas) e, entre eles, o mais barato. Na pesquisa, "escolher produtos bons, que duram" foi a maior preocupação de quem está montando a casa.</p>
     <div data-achadinhos="cama,cozinha,limpeza,organizar,eletro,decor" hidden></div>
     <div class="indice" id="filtros" role="group" aria-label="Filtrar itens"></div>
     <div class="itens" id="lista-itens"><p class="meta">Carregando os preços…</p></div>
     <a class="btn" id="ver-mais" href="ofertas.html" style="margin-top:18px;min-height:54px;font-size:18px">Ver mais produtos</a>
     <p class="fonte" id="atualizado"></p>
-  </section>
+  <nav class="mpv" aria-label="Veja também"><h2>Veja também</h2><div class="mpc"><a href="casa.html?p=casa-nova"><span><b>O que comprar primeiro na casa nova</b><small>E o que pode esperar</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><a href="casa.html?p=limpeza"><span><b>Cronograma de limpeza</b><small>Todo dia, toda semana e todo mês</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><a href="ofertas.html"><span><b>Todas as ofertas</b><small>Produtos bem avaliados</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a></div></nav></section>
 
   <!-- Casa nova -->
-  <section class="bloco" id="casa-nova">
-    <h2>Casa nova: o que comprar primeiro e o que pode esperar</h2>
+  <section class="bloco" style="margin-top:0" data-parte="casa-nova"><a class="mpb" href="casa.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>Casa e rotina</a>
+    <h1>O que comprar primeiro na casa nova</h1>
     <div class="grade">
       <div class="cartao">
         <h3>Compre primeiro</h3>
@@ -143,11 +132,11 @@ nav.barra a{font-size:14px!important}
     </div>
     <div class="pesquisa"><b>Da nossa pesquisa:</b> para quem está montando a casa, a <b>panela elétrica de arroz</b> foi vista como gasto extra por todas. Já a <b>air fryer</b>, a <b>toalha de mesa</b> e o <b>jogo de taças</b> foram vistos como uso certo pela maioria.</div>
     <p class="fonte">Fonte: <a href="https://jornaldebrasilia.com.br/brasil-7/como-montar-um-enxoval-para-a-casa-nova-o-que-priorizar-em-cama-mesa-e-banho/" target="_blank" rel="noopener">Jornal de Brasília, "Como montar um enxoval para a casa nova"</a>. Pesquisa Mais Prática, dez/2026.</p>
-  </section>
+  <nav class="mpv" aria-label="Veja também"><h2>Veja também</h2><div class="mpc"><a href="casa.html?p=itens"><span><b>Itens para casa</b><small>Bem avaliados e com o menor preço</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><a href="casa.html?p=contas"><span><b>Como dividir as contas do casal</b><small>Com calculadora</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><a href="casa.html?p=mercado"><span><b>Quanto um casal gasta de mercado</b><small>Uma referência para o seu mês</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a></div></nav></section>
 
   <!-- Limpeza -->
-  <section class="bloco" id="limpeza">
-    <h2>Cronograma de limpeza simples</h2>
+  <section class="bloco" style="margin-top:0" data-parte="limpeza"><a class="mpb" href="casa.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>Casa e rotina</a>
+    <h1>Cronograma de limpeza</h1>
     <p class="sub">A ideia é separar o que é diário, semanal e mensal, para não acumular tudo numa faxina pesada no fim de semana. Marque o que já fez: fica salvo neste aparelho.</p>
     <div class="grade check" id="cronograma">
       <div class="cartao"><h3>Todo dia (uns 20 minutos)</h3>
@@ -173,11 +162,11 @@ nav.barra a{font-size:14px!important}
     </div>
     <button type="button" class="btn" id="limpar-check" style="margin-top:14px;background:transparent;color:#3B2A20;border:2px solid #3B2A20">Começar a semana de novo</button>
     <p class="fonte">Fontes: <a href="https://www.uai.com.br/?p=78678" target="_blank" rel="noopener">UAI, "Crie um cronograma simples de limpeza doméstica"</a>; <a href="https://www.folhabv.com.br/?p=87433" target="_blank" rel="noopener">Folha BV (faxina mensal)</a>; <a href="https://www.em.com.br/emfoco/?p=15451" target="_blank" rel="noopener">Estado de Minas (20 minutos por dia)</a>.</p>
-  </section>
+  <nav class="mpv" aria-label="Veja também"><h2>Veja também</h2><div class="mpc"><a href="organizacao.html?a=limpeza"><span><b>Limpeza do meu jeito</b><small>Dividida pelos seus dias e pelo seu tempo</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><a href="casa.html?p=trabalhando-fora"><span><b>Casa em ordem trabalhando fora</b><small>Como dividir as tarefas na semana</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><a href="casa.html?p=criancas"><span><b>Tarefas que os filhos já podem fazer</b><small>Separadas por idade</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a></div></nav></section>
 
   <!-- Trabalhando fora -->
-  <section class="bloco" id="trabalhando-fora">
-    <h2>Como organizar a casa trabalhando fora</h2>
+  <section class="bloco" style="margin-top:0" data-parte="trabalhando-fora"><a class="mpb" href="casa.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>Casa e rotina</a>
+    <h1>Como organizar a casa trabalhando fora</h1>
     <div class="cartao">
       <ul class="lista">
         <li><b>Use as pontas do dia:</b> manutenção rápida de manhã cedo e à noite, em vez de deixar tudo para o sábado.</li>
@@ -187,11 +176,11 @@ nav.barra a{font-size:14px!important}
       </ul>
       <p class="fonte">Fontes: <a href="https://www.agazeta.com.br/imoveis/como-deixar-a-casa-organizada-durante-a-semana-veja-passo-a-passo-0522" target="_blank" rel="noopener">A Gazeta, com personal organizer</a>; <a href="https://www.uai.com.br/?p=53337" target="_blank" rel="noopener">UAI</a>.</p>
     </div>
-  </section>
+  <nav class="mpv" aria-label="Veja também"><h2>Veja também</h2><div class="mpc"><a href="casa.html?p=limpeza"><span><b>Cronograma de limpeza</b><small>Todo dia, toda semana e todo mês</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><a href="organizacao.html?a=planner"><span><b>Planner da semana</b><small>Compromissos e o que é importante</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><a href="organizacao.html?a=cardapio"><span><b>Cardápio da semana</b><small>Almoço e janta já escolhidos</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a></div></nav></section>
 
   <!-- Contas -->
-  <section class="bloco" id="contas">
-    <h2>Como dividir as contas do casal</h2>
+  <section class="bloco" style="margin-top:0" data-parte="contas"><a class="mpb" href="casa.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>Casa e rotina</a>
+    <h1>Como dividir as contas do casal</h1>
     <div class="cartao">
       <p style="margin:0">Quando a renda dos dois é diferente, dividir meio a meio pesa mais para quem ganha menos. Por isso, a divisão <b>proporcional à renda</b> costuma ser a mais justa. O mais importante é que o combinado fique claro para os dois e seja revisto quando a renda mudar.</p>
       <div class="calc">
@@ -202,21 +191,21 @@ nav.barra a{font-size:14px!important}
       <div class="resultado" id="divisao" aria-live="polite">Preencha os três valores para ver quanto cada um paga.</div>
       <p class="fonte">Fontes: <a href="https://www.serasa.com.br/blog/financas-de-casal-com-disparidade-de-salarios/" target="_blank" rel="noopener">Serasa, finanças de casal com salários diferentes</a>; <a href="https://blog.pagbank.com.br/como-dividir-as-contas-do-casal" target="_blank" rel="noopener">PagBank</a>; <a href="https://www.serasa.com.br/blog/gestao-financeira-conjunta/" target="_blank" rel="noopener">Serasa, gestão financeira conjunta</a>.</p>
     </div>
-  </section>
+  <nav class="mpv" aria-label="Veja também"><h2>Veja também</h2><div class="mpc"><a href="casa.html?p=mercado"><span><b>Quanto um casal gasta de mercado</b><small>Uma referência para o seu mês</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><a href="organizacao.html?a=compras"><span><b>Lista de compras</b><small>Feita a partir do seu cardápio</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><a href="casa.html?p=casa-nova"><span><b>O que comprar primeiro na casa nova</b><small>E o que pode esperar</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a></div></nav></section>
 
   <!-- Mercado -->
-  <section class="bloco" id="mercado">
-    <h2>Quanto um casal gasta de mercado por mês?</h2>
+  <section class="bloco" style="margin-top:0" data-parte="mercado"><a class="mpb" href="casa.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>Casa e rotina</a>
+    <h1>Quanto um casal gasta de mercado por mês?</h1>
     <div class="cartao">
       <p style="margin:0">Uma boa referência é a <b>cesta básica do DIEESE</b>: 13 alimentos básicos na quantidade para <b>uma pessoa adulta passar um mês</b>. Em Florianópolis, a mais próxima de nós, ela custou <b>R$ 927,82 em outubro de 2026</b>, alta de 12,52% em 12 meses.</p>
       <p>Para um casal, isso dá cerca de <b>R$ 1.850 só de alimentos básicos</b> (duas cestas). Produtos de limpeza, higiene e o que não está na cesta vêm por fora. Por isso vale anotar o gasto real da casa por 2 ou 3 meses antes de fixar um valor.</p>
       <p class="fonte">Fonte: <a href="https://www.dieese.org.br/analisecestabasica/2026/202610cestabasica/15.html" target="_blank" rel="noopener">DIEESE, Pesquisa Nacional da Cesta Básica, Florianópolis, outubro de 2026</a>. A conta para o casal é uma estimativa nossa.</p>
     </div>
-  </section>
+  <nav class="mpv" aria-label="Veja também"><h2>Veja também</h2><div class="mpc"><a href="organizacao.html?a=compras"><span><b>Lista de compras</b><small>Feita a partir do seu cardápio</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><a href="casa.html?p=contas"><span><b>Como dividir as contas do casal</b><small>Com calculadora</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><a href="organizacao.html?a=cardapio"><span><b>Cardápio da semana</b><small>Almoço e janta já escolhidos</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a></div></nav></section>
 
   <!-- Cardápio -->
-  <section class="bloco" id="cardapio">
-    <h2>Cardápio da semana sem estresse</h2>
+  <section class="bloco" style="margin-top:0" data-parte="cardapio"><a class="mpb" href="casa.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>Casa e rotina</a>
+    <h1>Cardápio da semana sem estresse</h1>
     <div class="cartao">
       <ul class="lista">
         <li><b>Antes de comprar, olhe a geladeira e a despensa.</b> Planejar não é só cozinhar muito de uma vez.</li>
@@ -228,11 +217,11 @@ nav.barra a{font-size:14px!important}
       </ul>
       <p class="fonte">Fontes: <a href="https://idec.org.br/node/21934" target="_blank" rel="noopener">Idec, 10 passos do Guia Alimentar do Ministério da Saúde</a>; <a href="https://idec.org.br/ta-na-mesa/arquivo?edicao=2025-09-24" target="_blank" rel="noopener">Idec, Tá na Mesa</a>; <a href="https://www.ufrgs.br/das/wp-content/uploads/2026/09/Cartilha-Alimentacao.pdf" target="_blank" rel="noopener">UFRGS, cartilha de alimentação</a>.</p>
     </div>
-  </section>
+  <nav class="mpv" aria-label="Veja também"><h2>Veja também</h2><div class="mpc"><a href="organizacao.html?a=cardapio"><span><b>Cardápio da semana</b><small>Almoço e janta já escolhidos</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><a href="organizacao.html?a=compras"><span><b>Lista de compras</b><small>Feita a partir do seu cardápio</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><a href="organizacao.html?a=tenho"><span><b>O que dá para fazer com o que tenho</b><small>Marque os ingredientes e siga os passos</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><a href="organizacao.html?a=receitas"><span><b>Livro de receitas</b><small>Do café da manhã à janta</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a></div></nav></section>
 
   <!-- Crianças -->
-  <section class="bloco" id="criancas">
-    <h2>Como fazer os filhos ajudarem em casa</h2>
+  <section class="bloco" style="margin-top:0" data-parte="criancas"><a class="mpb" href="casa.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>Casa e rotina</a>
+    <h1>Tarefas que os filhos já podem fazer</h1>
     <div class="cartao">
       <table>
         <thead><tr><th>Idade</th><th>Tarefas que já dá para pedir</th></tr></thead>
@@ -251,11 +240,11 @@ nav.barra a{font-size:14px!important}
       <div class="pesquisa"><b>Da nossa pesquisa:</b> uma das respostas foi "tirar minha filha adolescente do quarto e fazer ela arrumar o quarto dela". Para adolescentes, vale combinar as tarefas juntos e deixar ela escolher parte delas.</div>
       <p class="fonte">Fonte: <a href="https://www.healthychildren.org/Spanish/family-life/family-dynamics/communication-discipline/Paginas/Chores-and-Responsibility.aspx" target="_blank" rel="noopener">Academia Americana de Pediatria (HealthyChildren.org), tarefas e responsabilidade</a>.</p>
     </div>
-  </section>
+  <nav class="mpv" aria-label="Veja também"><h2>Veja também</h2><div class="mpc"><a href="casa.html?p=lancheira"><span><b>O que mandar na lancheira</b><small>A conta simples e o que deixar de fora</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><a href="ofertas.html?s=filhos"><span><b>Ofertas para os filhos</b><small>Lancheira, material escolar e brinquedos</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><a href="marcos.html"><span><b>Marcos do desenvolvimento</b><small>O que esperar em cada idade</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a></div></nav></section>
 
   <!-- Lancheira -->
-  <section class="bloco" id="lancheira">
-    <h2>O que mandar na lancheira</h2>
+  <section class="bloco" style="margin-top:0" data-parte="lancheira"><a class="mpb" href="casa.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>Casa e rotina</a>
+    <h1>O que mandar na lancheira</h1>
     <div class="grade">
       <div class="cartao">
         <h3>A conta simples da SBP</h3>
@@ -276,7 +265,7 @@ nav.barra a{font-size:14px!important}
       </div>
     </div>
     <p class="fonte">Fonte: <a href="https://www.sbp.com.br/pediatria-para-familias/nutricao/alimentacao-da-crianca-em-idade-escolar-cuidados-e-dicas-praticas/" target="_blank" rel="noopener">Sociedade Brasileira de Pediatria, alimentação da criança em idade escolar</a>.</p>
-  </section>
+  <nav class="mpv" aria-label="Veja também"><h2>Veja também</h2><div class="mpc"><a href="casa.html?p=criancas"><span><b>Tarefas que os filhos já podem fazer</b><small>Separadas por idade</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><a href="ofertas.html?s=filhos"><span><b>Ofertas para os filhos</b><small>Lancheira, material escolar e brinquedos</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><a href="organizacao.html?a=receitas"><span><b>Livro de receitas</b><small>Do café da manhã à janta</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a></div></nav></section>
 
   <div class="cartao" style="margin-top:40px;background:#3B2A20;color:#F5EDE3;border:0">
     <h2 style="color:#F5EDE3">Quer isso tudo pronto para usar?</h2>
@@ -327,14 +316,14 @@ function foto(im, u) { let vez = 0; im.decoding = "async"; im.addEventListener("
     filtros.textContent = "";
     document.getElementById("ver-mais").href = "ofertas.html" + ({ essencial: "?s=primeiro", organizar: "?s=organizar", filhos: "?s=filhos" }[ativo] || "");
     [["todos", "Todos"], ["essencial", "Compre primeiro"], ["organizar", "Organização"], ["esperar", "Pode esperar"], ["filhos", "Para os filhos"]].forEach(([k, t]) => {
-      const a = el("a", null, t); a.href = "#itens"; a.setAttribute("role", "button"); a.setAttribute("aria-pressed", k === ativo ? "true" : "false");
+      const a = el("a", null, t); a.href = "casa.html?p=itens"; a.setAttribute("role", "button"); a.setAttribute("aria-pressed", k === ativo ? "true" : "false");
       if (k === ativo) { a.style.background = "#3B2A20"; a.style.color = "#F5EDE3"; }
       a.addEventListener("click", (e) => { e.preventDefault(); ativo = k; botoes(); desenhar(); });
       filtros.appendChild(a);
     });
   }
 
-  fetch("data/casa.json", { cache: "no-store" })
+  if (document.documentElement.dataset.p === "itens") fetch("data/casa.json", { cache: "no-store" })
     .then((r) => (r.ok ? r.json() : Promise.reject()))
     .then((d) => { itens = d.itens || []; document.getElementById("atualizado").textContent = "Preços atualizados em " + (d.atualizado_em || "") + "."; botoes(); desenhar(); })
     .catch(() => { botoes(); desenhar(); });

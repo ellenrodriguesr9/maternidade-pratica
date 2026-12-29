@@ -193,7 +193,7 @@ h1,h2,h3,h4{font-weight:900!important}h1 *,h2 *,h3 *{font-style:inherit}button,.
     <a class="marca" href="./"><img src="icones/logo-claro.svg" alt="Mais Prática" width="239" height="38" style="display:block"></a>
     <form class="busca" id="form-busca" role="search">
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
-      <input id="q" type="search" placeholder="O que você procura? Ex.: fralda M" aria-label="Buscar produto" autocomplete="off" enterkeyhint="search">
+      <input id="q" type="search" placeholder="O que você procura?" aria-label="Buscar produto ou assunto" autocomplete="off" enterkeyhint="search">
       <button type="submit">Buscar</button>
     </form>
     <nav class="conta" aria-label="Conta">
@@ -206,7 +206,8 @@ h1,h2,h3,h4{font-weight:900!important}h1 *,h2 *,h3 *{font-style:inherit}button,.
 <main class="w">
   <section id="sec-busca" hidden>
     <p class="nota" id="busca-titulo" aria-live="polite" style="font-size:16px;font-weight:700"></p>
-    <div class="grade" id="resultados"></div>
+    <div class="mpc" id="res-pag"></div>
+    <div class="grade" id="resultados" style="margin-top:16px"></div>
   </section>
 
   <div id="inicio-blocos" style="display:flex;flex-direction:column;gap:inherit">
@@ -272,7 +273,7 @@ h1,h2,h3,h4{font-weight:900!important}h1 *,h2 *,h3 *{font-style:inherit}button,.
       </div>
       <div class="lado">
         <a class="v" href="planos.html"><span class="sobre">Área VIP</span><strong>Cupons de desconto para copiar</strong><span>7 dias grátis, depois R$ 9,90/mês</span></a>
-        <a class="c" href="casa.html"><span class="sobre">Grátis · Casa e rotina</span><strong>O que comprar primeiro na casa nova</strong><span>Com fontes e os menores preços</span></a>
+        <a class="c" href="casa.html?p=casa-nova"><span class="sobre">Grátis · Casa e rotina</span><strong>O que comprar primeiro na casa nova</strong><span>Com fontes e os menores preços</span></a>
       </div>
     </div>
 
@@ -291,7 +292,8 @@ h1,h2,h3,h4{font-weight:900!important}h1 *,h2 *,h3 *{font-style:inherit}button,.
 
     <section id="dic">
       <div class="titulo"><h2 style="font-size:25px">Para facilitar o seu dia</h2></div>
-      <div class="respostas ferr" id="dic-g" style="margin-top:12px"></div>
+      <div class="mpc" id="dic-g" style="margin-top:12px"></div>
+      <a class="vermais" href="assuntos.html">Ver todos os assuntos</a>
     </section>
 
     <a class="viaja" id="sec-viagem" href="viagens.html"><img src="imagens/gramado.jpg" srcset="imagens/gramado-m.jpg 720w, imagens/gramado.jpg 1100w" sizes="(max-width:760px) 94vw, 300px" alt="" width="1100" height="714" loading="lazy"><span class="vt"><span class="sobre">Viagens em família</span><strong>Gramado com crianças</strong><span>Passeios grátis, dias de chuva, bebê e mala pronta.</span><span class="vb">Ver o roteiro</span></span></a>
@@ -312,7 +314,7 @@ h1,h2,h3,h4{font-weight:900!important}h1 *,h2 *,h3 *{font-style:inherit}button,.
   <p class="publi">Publicidade: este site tem links de afiliada da Shopee, do Mercado Livre, da Amazon e da Pague Menos, além de marcas parceiras, como a Frutaê. Se você comprar por eles, o site recebe uma comissão, sem custo a mais para você. Como associada Amazon, recebo por compras qualificadas. Os preços podem mudar a qualquer momento; confira o valor final na loja. Foto de Gramado: <a href="https://commons.wikimedia.org/wiki/File:Centro_de_Gramado,_RS.jpg" target="_blank" rel="noopener">Yeuxpapilon</a>, CC BY-SA 4.0.<br><a href="privacidade.html" style="color:inherit;display:inline-flex;align-items:center;min-height:44px;font-weight:700">Contato e privacidade</a></p>
 </main>
 <nav class="barra" aria-label="Menu"><a href="./" aria-current="page"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9H3z"/></svg>Início</a><a href="ofertas.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l1 12H5z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>Ofertas</a><a href="comparador.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16v3a8 8 0 0 1-16 0z"/><path d="M8 7v2M16 7v2"/></svg>Fraldas</a><a href="casa.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>Casa</a><a href="planos.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8a2 2 0 0 0 0 4v4h18v-4a2 2 0 0 1 0-4V4H3z"/><path d="M13 4v16" stroke-dasharray="2 2"/></svg>VIP</a><a href="vip.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Entrar</a></nav>
-<script src="vip.js"></script><script src="favoritos.js"></script>
+<script src="paginas.js"></script><script src="vip.js"></script><script src="favoritos.js"></script>
 <script>
 // Volta do login do Mercado Livre (?code=TG-...): o código é mostrado na página do buscador
 if (/[?&]code=TG-/.test(location.search)) location.replace("comparador.html" + location.search);
@@ -558,7 +560,7 @@ function rodaAssuntos() {
 function abrir(k, rolar) {
   if (!doPerfil().some((a) => a.k === k)) { if (!possiveis().some((a) => a.k === k)) return location.assign("ofertas.html"); r.quer = r.quer.length ? r.quer.concat(k) : r.quer; montar(); }
   assunto = k; document.querySelectorAll(".as button").forEach((b) => { const on = b.dataset.a === k; b.setAttribute("aria-pressed", String(on)); if (on) b.parentElement.scrollTo({ left: b.offsetLeft - b.parentElement.clientWidth / 2 + 40, behavior: "smooth" }); });
-  produtos(); if (rolar) $("res").scrollIntoView({ behavior: "smooth", block: "start" });
+  produtos(); dicas(); if (rolar) $("res").scrollIntoView({ behavior: "smooth", block: "start" });
 }
 function opcoes(p, lista) {
   const g = el("div", "op"); g.setAttribute("role", "group");
@@ -615,17 +617,32 @@ function ir(n) {
 }
 $("pv-pular").onclick = () => { if (passo === FIM()) { pronto = false; ir(0); passo = 0; montar(); } else ir(FIM()); };
 addEventListener("resize", () => mostrar(true));
-// Dicas e ferramentas que combinam com as respostas
+// Dicas e ferramentas que combinam com o assunto escolhido e com as respostas
+const cartaoPag = (k) => { const [, h, t, s] = MP_PAGINAS[k], a = el("a"), x = el("span"); a.href = h; x.append(el("b", null, t), el("small", null, s)); a.append(x); a.insertAdjacentHTML("beforeend", '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>'); return a; };
+function dicasDe(k) {
+  const tem = (...f) => r.fases.some((x) => f.includes(x)), gest = tem("gestante"), come = tem("bebe", "bebe2") || !r.fases.length, maior = tem("crianca"), nova = ["pais", "montando"].includes(r.lar) || ["noiva", "recem"].includes(r.vida);
+  return ({
+    fraldas: ["calculadora", "tamanho"], mamae: [gest && "gestacao", tem("puerpera") && "puerperio", "amamentacao"], enxoval: [gest && "enxoval", gest && "mala"],
+    comer: [come && "cortes", come && "receitinhas", come && "pratinho", maior && "lancheira", come && "engasgo"], banho: [gest && "enxoval", tem("puerpera", "amamentando", "bebe") && "diario"],
+    brincar: [tem("bebe", "bebe2") && "marcos", tem("bebe", "bebe2") && "saltos", maior && "ofertas-filhos"], seguranca: ["engasgo", "seguranca"], passeio: [gest && "mala", "viagens"], escola: ["lancheira", "tarefas"],
+    cama: ["casa-nova"], decor: ["casa-nova"], eletro: ["casa-nova"], cozinha: ["cardapio", "tenho", "receitas", "compras"], limpeza: ["limpeza", "minha-limpeza", "fora"], organizar: ["planner", "hoje", "limpeza"],
+    beleza: ["cuidar", "mensagem"], roupas: ["mala-viagem"], praia: ["mala-viagem"], viagem: ["viagens", "mala-viagem", "roteiro"], calor: [nova && "casa-nova"]
+  }[k] || []).filter(Boolean);
+}
 function dicas() {
-  const q = (k) => !r.quer.length || r.quer.includes(k), nb = r.fases.some((f) => ["bebe", "bebe2"].includes(f)), casal = ["noiva", "recem", "casada"].includes(r.vida), l = [];
-  if (nb && q("comer")) l.push(["comidinhas.html", "Primeiras comidinhas", "Como cortar e oferecer", "prato"], ["receitinhas.html", "Receitinhas do bebê", "Com foto e passo a passo", "panela"]);
-  if (r.fases.some((f) => NENE.includes(f)) && q("fraldas")) l.push(["calculadora.html", "Calculadora de fraldas", "Quanto usa e quanto custa", "fralda"]);
-  if (nb) l.push(["marcos.html", "Marcos e saltos do bebê", "O que esperar em cada idade", "crianca"]);
-  if (["pais", "montando"].includes(r.lar) || r.vida === "noiva") l.push(["casa.html#casa-nova", "O que comprar primeiro na casa nova", "E o que pode esperar", "caixa"]);
-  if (r.fases.includes("crianca")) l.push(["casa.html#criancas", "Tarefas que os filhos já podem fazer", "Por idade", "crianca"]);
-  if (casal) l.push(["casa.html#contas", "Como dividir as contas do casal", "Com calculadora", "casal"]);
-  l.push(["organizacao.html", "Organize a semana", "Limpeza, cardápio e planner", "gaveta"], ["casa.html#limpeza", "Cronograma de limpeza", "Para quem trabalha fora", "spray"]);
-  $("dic-g").replaceChildren(...l.slice(0, 4).map(([h, t, s, i]) => { const a = el("a"); a.href = h; const x = el("span"); x.innerHTML = ic(D[i]).replace("<svg", '<svg width="20" height="20"'); const m = document.createElement("em"); m.append(el("b", null, t), el("small", null, s)); a.append(x, m); a.insertAdjacentHTML("beforeend", '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>'); return a; }));
+  const tem = (...f) => r.fases.some((x) => f.includes(x)), l = [];
+  if (pronto && r.quer.length) { l.push(...dicasDe(assunto)); r.quer.forEach((k) => l.push(...dicasDe(k))); }
+  else {
+    if (pronto && assunto) l.push(...dicasDe(assunto).slice(0, 2));
+    if (tem("gestante")) l.push("gestacao", "enxoval");
+    if (tem("puerpera")) l.push("puerperio"); if (tem("puerpera", "amamentando")) l.push("amamentacao");
+    if (tem("bebe", "bebe2")) l.push("cortes", "receitinhas", "marcos");
+    if (tem("crianca")) l.push("tarefas", "lancheira");
+    if (["pais", "montando"].includes(r.lar) || r.vida === "noiva") l.push("casa-nova");
+    if (["noiva", "recem", "casada"].includes(r.vida)) l.push("contas");
+    if (r.lar !== "semcasa") l.push("limpeza"); l.push("cardapio", "planner", "receitas");
+  }
+  const u = [...new Set(l)].slice(0, 6); $("dic").hidden = false; $("dic-g").replaceChildren(...(u.length ? u : ["planner", "mensagem"]).map(cartaoPag));
 }
 function aplicar() {
   const semNene = r.fases.length && !r.fases.some((f) => NENE.includes(f)), l = doPerfil().map((a) => a.k), pos = possiveis().map((a) => a.k), v = ehVerao() && verao.length;
@@ -644,8 +661,10 @@ function buscar() {
     const palavras = limpo(o.nome + " " + (o.grupo || "")).split(/[^a-z0-9+\/]+/);
     return termos.every((t) => t.length <= 4 && o.tam && /^(rn\+?|p|m|g|xg|xxg|xxxg)$/.test(t) ? limpo(o.tam).split("/").includes(t) : palavras.some((p) => p.startsWith(t.length > 4 ? t.replace(/s$/, "") : t)));
   });
+  const pags = !termos.length ? [] : Object.entries(MP_PAGINAS).map(([k, p]) => { const w = limpo(p[2] + " " + p[4]).split(/[^a-z0-9]+/), fortes = termos.filter((t) => t.length > 2 && !/^(como|para|que|com|dos|das|uma|meu|minha)$/.test(t)); return [k, fortes.length ? fortes.filter((t) => w.some((x) => x.startsWith(t.length > 4 ? t.replace(/s$/, "") : t))).length / fortes.length : 0]; }).filter((x) => x[1] === 1).slice(0, 6).map((x) => x[0]);
+  $("res-pag").replaceChildren(...pags.map(cartaoPag));
   $("sec-busca").hidden = !achou; $("inicio-blocos").hidden = !!achou; if (!achou) return;
-  $("busca-titulo").textContent = achou.length ? achou.length + (achou.length > 1 ? " resultados" : " resultado") : "Não achei esse produto. Tente “fralda M” ou “mop”.";
+  $("busca-titulo").textContent = achou.length ? achou.length + (achou.length > 1 ? " produtos" : " produto") + (pags.length ? " e " + pags.length + (pags.length > 1 ? " páginas" : " página") : "") : pags.length ? "" : "Não achei. Tente “fralda M”, “limpeza” ou “lancheira”.";
   $("resultados").replaceChildren(...achou.slice(0, 48).map((o) => card(o.tam ? { ...o, selo: "Tamanho " + o.tam } : o)));
 }
 $("q").addEventListener("input", buscar);

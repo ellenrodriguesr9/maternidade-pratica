@@ -54,7 +54,7 @@ nav.barra a{font-size:14px!important}
 <link rel="preload" href="fontes/nunito-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="base.css">
 <style id="a-ja">.cad a.ja{display:inline-flex!important;align-items:center;min-height:44px!important;padding:0 6px!important}a[href="comparador.html"]:not(nav a):not([class]){min-height:44px;display:inline-flex;align-items:center}</style>
-</head>
+<script>(()=>{const L=["maternidade", "cuidar"],H={"maternidade": "maternidade", "cuidar": "cuidar"},T={"maternidade": "Maternidade", "cuidar": "Cuidar de você"},p=new URLSearchParams(location.search).get("p")||H[location.hash.slice(1)];const d=document.documentElement.dataset;d.p=L.includes(p)?p:"hub";if(T[d.p])document.title=T[d.p]+" · Mais Prática"})()</script><style>html:not([data-p="cuidar"]) [data-parte="cuidar"]{display:none!important}html:not([data-p="hub"]) [data-parte="hub"]{display:none!important}html:not([data-p="maternidade"]) [data-parte="maternidade"]{display:none!important}html:not([data-p="maternidade"]):not([data-p="cuidar"]) [data-parte="maternidade cuidar"]{display:none!important}</style></head>
 <body>
 <div style="min-height: 100vh; background: #F5EDE3; color: #3B2A20; font-family: 'Nunito Sans', system-ui, sans-serif">
 
@@ -65,14 +65,14 @@ nav.barra a{font-size:14px!important}
     </div>
   </header>
 
-  <div id="ja-contou" hidden style="max-width:1180px;margin:0 auto;padding:24px 16px 4px">
+  <div id="ja-contou" data-parte="hub" hidden style="max-width:1180px;margin:0 auto;padding:24px 16px 4px">
     <a href="mensagem.html" style="display:block;background:#5B4B7A;color:#F7F3FB;border-radius:22px;padding:24px;text-decoration:none">
       <span style="display:block;font:900 17px Overlock,sans-serif;color:#F2CFA9">Mensagem do dia</span>
       <span id="mensagem-dia" style="display:block;font:italic 900 25px/1.35 Overlock,sans-serif;margin:8px 0 14px;max-width:34em"></span>
       <span style="display:inline-flex;align-items:center;min-height:46px;border-radius:12px;background:#E2B48C;color:#2B1D14;padding:0 18px;font:900 17px Overlock,sans-serif">Abrir a mensagem</span>
     </a>
   </div>
-  <section id="contar" style="max-width:720px;margin:0 auto;padding:28px 14px;display:flex">
+  <section id="contar" data-parte="hub" style="max-width:720px;margin:0 auto;padding:28px 14px;display:flex">
     <form id="perfil" aria-label="Quem é você" style="flex: 1 1 460px; min-width: 0; background: #FFFBF6; border: 1px solid #D9C3AE; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 20px">
       <div style="display: flex; flex-direction: column; gap: 4px">
         <h1 style="font-family:Overlock,sans-serif;font-style:italic;font-weight:900; font-size: 24px; margin: 0">Conte quem você é</h1>
@@ -104,7 +104,7 @@ nav.barra a{font-size:14px!important}
       <p style="margin: 0; font-size: 13px; color: #6E5A4D">No VIP, você também escolhe quais avisos de preço quer receber no celular.</p>
     </form>
   </section>
-  <section id="para-voce" style="background: #EFE3D6">
+  <section id="para-voce" data-parte="hub" style="background: #EFE3D6">
     <div style="max-width: 1180px; margin: 0 auto; padding: 40px 24px; display: flex; flex-direction: column; gap: 20px">
       <div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 10px">
         <h2 style="font-family:Overlock,sans-serif;font-style:italic;font-weight:900; font-size: 32px; margin: 0">Para você</h2>
@@ -116,9 +116,11 @@ nav.barra a{font-size:14px!important}
     </div>
   </section>
 
-  <section id="maternidade" style="max-width: 1180px; margin: 0 auto; padding: 48px 24px 24px; display: flex; flex-direction: column; gap: 20px">
+  <section data-parte="hub" style="max-width:1180px;margin:0 auto;padding:28px 24px"><h2 class="mpg" style="margin-top:0">Mais para você</h2><div class="mpc"><a href="para-voce.html?p=maternidade"><span><b>Maternidade</b><small>Da gestação ao primeiro ano do bebê</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><a href="mensagem.html"><span><b>Mensagem do dia</b><small>Uma palavra de carinho para a sua fase</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a><a href="para-voce.html?p=cuidar"><span><b>Cuidar de você</b><small>Achadinhos para você</small></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a></div></section>
+  <div data-parte="maternidade cuidar" style="max-width:1180px;margin:0 auto;padding:18px 24px 0"><a class="mpb" href="para-voce.html"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>Para você</a></div>
+  <section id="maternidade" data-parte="maternidade" style="max-width: 1180px; margin: 0 auto; padding: 48px 24px 24px; display: flex; flex-direction: column; gap: 20px">
     <div style="display: flex; flex-direction: column; gap: 6px">
-      <h2 style="font-family:Overlock,sans-serif;font-style:italic;font-weight:900; font-size: 32px; margin: 0">Maternidade</h2>
+      <h1 style="font-family:Overlock,sans-serif;font-style:italic;font-weight:900; font-size: 32px; margin: 0">Maternidade</h1>
       <p style="margin: 0; font-size: 16px; color: #5C463A">Dicas e conselhos para cada fase, do positivo ao primeiro ano do bebê. <strong style="color: #6E3F22">Liberado por 7 dias no cadastro; depois, no VIP.</strong></p>
     </div>
     <div data-achadinhos="bebe,filhos,fraldas" hidden style="min-width:0"></div>
@@ -150,10 +152,10 @@ nav.barra a{font-size:14px!important}
     </div>
   </section>
 
-  <section id="cuidar" style="background: #ECE7F1">
+  <section id="cuidar" data-parte="cuidar" style="background: #ECE7F1">
     <div style="max-width: 1180px; margin: 0 auto; padding: 48px 24px; display: flex; flex-direction: column; gap: 24px">
       <div style="display: flex; flex-direction: column; gap: 6px">
-        <h2 style="font-family:Overlock,sans-serif;font-style:italic;font-weight:900; font-size: 32px; margin: 0; color: #3A2F4A">Cuidar de você</h2>
+        <h1 style="font-family:Overlock,sans-serif;font-style:italic;font-weight:900; font-size: 32px; margin: 0; color: #3A2F4A">Cuidar de você</h1>
         <p style="margin: 0; font-size: 16px; color: #574A68">Achadinhos para você e, em breve, uma biblioteca.</p>
       </div>
       <div data-achadinhos="voce" hidden style="min-width:0"></div>
@@ -193,18 +195,18 @@ nav.barra a{font-size:14px!important}
     amamentando: [c("Amamentação",M,"Pega certa e livre demanda","Sinais de que está dando certo e quando procurar ajuda.","amamentacao.html"), c("Amamentação",M,"Tirar leite e voltar ao trabalho","Como tirar, guardar e oferecer.","amamentacao.html"), c("Bebê",M,"Calculadora de fraldas","Quantas ele usa e quanto custa no mês.","calculadora.html")],
     bebe: [c("Bebê",M,"Primeiras comidinhas","Como cortar cada alimento e montar o pratinho, mês a mês.","comidinhas.html"), c("Bebê",M,"Receitinhas do bebê","Por idade, com foto e um passo por vez.","receitinhas.html"), c("Bebê",M,"Calculadora de fraldas","Quantas ele usa e quanto custa no mês.","calculadora.html"), c("Bebê",M,"Marcos e saltos","O que esperar em cada idade e o que ajuda.","marcos.html"), c("Bebê",M,"Diário do bebê","Guarde as primeiras vezes com foto e data.","diario.html")],
     bebe2: [c("Bebê",M,"Receitinhas a partir de 1 ano","Almoço, lanche e docinhos sem açúcar.","receitinhas.html"), c("Bebê",M,"Calculadora de fraldas","Quantas ele usa e quanto custa no mês.","calculadora.html"), c("Bebê",M,"Marcos e saltos","O que esperar em cada idade e o que ajuda.","marcos.html"), c("Bebê",M,"Diário do bebê","Guarde as primeiras vezes com foto e data.","diario.html")],
-    crianca: [c("Rotina",V,"Minha organização","Limpeza, cardápio, lista de compras e planner.","organizacao.html"), c("Ofertas",A,"Ofertas para os filhos","Lancheira, material escolar, jogos e brinquedos.","ofertas.html?s=filhos"), c("Bebê",M,"Marcos do desenvolvimento","Para quem tem filho de até 5 anos.","marcos.html")],
+    crianca: [c("Filhos",M,"Tarefas que os filhos já podem fazer","Separadas por idade.","casa.html?p=criancas"), c("Filhos",M,"O que mandar na lancheira","A conta simples e o que deixar de fora.","casa.html?p=lancheira"), c("Ofertas",A,"Ofertas para os filhos","Lancheira, material escolar, jogos e brinquedos.","ofertas.html?s=filhos"), c("Bebê",M,"Marcos do desenvolvimento","Para quem tem filho de até 5 anos.","marcos.html")],
     nenhuma: [c("Casa",V,"Casa e rotina","O que comprar primeiro e como deixar a casa em ordem.","casa.html"), c("Rotina",V,"Minha organização","Limpeza, cardápio, lista de compras e planner.","organizacao.html"), c("Ofertas",A,"Ofertas do dia","Só produtos bem avaliados.","ofertas.html")]
   };
   const porRotina = {
-    trabalha: c("Rotina",V,"Planejamento da semana em 20 minutos","Cardápio, lista de compras e compromissos num lugar só.","organizacao.html"),
+    trabalha: c("Rotina",V,"Planejamento da semana em 20 minutos","Compromissos e o que é importante na semana.","organizacao.html?a=planner"),
     homeoffice: c("Rotina",V,"Trabalhar em casa com criança","Blocos de foco e combinados que funcionam."),
-    lar: c("Rotina",V,"Rotina leve para quem cuida da casa","Tarefas fixas e flexíveis para não se sobrecarregar."),
+    lar: c("Rotina",V,"O meu dia","Casa, comida e compromissos de hoje.","organizacao.html"),
     empreende: c("Rotina",V,"Mãe empreendedora","Como encaixar o negócio na rotina com os filhos.")
   };
   const porInteresse = {
-    casa: c("Organização",V,"Cronograma semanal da casa","Um pouco por dia para a casa não virar uma faxina gigante no sábado.","organizacao.html"),
-    limpeza: c("Limpeza",V,"Faxina de 15 minutos","Roteiro rápido para os dias corridos."),
+    casa: c("Organização",V,"Cronograma semanal da casa","Um pouco por dia para a casa não virar uma faxina gigante no sábado.","organizacao.html?a=limpeza"),
+    limpeza: c("Limpeza",V,"Cronograma de limpeza","Todo dia, toda semana e todo mês, para marcar.","casa.html?p=limpeza"),
     decoracao: c("Decoração",V,"Quarto do bebê gastando pouco","Ideias simples que fazem diferença."),
     ofertas: c("Ofertas",A,"Menor preço de fraldas hoje","Veja as ofertas do dia no seu tamanho.","comparador.html")
   };

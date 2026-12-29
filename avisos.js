@@ -76,9 +76,9 @@
     if (vip && b) {
       const t = tamanho(b);
       if (t && t.fim && t.dias <= 21) { const m = t.prox && fralda(D.P, b.tipo || "Fita", t.prox, b.marca); r.unshift({ k: "tamanho", c: "tamanho-" + [b.marca, b.tam, t.dias <= 0 ? "agora" : "perto", b.nasc].join("-"), t: t.dias <= 0 ? "Hora de trocar o " + b.tam : "O " + b.tam + " está quase apertando", x: (t.dias <= 0 ? "Pela conta, o bebê já chegou a " + kg(t.faixa[1]) + ", o limite do " + b.tam + " da " + b.marca + "." : "Pela conta, ele chega ao limite do " + b.tam + " por volta de " + dm(t.fim) + ". Não faça estoque grande desse tamanho.") + (m ? " O " + t.prox + " hoje sai a " + R(m.l.por_unidade) + " cada, na " + m.l.loja + "." : ""), l: m ? m.l.link : null }); }
-      else if (t && t.velho) r.push({ k: "tamanho", c: "peso-" + b.em, t: "Atualize o peso do bebê", x: "Já faz mais de 2 meses que você anotou. Com o peso novo, o aviso de tamanho fica certo." , a: "alertas.html#tamanho" });
+      else if (t && t.velho) r.push({ k: "tamanho", c: "peso-" + b.em, t: "Atualize o peso do bebê", x: "Já faz mais de 2 meses que você anotou. Com o peso novo, o aviso de tamanho fica certo." , a: "alertas.html?p=tamanho" });
       const p = proximoSalto(b);
-      if (p && p.dias <= 7) r.unshift({ k: "salto", c: "salto-" + p.w + "-" + (b.prev || b.nasc), t: "Um salto pode estar chegando", x: (p.dias === 0 ? "Por volta de hoje" : "Por volta de " + dm(p.quando)) + ", o bebê pode ou não ficar mais chatinho: pedir mais colo ou dormir diferente. Veja o que ajuda.", a: "marcos.html#saltos" });
+      if (p && p.dias <= 7) r.unshift({ k: "salto", c: "salto-" + p.w + "-" + (b.prev || b.nasc), t: "Um salto pode estar chegando", x: (p.dias === 0 ? "Por volta de hoje" : "Por volta de " + dm(p.quando)) + ", o bebê pode ou não ficar mais chatinho: pedir mais colo ou dormir diferente. Veja o que ajuda.", a: "marcos.html?p=saltos" });
     }
     return r;
   }

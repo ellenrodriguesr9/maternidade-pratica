@@ -22,3 +22,11 @@ nav.barra{display:none}
   nav.barra a[aria-current]{color:#8A4E2C}
   body{padding-bottom:calc(66px + env(safe-area-inset-bottom))!important}
 }
+
+/* páginas de assunto: cartões, voltar e veja também */
+.mpc{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(290px,100%),1fr));gap:12px}
+.mpc a{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:76px;padding:14px 16px;background:#FFFBF6;border:1px solid #D9C3AE;border-radius:16px;color:#3B2A20;text-decoration:none;line-height:1.25}
+.mpc a:active{background:#F3E4D2}@media(hover:hover){.mpc a:hover{border-color:#8A4E2C}}
+.mpc b{display:block;font:italic 900 20px/1.2 Overlock,sans-serif}.mpc small{display:block;margin-top:4px;font:400 15px/1.35 'Nunito Sans',sans-serif;color:#5C463A}.mpc svg{flex:none;color:#A83710}
+.mpv{margin:40px 0 0;padding-top:26px;border-top:2px solid #DDC9B2;display:block}.mpv h2,.mpg{font:italic 900 25px/1.2 Overlock,sans-serif;margin:0 0 14px}.mpg{margin-top:30px}
+.mpb{display:inline-flex;align-items:center;gap:4px;min-height:48px;margin:0 0 8px;padding-right:12px;color:#8A3A14;font:900 17px Overlock,sans-serif;text-decoration:none}
