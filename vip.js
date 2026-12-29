@@ -75,3 +75,13 @@
     } catch (e) { return false; }
   };
 })();
+
+// Menu: quem já entrou no VIP vê "Meu VIP" no lugar de "Entrar".
+window.mpMenu = function () {
+  let v = false; try { v = localStorage.getItem("mp_vip") === "1"; } catch (e) {}
+  document.querySelectorAll('nav a[href="vip.html"]').forEach((a) => {
+    const t = a.lastChild;
+    if (t && t.nodeType === 3 && /^(Entrar|Meu VIP)$/.test(t.textContent.trim())) t.textContent = v ? "Meu VIP" : "Entrar";
+  });
+};
+window.mpMenu();

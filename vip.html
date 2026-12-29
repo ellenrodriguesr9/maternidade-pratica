@@ -102,7 +102,7 @@ nav.barra a{font-size:14px!important}
         <a class="btn" href="planos.html#planos">Ver os planos</a>
         <button class="btn sec" type="button" data-sair>Sair</button>
       </div>
-      <p class="pequeno" style="margin-top:18px">Acabou de assinar? A liberação costuma levar poucos minutos. Se você comprou com outro e-mail, saia e entre com ele. Dúvidas: <a href="https://instagram.com/ellenrodriguesr9" target="_blank" rel="noopener">@ellenrodriguesr9</a> ou <a href="mailto:ellenrodriguesr9@gmail.com">ellenrodriguesr9@gmail.com</a>.</p>
+      <p class="pequeno" style="margin-top:18px">Acabou de assinar? A liberação costuma levar poucos minutos. Se você comprou com outro e-mail, saia e entre com ele. Dúvidas: <a href="mailto:sitemaispratica@gmail.com">sitemaispratica@gmail.com</a>.</p>
     </div>
   </section>
 
@@ -320,7 +320,7 @@ const SUPABASE_ANON = "sb_publishable_y8dYyGX5PJM4ebJqPFXtbA_Sq8wGSTx";
 
   async function atualizar(sessao) {
     if (!sessao) {
-      try { localStorage.removeItem("mp_vip"); } catch (e) {}
+      try { localStorage.removeItem("mp_vip"); } catch (e) {} mpMenu();
       return mostrar("tela-entrar");
     }
     const email = (sessao.user.email || "").toLowerCase();
@@ -335,7 +335,7 @@ const SUPABASE_ANON = "sb_publishable_y8dYyGX5PJM4ebJqPFXtbA_Sq8wGSTx";
       return;
     }
     if (valido(data)) {
-      try { localStorage.setItem("mp_vip", "1"); } catch (e) {}
+      try { localStorage.setItem("mp_vip", "1"); } catch (e) {} mpMenu();
       let txt = "Você entrou com " + email + ".";
       if (data.status === "cancelado") txt += " Sua assinatura foi cancelada, e o acesso vale até " + new Date(data.acesso_ate).toLocaleDateString("pt-BR") + ".";
       $("txt-vip").textContent = txt;
@@ -343,7 +343,7 @@ const SUPABASE_ANON = "sb_publishable_y8dYyGX5PJM4ebJqPFXtbA_Sq8wGSTx";
       carregarCupons();
       novidades();
     } else {
-      try { localStorage.removeItem("mp_vip"); } catch (e) {}
+      try { localStorage.removeItem("mp_vip"); } catch (e) {} mpMenu();
       $("txt-sem-vip").textContent = data && data.status === "atrasado"
         ? "O pagamento da sua assinatura está em atraso. Assim que a Hotmart confirmar, o acesso volta sozinho."
         : "Não encontrei uma assinatura VIP ativa para " + email + ".";
