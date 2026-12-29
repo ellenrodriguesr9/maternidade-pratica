@@ -47,6 +47,7 @@ input{width:100%;min-height:52px;border:2px solid #D9C3AE;border-radius:14px;pad
 .tag.breve{background:#EDE3D8;color:#6E5A4D}
 .cupom{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;background:#FFFBF6;border:2px dashed #C9A27E;border-radius:18px;padding:16px 18px}
 .cupom code{font-size:18px;font-weight:800;letter-spacing:.06em;background:#F3E2CF;color:#8A4E2C;padding:8px 12px;border-radius:10px}
+.t2{margin-top:34px;font-size:26px}.ata{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:14px}.ata a{background:#8A4E2C;color:#FFF8F0;border-radius:18px;padding:18px 16px;text-decoration:none;display:flex;flex-direction:column;gap:4px;line-height:1.2}.ata svg{width:34px;height:34px;margin-bottom:8px}.ata b{font:900 20px/1.15 Overlock,sans-serif}.ata span{font-size:15px;color:#F6E4D3}.fase-salva{display:flex;gap:12px;align-items:center;justify-content:space-between;background:#FFFBF6;border:1px solid #E6D5C3;border-radius:16px;padding:12px 14px 12px 18px;margin-top:20px}.fase-salva p{margin:0;font-size:17px;line-height:1.35}.fase-salva .btn{min-height:46px;padding:0 18px;flex:none}.filtro{border:0;padding:0;margin:26px 0 0;min-width:0}.filtro legend{padding:0;font:italic 900 26px/1.2 Overlock,sans-serif}.ops{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.ops button{min-height:48px;padding:0 16px;border:2px solid #C9AE94;border-radius:14px;background:#FFFBF6;color:#3B2A20;font:900 17px Overlock,sans-serif}.ops button[aria-pressed=true]{background:#3B2A20;border-color:#3B2A20;color:#FFF8F0}#tela-vip h3{scroll-margin-top:16px}.conta-vip{margin-top:44px;padding-top:22px;border-top:1px solid #D9C3AE;display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center}.conta-vip p{flex:1 1 100%;margin:0;overflow-wrap:anywhere}@media(max-width:700px){#tela-vip .grade{gap:10px;margin-top:12px}#tela-vip .item{display:grid;grid-template-columns:minmax(0,1fr) 44px;gap:2px 12px;padding:14px 14px 14px 18px;align-items:center}#tela-vip .item>b,#tela-vip .item>span{grid-column:1;margin:0}#tela-vip .item .ir{grid-column:2;grid-row:1/3;width:44px;min-height:44px;height:44px;border-radius:50%;padding:0;font-size:0;gap:0;margin:0}.ata{grid-template-columns:repeat(2,minmax(0,1fr))}}
 [hidden]{display:none!important}
 h1,h2,h3,h4{font-weight:900!important}h1 *,h2 *,h3 *{font-style:inherit}button,.btn,.chip,.pilula,.cats,.barra,.conta,.nav-principal,.filtros button,.respostas a,header nav a,.indice a,.ver,a[style*="font-weight: 800"],.vipbox .acao a,.comprar{font-family:Overlock,sans-serif!important}
 nav.barra a{font-size:14px!important}
@@ -108,54 +109,64 @@ nav.barra a{font-size:14px!important}
 
   <!-- 3. Área VIP -->
   <section id="tela-vip" hidden>
-    <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;justify-content:space-between">
-      <div>
-        <span class="tag">Área VIP</span>
-        <h1 style="margin-top:12px">Que bom te ver por aqui 💛</h1>
-        <p class="sub" id="txt-vip"></p>
-      </div>
-      <button class="btn sec" type="button" data-sair>Sair</button>
+    <span class="tag">Área VIP</span>
+    <h1 style="margin-top:12px">Que bom te ver aqui&nbsp;💛</h1>
+    <p class="aviso ok" id="txt-cancelada" hidden></p>
+
+    <div class="fase-salva" id="fase-salva" hidden><p><span>Sua fase:</span> <b id="fase-nome"></b></p><button type="button" class="btn sec" id="fase-mudar">Alterar</button></div>
+    <fieldset class="filtro" id="fase-escolher"><legend class="t2">Qual é a sua fase?</legend>
+      <p class="pequeno" style="font-size:16px">Marque uma ou mais. O que combina com você aparece primeiro.</p>
+      <div class="ops" id="fases"></div></fieldset>
+    <div id="primeiro">
+    <h2 class="t2" id="t-primeiro">Comece por aqui</h2>
+    <div class="ata" id="ata"></div>
+    <div class="grade" id="mais-fase"></div>
     </div>
 
+    <div id="hoje">
     <div id="vip-avisos" hidden>
-      <h2 style="margin-top:36px;font-size:26px">Seus avisos de hoje</h2>
+      <h2 style="margin-top:36px;font-size:26px">Seus avisos de preço</h2>
       <div id="lista-avisos" style="display:flex;flex-direction:column;gap:12px;margin-top:14px"></div>
       <div class="linha"><a class="btn sec" href="alertas.html">Ver ou criar avisos</a></div>
       <p class="pequeno" style="margin-top:12px">Quer receber no celular? <a href="alertas.html#celular">Ligue os avisos aqui</a>.</p>
     </div>
-
-    <h2 style="margin-top:36px;font-size:26px">Cupons de hoje</h2>
+    <h2 class="t2">Cupons de hoje</h2>
     <div id="cupons" style="display:flex;flex-direction:column;gap:12px;margin-top:14px"></div>
+    </div>
 
-    <h2 style="margin-top:36px;font-size:26px">Suas ferramentas</h2>
-    <h3 style="margin-top:24px;font-size:22px">Economia</h3>
-    <div class="grade"><a class="item novo" href="alertas.html#favoritos" style="text-decoration:none;color:inherit"><b>Meus favoritos</b><span>Toque no coração dos produtos em Ofertas. Quando o preço cair, você recebe o aviso.</span><span class="ir">Ver meus favoritos<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></a>
-<a class="item novo" href="alertas.html" style="text-decoration:none;color:inherit"><b>Meus avisos</b><span>Preço que baixou, hora de estocar e quando trocar o tamanho da fralda.</span><span class="ir">Ver meus avisos<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></a>
-<a class="item novo" href="ofertas.html" style="text-decoration:none;color:inherit"><b>Achadinhos</b><span>Os destaques do dia em cada seção das ofertas.</span><span class="ir">Ver os achadinhos<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></a>
-<a class="item" href="comparador.html" style="text-decoration:none;color:inherit"><b>Buscador de ofertas</b><span>As ofertas de fraldas do dia num lugar só.</span><span class="ir">Buscar fraldas<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></a>
-<a class="item" href="calculadora.html" style="text-decoration:none;color:inherit"><b>Calculadora de fraldas</b><span>Quanto dura o que você tem e até que dia comprar.</span><span class="ir">Fazer a conta<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></a></div>
-    <h3 style="margin-top:24px;font-size:22px">Casa e comida</h3>
+    <div id="ferramentas">
+    <h2 class="t2" id="t-resto">Outras ferramentas</h2>
+    <h3 id="casa" style="margin-top:24px;font-size:22px">Casa e comida</h3>
     <div class="grade"><a class="item" href="organizacao.html?a=limpeza" style="text-decoration:none;color:inherit"><b>Limpeza do meu jeito</b><span>A semana inteira, no tempo que você tem.</span><span class="ir">Ver a minha limpeza<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></a>
 <a class="item" href="organizacao.html?a=cardapio" style="text-decoration:none;color:inherit"><b>Cardápio da semana</b><span>Os 7 dias, para trocar os pratos como quiser.</span><span class="ir">Ver o cardápio<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></a>
 <a class="item" href="organizacao.html?a=compras" style="text-decoration:none;color:inherit"><b>Lista de compras</b><span>Da semana ou do mês, para copiar com um toque.</span><span class="ir">Ver a lista<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></a>
 <a class="item" href="organizacao.html?a=receitas" style="text-decoration:none;color:inherit"><b>Livro de receitas</b><span>Mais de 500 receitas, com passo a passo.</span><span class="ir">Abrir o livro<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></a>
 <a class="item" href="organizacao.html?a=tenho" style="text-decoration:none;color:inherit"><b>O que dá para fazer com o que tenho</b><span>Marque os ingredientes e escolha a receita.</span><span class="ir">Ver o que dá para fazer<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></a>
 <a class="item" href="organizacao.html?a=planner" style="text-decoration:none;color:inherit"><b>Planner da semana</b><span>Esta semana e a próxima.</span><span class="ir">Abrir o planner<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></a></div>
-    <h3 style="margin-top:24px;font-size:22px">Bebê</h3>
+    <h3 id="economia" style="margin-top:24px;font-size:22px">Economia</h3>
+    <div class="grade"><a class="item novo" href="alertas.html#favoritos" style="text-decoration:none;color:inherit"><b>Meus favoritos</b><span>Toque no coração dos produtos em Ofertas. Quando o preço cair, você recebe o aviso.</span><span class="ir">Ver meus favoritos<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></a>
+<a class="item novo" href="alertas.html" style="text-decoration:none;color:inherit"><b>Meus avisos</b><span>Preço que baixou, hora de estocar e quando trocar o tamanho da fralda.</span><span class="ir">Ver meus avisos<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></a>
+<a class="item novo" href="ofertas.html" style="text-decoration:none;color:inherit"><b>Achadinhos</b><span>Os destaques do dia em cada seção das ofertas.</span><span class="ir">Ver os achadinhos<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></a>
+<a class="item" href="comparador.html" style="text-decoration:none;color:inherit"><b>Buscador de ofertas</b><span>As ofertas de fraldas do dia num lugar só.</span><span class="ir">Buscar fraldas<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></a>
+<a class="item" href="calculadora.html" style="text-decoration:none;color:inherit"><b>Calculadora de fraldas</b><span>Quanto dura o que você tem e até que dia comprar.</span><span class="ir">Fazer a conta<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></a></div>
+    <h3 id="bebe" style="margin-top:24px;font-size:22px">Bebê</h3>
     <div class="grade"><a class="item" href="comidinhas.html" style="text-decoration:none;color:inherit"><b>Primeiras comidinhas</b><span>Cortes seguros e o pratinho com o que você tem em casa.</span><span class="ir">Ver os alimentos<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></a>
 <a class="item" href="comidinhas.html?p=pratinho" style="text-decoration:none;color:inherit"><b>Monte o pratinho</b><span>Quantos quiser, com a ordem de preparo.</span><span class="ir">Montar o pratinho<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></a>
 <a class="item" href="receitinhas.html" style="text-decoration:none;color:inherit"><b>Receitinhas do bebê</b><span>80 receitas por idade, com foto e cardápio da semana.</span><span class="ir">Ver as receitas<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></a>
 <a class="item novo" href="marcos.html" style="text-decoration:none;color:inherit"><b>Marcos do desenvolvimento</b><span>O que esperar em cada idade, brincadeiras e saltos.</span><span class="ir">Ver os marcos<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></a>
 <a class="item" href="marcos.html?p=saltos" style="text-decoration:none;color:inherit"><b>Saltos do bebê</b><span>O próximo salto e o que ajuda.</span><span class="ir">Ver os saltos<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></a>
 <a class="item novo" href="diario.html" style="text-decoration:none;color:inherit"><b>Diário do bebê</b><span>As primeiras vezes, com foto e data.</span><span class="ir">Abrir o diário<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></a></div>
-    <h3 style="margin-top:24px;font-size:22px">Gestação e pós-parto</h3>
+    <h3 id="gestacao" style="margin-top:24px;font-size:22px">Gestação e pós-parto</h3>
     <div class="grade"><a class="item" href="gestacao.html" style="text-decoration:none;color:inherit"><b>Gestação</b><span>Sua semana, exames, vacinas e a hora do parto.</span><span class="ir">Ver a minha semana<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></a>
 <a class="item" href="plano-de-parto.html" style="text-decoration:none;color:inherit"><b>Meu plano de parto</b><span>Escolha as opções e gere o PDF para imprimir.</span><span class="ir">Montar o meu plano<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></a>
 <a class="item" href="enxoval.html" style="text-decoration:none;color:inherit"><b>Enxoval e mala da maternidade</b><span>Meu guia completo, com quantidades, dicas e o link de cada item.</span><span class="ir">Abrir as listas<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></a>
 <a class="item" href="puerperio.html" style="text-decoration:none;color:inherit"><b>Puerpério</b><span>Semana a semana e mensagens prontas para pedir ajuda.</span><span class="ir">Ver o puerpério<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></a>
 <a class="item" href="amamentacao.html" style="text-decoration:none;color:inherit"><b>Amamentação</b><span>Pega, dificuldades, guardar leite e volta ao trabalho.</span><span class="ir">Ver amamentação<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></a></div>
-    <h3 style="margin-top:24px;font-size:22px">Para você</h3>
+    <h3 id="voce" style="margin-top:24px;font-size:22px">Para você</h3>
     <div class="grade"><a class="item" href="mensagem.html" style="text-decoration:none;color:inherit"><b>Mensagem do dia</b><span>Uma palavra de carinho para a sua fase.</span><span class="ir">Ler a de hoje<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></a></div>
+    </div>
+
+    <div class="conta-vip"><p class="pequeno" id="txt-vip"></p><button class="btn sec" type="button" data-sair>Sair da conta</button><a href="cancelar.html">Como cancelar a assinatura</a></div>
   </section>
 </main>
 
@@ -166,6 +177,7 @@ nav.barra a{font-size:14px!important}
 </footer>
 <nav class="barra" aria-label="Menu"><a href="./"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9H3z"/></svg>Início</a><a href="ofertas.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l1 12H5z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>Ofertas</a><a href="comparador.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16v3a8 8 0 0 1-16 0z"/><path d="M8 7v2M16 7v2"/></svg>Fraldas</a><a href="casa.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>Casa</a><a href="planos.html"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8a2 2 0 0 0 0 4v4h18v-4a2 2 0 0 1 0-4V4H3z"/><path d="M13 4v16" stroke-dasharray="2 2"/></svg>VIP</a><a href="vip.html" aria-current="page"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Entrar</a></nav>
 
+<script src="vip-fase.js"></script>
 <script src="supabase-2.121.0.js"></script>
 <script src="vip.js"></script>
 <script src="avisos.js"></script>
@@ -261,6 +273,7 @@ const SUPABASE_ANON = "sb_publishable_y8dYyGX5PJM4ebJqPFXtbA_Sq8wGSTx";
     const ate = new Date().toLocaleDateString("sv-SE"), camp = (d && d.campanhas || []).filter((c) => ok(c.l) && (!c.ate || c.ate >= ate));
     const linha = (t, x, u, r) => { const l = el("div", { class: "cupom" }), i = el("div", { style: "flex:1 1 240px" }); i.append(el("b", { style: "display:block;font-size:17px" }, t), el("span", { class: "pequeno" }, x)); l.append(i); if (u) l.append(el("a", { class: "btn", href: u, target: "_blank", rel: "sponsored noopener", style: "min-height:46px;padding:0 18px" }, r)); return l; };
     if (hoje) box.append(linha("Hoje é " + mpCupons.data() + ": dia de cupom na Shopee", "Os cupons costumam ser liberados à meia-noite, às 9h, às 12h e às 20h, e acabam rápido.", d && ok(d.link) ? d.link : "https://shopee.com.br/m/cupom-de-desconto", "Ver os cupons"));
+    ordem("cupons", !!box.querySelector("code") || !!hoje || camp.length > 0);
     camp.forEach((c) => box.append(linha(c.n, "Shopee" + (c.ate ? " · até " + c.ate.split("-").reverse().join("/") : ""), c.l, "Ver na Shopee")));
     if (!hoje) box.append(el("p", { class: "pequeno" }, "Próximo dia de cupom na Shopee: " + mpCupons.proximo() + ". Com os avisos ligados, você recebe no celular."));
   }
@@ -296,8 +309,12 @@ const SUPABASE_ANON = "sb_publishable_y8dYyGX5PJM4ebJqPFXtbA_Sq8wGSTx";
     shopee(box);
   }
 
+  // sem aviso nem cupom para mostrar, as ferramentas vêm antes
+  const tem = { avisos: false, cupons: false };
+  function ordem(q, v) { tem[q] = v; const h = $("hoje"), f = $("ferramentas"); if (tem.avisos || tem.cupons) f.before(h); else f.after(h); }
+
   async function novidades() {
-    document.querySelectorAll(".item.novo").forEach((e) => (e.hidden = false));
+    
     $("vip-avisos").hidden = false;
     const box = $("lista-avisos");
     try {
@@ -307,6 +324,7 @@ const SUPABASE_ANON = "sb_publishable_y8dYyGX5PJM4ebJqPFXtbA_Sq8wGSTx";
       const l = mpAvisos.lista(av, mpLer("bebe"), D, true);
       box.textContent = "";
       if (!l.length) box.appendChild(el("p", { class: "pequeno" }, av.length ? "Nada baixou ainda." : "Diga o que você quer comprar e quanto quer pagar. Quando baixar, aparece aqui."));
+      ordem("avisos", l.length > 0);
       l.forEach((x) => {
         const d = el("div", { class: "cupom", style: "border-style:solid" }), i = el("div", { style: "flex:1 1 260px" });
         i.append(el("b", { style: "display:block;font-size:17px" }, x.t), el("span", { class: "pequeno" }, x.x));
@@ -337,9 +355,12 @@ const SUPABASE_ANON = "sb_publishable_y8dYyGX5PJM4ebJqPFXtbA_Sq8wGSTx";
     if (valido(data)) {
       try { localStorage.setItem("mp_vip", "1"); } catch (e) {} mpMenu();
       let txt = "Você entrou com " + email + ".";
-      if (data.status === "cancelado") txt += " Sua assinatura foi cancelada, e o acesso vale até " + new Date(data.acesso_ate).toLocaleDateString("pt-BR") + ".";
+      const fim = data.status === "cancelado";
+      $("txt-cancelada").hidden = !fim;
+      if (fim) $("txt-cancelada").textContent = "Sua assinatura foi cancelada, e o acesso vale até " + new Date(data.acesso_ate).toLocaleDateString("pt-BR") + ".";
       $("txt-vip").textContent = txt;
       mostrar("tela-vip");
+      ordem("avisos", tem.avisos);
       carregarCupons();
       novidades();
     } else {
