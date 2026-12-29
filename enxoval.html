@@ -37,6 +37,7 @@ fetch("data/ofertas-inicio.json").then(r=>r.json()).then(d=>{TEM=new Set(d.itens
 function bloco([t,c],k,ab){const x=c.map(b=>{const[tp,v]=Object.entries(b)[0];
 if(tp==="p")return`<p>${esc(v)}</p>`;if(tp==="l")return`<ul>${v.map(i=>`<li>${esc(i)}</li>`).join("")}</ul>`;if(tp==="n")return`<ol>${v.map(i=>`<li>${esc(i)}</li>`).join("")}</ol>`;
 if(tp==="tr")return`<ul class="tr">${v.map(([a,d])=>`<li><b>${esc(a)}</b>${esc(d)}</li>`).join("")}</ul>`;
+if(tp==="ir")return`<p><a class="btn" href="${v[1]}" style="text-decoration:none">${esc(v[0])}</a></p>`;if(tp==="fonte")return`<p class="pq">Fonte: ${v.map(([n,u])=>`<a class="lk" href="${u}" target="_blank" rel="noopener">${esc(n)}</a>`).join("; ")}.</p>`;
 if(tp==="copia")return`<p class="tcp">${esc(v)}</p><button type="button" class="bs" data-copia>Copiar mensagem</button>`;
 if(tp==="ck")return`<ul class="ck">${v.map(([id,n,q,o])=>`<li class="${ok[id]?"ok ":""}${o?"lk":""}"><label><input type="checkbox" data-id="${esc(id)}"${ok[id]?" checked":""}><span>${q?`<b>${esc(q)}</b> `:""}${esc(n)}</span></label>${o?link(o):""}</li>`).join("")}</ul>`;return""}).join("");
 return`<li><details class="s${/alerta|atendimento/i.test(t)?" al":""}" data-k="${k}"${ab?" open":""}><summary>${esc(t)}</summary><div class="cp">${x}</div></details></li>`}
