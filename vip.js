@@ -85,3 +85,35 @@ window.mpMenu = function () {
   });
 };
 window.mpMenu();
+
+// Contador de visitas: só soma números do dia (página, de onde veio, loja tocada). Não envia nome, e-mail nem código do aparelho.
+(function () {
+  const L = (a, k, v) => { try { return v === undefined ? a.getItem(k) : a.setItem(k, v); } catch (e) { return null; } };
+  let ls, ss; try { ls = localStorage; ss = sessionStorage; } catch (e) { return; }
+  if (!(location.hostname === "maispratica.com.br" || window.mpTesteContador) || L(ls, "mp_nao_conta") === "1" || (navigator.webdriver && !window.mpTesteContador)) return;
+  const pag = (location.pathname.split("/").pop() || "index").replace(/\.html$/, "").replace(/^index$/, "inicio").toLowerCase().replace(/[^a-z0-9_-]/g, "").slice(0, 40);
+  if (!pag || pag === "numeros") return;
+  const manda = (itens) => { try { fetch("https://kwlevtqodtavhdsnvbon.supabase.co/rest/v1/rpc/contar", { method: "POST", keepalive: true, headers: { apikey: "sb_publishable_y8dYyGX5PJM4ebJqPFXtbA_Sq8wGSTx", "content-type": "application/json" }, body: JSON.stringify({ itens }) }).catch(() => {}); } catch (e) {} };
+  const itens = [{ t: "pagina", c: pag }];
+  if (!L(ss, "mp_visita")) {
+    L(ss, "mp_visita", "1");
+    let ref = ""; try { ref = document.referrer ? new URL(document.referrer).hostname : ""; } catch (e) {}
+    if (ref !== location.hostname) { // aba nova aberta de dentro do site não é visita nova
+      const tudo = ref + " " + (new URLSearchParams(location.search).get("utm_source") || "") + " " + navigator.userAgent;
+      const de = /instagram|\big\b/i.test(tudo) ? "instagram" : /whatsapp|wa\.me/i.test(tudo) ? "whatsapp" : /facebook|FBAN|FBAV/i.test(tudo) ? "facebook" : /tiktok|musical_ly|bytedance/i.test(tudo) ? "tiktok" : /google\./i.test(ref) ? "google" : /hotmart/i.test(ref) ? "hotmart" : ref ? "outros" : "direto";
+      itens.push({ t: "visita", c: "total" }, { t: "origem", c: de }, { t: "aparelho", c: /Mobi|Android|iPhone|iPad/i.test(navigator.userAgent) ? "celular" : "computador" });
+    }
+  }
+  const d = new Date(), hoje = d.getFullYear() + "-" + (d.getMonth() + 1) + "-" + d.getDate(), ult = L(ls, "mp_dia");
+  if (ult !== hoje) { L(ls, "mp_dia", hoje); itens.push({ t: "pessoa", c: "dia" }); if (!ult) itens.push({ t: "pessoa", c: "nova" }); }
+  manda(itens);
+  document.addEventListener("click", (e) => {
+    const a = e.target.closest && e.target.closest("a[href]"); if (!a) return;
+    let h; try { h = new URL(a.href); } catch (x) { return; }
+    if (!/^http/.test(h.protocol) || h.hostname === location.hostname) return;
+    const H = h.hostname;
+    if (/pay\.hotmart/.test(H)) return manda([{ t: "teste", c: "tocou" }]);
+    const loja = /shopee|collshp/.test(H) ? "shopee" : /mercadoli|meli\.la/.test(H) ? "mercadolivre" : /amazon|amzn/.test(H) ? "amazon" : /paguemenos/.test(H) ? "paguemenos" : /awin/.test(H) ? "awin" : /frutae/.test(H) ? "frutae" : "";
+    if (loja) manda([{ t: "loja", c: loja }]);
+  }, true);
+})();
