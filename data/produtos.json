@@ -1,5 +1,5 @@
 {
- "atualizado_em": "01/01/2027 às 17:09",
+ "atualizado_em": "02/01/2027 às 13:47",
  "produtos": [
   {
    "id": "pampers-confort-sec-p-50",
@@ -506,7 +506,7 @@
      "preco": 139.9,
      "anuncio": "Fralda Pampers Confort Sec Max Xxg 82 Unidades",
      "nota": 5.0,
-     "vendas": 47,
+     "vendas": 39,
      "por_unidade": 1.7061
     },
     {
@@ -998,7 +998,7 @@
      "preco": 122.99,
      "anuncio": "Fralda Pampers Pants Ajuste Total Tamanho M, Fácil de Vestir, 84 Unidades",
      "nota": 5.0,
-     "vendas": 28,
+     "vendas": 27,
      "por_unidade": 1.4642
     }
    ]
@@ -1019,15 +1019,6 @@
      "link": "https://meli.la/1Sq2xMy",
      "preco": null,
      "por_unidade": null
-    },
-    {
-     "loja": "Shopee",
-     "link": "https://s.shopee.com.br/115i4T8HfG",
-     "preco": 159.99,
-     "anuncio": "Fralda Pampers Pants Ajuste Total Tamanho M, Fácil de Vestir, 112 Unidades",
-     "nota": 4.9,
-     "vendas": 64,
-     "por_unidade": 1.4285
     },
     {
      "loja": "Pague Menos",
@@ -1154,7 +1145,7 @@
      "preco": 139.08,
      "anuncio": "Fralda Pampers Pants Bag Ajuste Total Xg Com 66 Unidades",
      "nota": 4.9,
-     "vendas": 36,
+     "vendas": 35,
      "por_unidade": 2.1073
     }
    ]
@@ -1319,7 +1310,7 @@
      "preco": 49.99,
      "anuncio": "Fralda Descartável Infantil Supersec P 42 Unidades Pampers",
      "nota": 5.0,
-     "vendas": 26,
+     "vendas": 24,
      "por_unidade": 1.1902
     }
    ]
@@ -1447,7 +1438,7 @@
      "preco": 49.99,
      "anuncio": "Fralda Descartável Infantil Pampers Supersec G 34 Unidades",
      "nota": 5.0,
-     "vendas": 8,
+     "vendas": 10,
      "por_unidade": 1.4703
     }
    ]
@@ -1740,7 +1731,7 @@
      "preco": 159.99,
      "anuncio": "Fralda Pampers Confort Sec XXXG 74 unidades",
      "nota": 4.9,
-     "vendas": 69,
+     "vendas": 68,
      "por_unidade": 2.162
     }
    ]
@@ -1860,12 +1851,12 @@
     },
     {
      "loja": "Shopee",
-     "link": "https://s.shopee.com.br/4VfaF48AuO",
-     "preco": 165.99,
-     "anuncio": "Fralda Pampers Pants Ajuste Total Tamanho XXXG 54 Unidades Descartáveis",
+     "link": "https://s.shopee.com.br/gSrg1Mlgd",
+     "preco": 139.08,
+     "anuncio": "Fralda Pampers Pants Ajuste Total Xxxg 54 Unidades",
      "nota": 4.9,
-     "vendas": 2,
-     "por_unidade": 3.0739
+     "vendas": 21,
+     "por_unidade": 2.5756
     },
     {
      "loja": "Pague Menos",
@@ -2926,7 +2917,7 @@
      "preco": 56.99,
      "anuncio": "Fralda Descartável Huggies  Premium Natural Care Tamanho P 36 Unidades",
      "nota": 5.0,
-     "vendas": 10,
+     "vendas": 9,
      "por_unidade": 1.5831
     },
     {
@@ -3710,12 +3701,12 @@
     },
     {
      "loja": "Shopee",
-     "link": "https://s.shopee.com.br/70Mw8Olp3n",
-     "preco": 59.88,
-     "anuncio": "Fralda Pampers Premium Care Recém-nascido Rn Com 36 Unidades",
-     "nota": 4.8,
-     "vendas": 29,
-     "por_unidade": 1.6633
+     "link": "https://s.shopee.com.br/30qnN313B8",
+     "preco": 69.9,
+     "anuncio": "Fralda Pampers Premium Care RN com 36 unidades",
+     "nota": 5.0,
+     "vendas": 6,
+     "por_unidade": 1.9417
     },
     {
      "loja": "Pague Menos",
@@ -4176,7 +4167,7 @@
      "preco": 35.99,
      "anuncio": "Fralda Turma da Mônica Baby Jumbo Tamanho P – 30 Unidades",
      "nota": 5.0,
-     "vendas": 29,
+     "vendas": 31,
      "por_unidade": 1.1997
     },
     {
@@ -4280,7 +4271,7 @@
    "linha": "Baby",
    "tamanho": "M",
    "quantidade": 50,
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258k-mxf1k150do9h64",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8259l-mxgh4tu0s1swcf",
    "esgotado": false,
    "lojas": [
     {
@@ -4370,7 +4361,7 @@
      "preco": 35.9,
      "anuncio": "Fralda Infantil Turma Da Mônica Baby G 32 Unidades",
      "nota": 4.9,
-     "vendas": 180,
+     "vendas": 184,
      "por_unidade": 1.1219
     }
    ]
@@ -4869,7 +4860,7 @@
    "linha": "Shortinho",
    "tamanho": "G",
    "quantidade": 14,
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258i-mwt28y98iex48b",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b3-msvhtagmv01w94",
    "esgotado": false,
    "lojas": [
     {
@@ -4880,12 +4871,12 @@
     },
     {
      "loja": "Shopee",
-     "link": "https://s.shopee.com.br/Lq2CY1AjY",
-     "preco": 23.99,
-     "anuncio": "Fralda Babysec Ultrasec Shortinho Tamanho G 14 Unidades Descartáveis",
+     "link": "https://s.shopee.com.br/7AgLQeBr04",
+     "preco": 30.99,
+     "anuncio": "Fralda Babysec Ultra Shortinho Jumbinho G 14 Unidades",
      "nota": 4.9,
-     "vendas": 18,
-     "por_unidade": 1.7136
+     "vendas": 21,
+     "por_unidade": 2.2136
     }
    ]
   },
@@ -4947,7 +4938,7 @@
    "linha": "Shortinho",
    "tamanho": "XXG",
    "quantidade": 20,
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b3-mwkg86unp79q1d",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258t-ms0m7tdojqbs0b",
    "esgotado": false,
    "lojas": [
     {
@@ -4958,12 +4949,12 @@
     },
     {
      "loja": "Shopee",
-     "link": "https://s.shopee.com.br/2qXNBAZFRD",
-     "preco": 29.99,
-     "anuncio": "Fralda Babysec Ultrasec Shortinho Mega Tamanho XXG 20 Unidades Descartáveis",
-     "nota": 4.9,
-     "vendas": 70,
-     "por_unidade": 1.4995
+     "link": "https://s.shopee.com.br/3g6UAhW4kO",
+     "preco": 41.9,
+     "anuncio": "Fralda Babysec Ultrasec Shortinho XXG 20 Unidades",
+     "nota": 5.0,
+     "vendas": 0,
+     "por_unidade": 2.095
     }
    ]
   },
@@ -4975,7 +4966,7 @@
    "linha": "Shortinho",
    "tamanho": "XXG",
    "quantidade": 42,
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825aw-mxf1nym04avp25",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-825b8-mxgh6o0lm6m939",
    "esgotado": false,
    "lojas": [
     {
@@ -5003,7 +4994,7 @@
    "linha": "Shortinho",
    "tamanho": "XXXG",
    "quantidade": 16,
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8258u-msvhy4pp4xl376",
+   "imagem": "https://cf.shopee.com.br/file/sg-11134201-82581-mwkg86ttnlzi1d",
    "esgotado": false,
    "lojas": [
     {
@@ -5014,12 +5005,12 @@
     },
     {
      "loja": "Shopee",
-     "link": "https://s.shopee.com.br/2qXMGi1Yde",
-     "preco": 48.99,
-     "anuncio": "Fralda Babysec Ultra Shortinho Mega XXXG 16 Unidades",
+     "link": "https://s.shopee.com.br/6L7GrsnU8s",
+     "preco": 29.99,
+     "anuncio": "Fralda Babysec Ultrasec Shortinho Mega Tamanho XXXG 16 Unidades Descartáveis",
      "nota": 4.9,
-     "vendas": 26,
-     "por_unidade": 3.0619
+     "vendas": 5,
+     "por_unidade": 1.8744
     }
    ]
   },
@@ -5132,7 +5123,7 @@
    "linha": "Natural Care Pants",
    "tamanho": "XXG",
    "quantidade": 20,
-   "imagem": "https://cf.shopee.com.br/file/br-11134207-820lq-mq7rbnz2wikga0",
+   "imagem": "https://cf.shopee.com.br/file/br-11134207-820li-mq7rbnz2v40081",
    "esgotado": false,
    "lojas": [
     {
@@ -5724,7 +5715,7 @@
    "linha": "Premium Care Pants",
    "tamanho": "XG",
    "quantidade": 96,
-   "imagem": "https://cf.shopee.com.br/file/sg-11134201-8262l-mli7oel5ygaoc3",
+   "imagem": "https://cf.shopee.com.br/file/br-11134201-820lq-mvpvp4cg83k3c9",
    "esgotado": false,
    "lojas": [
     {
@@ -5735,12 +5726,12 @@
     },
     {
      "loja": "Shopee",
-     "link": "https://s.shopee.com.br/1qep51Wb2c",
-     "preco": 199.9,
-     "anuncio": "Fralda Pampers Pants Premium Care Jumbo Xg 96 Unidades",
-     "nota": 4.9,
-     "vendas": 26,
-     "por_unidade": 2.0823
+     "link": "https://s.shopee.com.br/1W1ygPXriW",
+     "preco": 220.0,
+     "anuncio": "Pampers Premium Care XG Pants 96",
+     "nota": 5.0,
+     "vendas": 19,
+     "por_unidade": 2.2917
     }
    ]
   },
@@ -5802,7 +5793,7 @@
      "preco": 215.88,
      "anuncio": "Fralda Pampers Premium Care Pants Xxg 90 Unidades",
      "nota": 5.0,
-     "vendas": 94,
+     "vendas": 92,
      "por_unidade": 2.3987
     }
    ]
